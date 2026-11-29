@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-11-29T07:28:32Z",
+  "updated_at": "2026-11-29T20:32:38Z",
   "count": 304,
   "predictions": [
     {
@@ -4032,8 +4032,8 @@
       "episode_published_at": "2026-10-30",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=4905s",
       "polymarket_question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "polymarket_yes_probability": 0.3225,
-      "polymarket_divergence_points": 2.75,
+      "polymarket_yes_probability": 0.3235,
+      "polymarket_divergence_points": 2.65,
       "timeframe_passed": false
     },
     {
@@ -4550,8 +4550,8 @@
       "episode_published_at": "2026-10-23",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=6czo-C3FU7I&t=2754s",
       "polymarket_question": "France declares state of emergency by December 31, 2026?",
-      "polymarket_yes_probability": 0.012,
-      "polymarket_divergence_points": 16.8,
+      "polymarket_yes_probability": 0.0115,
+      "polymarket_divergence_points": 16.85,
       "timeframe_passed": false
     },
     {
@@ -5253,8 +5253,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1099s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2028?",
-      "polymarket_yes_probability": 0.28,
-      "polymarket_divergence_points": 18.0,
+      "polymarket_yes_probability": 0.32,
+      "polymarket_divergence_points": 22.0,
       "timeframe_passed": false
     },
     {
@@ -6326,8 +6326,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=3811s",
       "polymarket_question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "polymarket_yes_probability": 0.4415,
-      "polymarket_divergence_points": 1.15,
+      "polymarket_yes_probability": 0.4455,
+      "polymarket_divergence_points": 1.55,
       "timeframe_passed": false
     },
     {
@@ -6400,8 +6400,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=4140s",
       "polymarket_question": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
-      "polymarket_yes_probability": 0.6799999999999999,
-      "polymarket_divergence_points": 12.0,
+      "polymarket_yes_probability": 0.675,
+      "polymarket_divergence_points": 12.5,
       "timeframe_passed": false
     },
     {
@@ -6659,8 +6659,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=4663s",
       "polymarket_question": "Another Fed rate hike in 2026?",
-      "polymarket_yes_probability": 0.955,
-      "polymarket_divergence_points": 16.5,
+      "polymarket_yes_probability": 0.959,
+      "polymarket_divergence_points": 16.9,
       "timeframe_passed": false
     },
     {
@@ -9471,8 +9471,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=417s",
       "polymarket_question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "polymarket_yes_probability": 0.0325,
-      "polymarket_divergence_points": 16.75,
+      "polymarket_yes_probability": 0.0245,
+      "polymarket_divergence_points": 17.55,
       "timeframe_passed": false
     },
     {
@@ -10433,8 +10433,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=634s",
       "polymarket_question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "polymarket_yes_probability": 0.0615,
-      "polymarket_divergence_points": 72.85,
+      "polymarket_yes_probability": 0.057,
+      "polymarket_divergence_points": 73.3,
       "timeframe_passed": false
     },
     {
@@ -11099,8 +11099,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=4509s",
       "polymarket_question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "polymarket_yes_probability": 0.043,
-      "polymarket_divergence_points": 16.7,
+      "polymarket_yes_probability": 0.054,
+      "polymarket_divergence_points": 15.6,
       "timeframe_passed": false
     },
     {
