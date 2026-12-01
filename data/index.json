@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T21:32:37Z",
+  "updated_at": "2026-12-01T02:03:48Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -702,6 +702,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-11-26T21:32:37Z"
+    },
+    "BmaEKpp2JDk": {
+      "video_id": "BmaEKpp2JDk",
+      "title": "Whoop CEO: Your Data Is NOT For Sale.",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-01T02:03:48Z"
     }
   }
 }
