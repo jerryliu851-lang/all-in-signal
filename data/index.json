@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:03:48Z",
+  "updated_at": "2026-12-02T02:31:01Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -709,6 +709,27 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-01T02:03:48Z"
+    },
+    "Guhsg9578VM": {
+      "video_id": "Guhsg9578VM",
+      "title": "This Company HIRED a Hacker!",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-02T02:30:59Z"
+    },
+    "r7Vn17rFiK4": {
+      "video_id": "r7Vn17rFiK4",
+      "title": "CrowdStrike CEO: AI Agent Swarms Can Compromise a Company in Three Hours",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-02T02:31:00Z"
+    },
+    "ivsHbHkrfE4": {
+      "video_id": "ivsHbHkrfE4",
+      "title": "Whoop CEO: HRV Can Be an Indicator of Testicular Cancer",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-02T02:31:01Z"
     }
   }
 }
