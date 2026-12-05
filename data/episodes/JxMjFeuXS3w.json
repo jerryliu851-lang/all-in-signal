@@ -1,0 +1,800 @@
+{
+  "schema_version": "1",
+  "episode": {
+    "video_id": "JxMjFeuXS3w",
+    "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+    "published_at": "2026-12-05",
+    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
+    "duration_seconds": 5200,
+    "chapters": []
+  },
+  "hosts_present": [
+    "Jason Calacanis",
+    "Chamath Palihapitiya",
+    "David Sacks",
+    "David Friedberg"
+  ],
+  "guests": [],
+  "key_takes": [
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "But seriously, Sacks, any thoughts here?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks argues Buffett was one of the greatest investors ever but made his fortune by avoiding tech and betting on durable, non-disruptable businesses.",
+      "quote": "he made his money in a way by betting against tech",
+      "timestamp_seconds": 116,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Go ahead, Chamath.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath argues that wealth is fleeting and soon forgotten, so people should focus on doing what they love rather than accumulating money.",
+      "quote": "if you are not having fun in the way that you define fun, you are losing.",
+      "timestamp_seconds": 524,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "I guess we have to go to you first here, Sacks.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks backs the Trump/Vance push to reinstate Jensen Huang, arguing that unless there is evidence of a crime, losing Nvidia's founder would destabilize a strategic company and hurt America in the AI race.",
+      "quote": "it would be a great loss for America to not have this founder",
+      "timestamp_seconds": 977,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "And where did that come from, Sacks?",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks argues the narrative that a Chinese spy honeypotted Jensen has collapsed, intelligence officials have walked it back, and the New York Times laundered one faction's view without correcting it.",
+      "quote": "the strong version of that narrative has fallen apart",
+      "timestamp_seconds": 1112,
+      "attribution_evidence_verified": "flagged",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Let me bring you in here, Friedberg.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Friedberg rejects the Manhattan Project framing, saying AI is a free-market technology that threatens the power of the state, and that politicians are using the AI-race framing to take control of the industry.",
+      "quote": "this technology is a real threat to the functioning of the state itself",
+      "timestamp_seconds": 1503,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath calls the idea that AI is existential hyperbolic, saying it is like other software with a faster cycle time and does not put democracy at risk.",
+      "quote": "The statement that a specific technology is existential, I think it's hyperbolic.",
+      "timestamp_seconds": 1721,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Chamath argues that credit markets, the 'smart money', stayed risk-off even after Jensen returned, and that the Nvidia ecosystem will now hedge against single-source risk.",
+      "quote": "we are not going to reward single source risk.",
+      "timestamp_seconds": 1959,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "I mean, I actually I didn't know that, Chamath.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath credits Trump and Vance for intervening, saying credit markets were close to seizing in a Lehman-style weekend before Jensen was reinstated.",
+      "quote": "The credit markets were prepared to seize on Sunday.",
+      "timestamp_seconds": 3188,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "So Jason, go back to your question about being a China.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks calls himself a realist China hawk and argues Trump's chip export policy continued Biden's (deprecated chips allowed) and then tightened it, and that Democrats are now misrepresenting that history.",
+      "quote": "the Trump policy was largely continuous with the Biden policy.",
+      "timestamp_seconds": 2605,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "Look, we are winning J-Cal.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks calls it hypocritical for politicians to treat chips as a national security issue while blocking US data center buildouts, and argues the US must overcome NIMBY objections and build compute.",
+      "quote": "We just killed 40 out of 41 data center projects.",
+      "timestamp_seconds": 2989,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "self_reference",
+      "attribution_evidence": "these investments that I showed earlier are absolutely critical",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Jason argues Jensen is singular to Nvidia and that the US is in an existential race with China for superintelligence, pointing to fast frontier-model progress in math and cryptography.",
+      "quote": "I do believe we're in a bit of an existential race here.",
+      "timestamp_seconds": 2825,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I think that's hyperbolic and not true also.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Chamath argues that superintelligence will not quickly cure diseases because drug development still depends on in vivo studies that AI cannot speed up.",
+      "quote": "in vivo studies that AI will never accelerate.",
+      "timestamp_seconds": 3079,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, when you see a man of science here",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Friedberg explains the wave of AI-driven math breakthroughs that may threaten encryption, and argues all software will become continuously regenerated with cybersecurity at its core.",
+      "quote": "I really do think that all software becomes cybersecurity.",
+      "timestamp_seconds": 3980,
+      "attribution_evidence_verified": "flagged",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, where it gets hacked? Do you think?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath now sees a moderate possibility that Bitcoin gets hacked, and says Bitcoin's price shows smart money treats it as a matter of when, not if.",
+      "quote": "the smart money is now more on the posture of when not if.",
+      "timestamp_seconds": 5111,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    }
+  ],
+  "predictions": [
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Let me bring you in here, Friedberg.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Elizabeth Warren will become chair of the Senate Banking Committee in the next Congress (2027).",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next year (2027 Congress)",
+        "date": "2027-01-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Elizabeth Warren is named chair of the Senate Banking Committee in the 120th Congress.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "she's going to be the chair of the banking committee next year.",
+      "timestamp_seconds": 1599,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p01",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Let me bring you in here, Friedberg.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "The Nvidia hearings are only the opening move; Congress and politicians will make a much larger push to take control over AI models, chips and data centers.",
+      "category": "AI",
+      "direction": "up",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "Congress introduces or passes significant legislation or oversight actions that give the government control or influence over AI models, chips or data centers.",
+      "stated_confidence": "probably",
+      "confidence_bucket": "medium",
+      "quote": "this is the tip of the iceberg of what's probably a big effort to follow",
+      "timestamp_seconds": 1697,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p02",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Democracy will not fail in the next five years because of AI.",
+      "category": "politics",
+      "direction": "no",
+      "timeframe": {
+        "text": "next five years",
+        "date": "2031-12-05",
+        "inferred": false
+      },
+      "resolution_criteria": "US democratic institutions (regular elections, peaceful transfers of power) keep functioning through 2031.",
+      "stated_confidence": "I don't think it will",
+      "confidence_bucket": "medium",
+      "quote": "I don't think it will. And so I don't think those are the stakes.",
+      "timestamp_seconds": 1766,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p03",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Even with Jensen back, Nvidia's pre-crisis standing will not return, and over the coming months suppliers, distributors and model companies will diversify away from single-source dependence on Nvidia.",
+      "category": "company-specific",
+      "direction": "down",
+      "timeframe": {
+        "text": "months and months",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Major Nvidia customers or suppliers announce diversification to other silicon, and Nvidia's market share or relative valuation falls from its pre-November 2026 level.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "will not come back even with him at the helm of the company.",
+      "timestamp_seconds": 1784,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p04",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "this trade is tenuous because of what Friedberg said",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Government will try to insert itself into the AI sector, pressuring the industry, and credit markets will stay risk-off on the AI trade whatever equities do.",
+      "category": "markets",
+      "direction": "down",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "Credit spreads on AI-related or tech corporate debt stay elevated or widen, and new government intervention in the AI sector takes place.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "And they're going to try to insert themselves.",
+      "timestamp_seconds": 2011,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p05",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "So Jason, go back to your question about being a China.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Sales of deprecated Nvidia chips to China are dead; the de facto US policy going forward is no leading-edge and no deprecated chips to China.",
+      "category": "politics",
+      "direction": "no",
+      "timeframe": {
+        "text": "policy moving forward (next 12 months)",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "No US approval of Nvidia chip sales to China, and no meaningful Nvidia shipments to China, through December 2027.",
+      "stated_confidence": "I think basically",
+      "confidence_bucket": "medium",
+      "quote": "I think basically the whole deprecated chip thing is dead.",
+      "timestamp_seconds": 2706,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p06",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "No, be specific, because if you're going to call it hyperbolic",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "The United States will be the first country to break modern cryptography using AI.",
+      "category": "AI",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "A US lab or government agency is publicly confirmed as the first to break widely used cryptographic standards such as RSA.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "And we're going to be the country that does.",
+      "timestamp_seconds": 3120,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p07",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, when you see a man of science here",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Installed, static software will give way to software that AI systems generate and refactor continuously, with cybersecurity at the core of every software system.",
+      "category": "tech",
+      "direction": null,
+      "timeframe": {
+        "text": "beginning of a multi-year phase transition",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Enterprise software moves mainly to AI-generated, continuously regenerated systems, and cybersecurity grows as a share of software spending.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "I think software is going to be dynamically generated.",
+      "timestamp_seconds": 4011,
+      "attribution_evidence_verified": "flagged",
+      "id": "JxMjFeuXS3w-p08",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "So you want to do it, Chamath, or would you like me to do it?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Today's cryptography will not survive: it is not mostly broken yet but is on the road to being broken, and no encryption standard will prove defensible.",
+      "category": "AI",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next 12 months (no horizon given)",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "Public demonstration that widely used encryption (e.g., RSA, ECC or post-quantum standards) can be broken in practice.",
+      "stated_confidence": "we're on the road",
+      "confidence_bucket": "medium",
+      "quote": "Is it mostly broken? Not yet,",
+      "timestamp_seconds": 4302,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p09",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "As AI and automation spread, human-to-human services and live experiences will command a premium price.",
+      "category": "other",
+      "direction": "up",
+      "timeframe": {
+        "text": "next 12 months (no horizon given)",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "Spending and prices for in-person human services and live experiences rise faster than for automated alternatives.",
+      "stated_confidence": "I do think",
+      "confidence_bucket": "medium",
+      "quote": "I do think that humans are going to value humans far more.",
+      "timestamp_seconds": 4954,
+      "attribution_evidence_verified": "none",
+      "id": "JxMjFeuXS3w-p10",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, where it gets hacked? Do you think?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "There is a moderate possibility that Bitcoin gets hacked, and smart money treats it as when, not if.",
+      "category": "crypto",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next 12 months (no horizon given)",
+        "date": "2027-12-05",
+        "inferred": true
+      },
+      "resolution_criteria": "A public compromise of Bitcoin's cryptography (e.g., private keys derived from public keys) or of the network's security.",
+      "stated_confidence": "moderate possibility; when not if",
+      "confidence_bucket": "medium",
+      "quote": "I think it's a moderate possibility.",
+      "timestamp_seconds": 5111,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-p11",
+      "episode_id": "JxMjFeuXS3w",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": "1912459",
+      "quote_verified": "verified"
+    }
+  ],
+  "stock_implications": [
+    {
+      "claim": "Having Jensen back at the helm keeps Nvidia, a linchpin of the AI race, stable; his return added about a trillion dollars of market value in a day.",
+      "tickers": [
+        "NVDA"
+      ],
+      "company": "Nvidia",
+      "is_private": false,
+      "sector": "semiconductors",
+      "direction": "bullish",
+      "timeframe": "next 12 months",
+      "rationale": "Sacks argues that founder continuity removes a destabilizing risk for Nvidia and its ecosystem.",
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "I guess we have to go to you first here, Sacks.",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 995,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-s01"
+    },
+    {
+      "claim": "Nvidia's suppliers and customers made contingency plans while Jensen was out and will diversify away from single-source Nvidia risk.",
+      "tickers": [
+        "NVDA"
+      ],
+      "company": "Nvidia",
+      "is_private": false,
+      "sector": "semiconductors",
+      "direction": "bearish",
+      "timeframe": "coming months",
+      "rationale": "Chamath says the market will not reward single-source risk and expects customers to hedge with other silicon, which would erode Nvidia's dominance.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 1959,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-s02"
+    },
+    {
+      "claim": "Credit spreads widened after Jensen's removal and did not recover after his return, signaling a risk-off credit market.",
+      "tickers": [
+        "HYG",
+        "LQD"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "credit",
+      "direction": "bearish",
+      "timeframe": "near term",
+      "rationale": "Chamath treats the credit markets as the smart money and says they are pricing elevated risk in the AI trade.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "but owning a stake in Chamath",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 1835,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-s03"
+    },
+    {
+      "claim": "Politicians plan to use Congress to seize influence over AI models, chips, data centers and the whole technology stack.",
+      "tickers": [
+        "SMH"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "semiconductors",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "Friedberg expects much more government intervention in the AI industry, which would weigh on semiconductor and AI infrastructure names.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Let me bring you in here, Friedberg.",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 1697,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-s04"
+    },
+    {
+      "claim": "All software becomes cybersecurity as AI agents constantly probe systems, which forces continuous refactoring and changes to encryption.",
+      "tickers": [
+        "CIBR",
+        "HACK"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "cybersecurity",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "If cybersecurity becomes the core of all software, demand for security products and services should grow.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, when you see a man of science here",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 3980,
+      "note": null,
+      "attribution_evidence_verified": "flagged",
+      "id": "JxMjFeuXS3w-s05"
+    },
+    {
+      "claim": "Software as something you buy, install and run is over; AI will generate software dynamically.",
+      "tickers": [
+        "IGV"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "software",
+      "direction": "bearish",
+      "timeframe": "multi-year",
+      "rationale": "If AI generates software on demand, the traditional packaged-software model loses relevance.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, when you see a man of science here",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 4011,
+      "note": null,
+      "attribution_evidence_verified": "flagged",
+      "id": "JxMjFeuXS3w-s06"
+    },
+    {
+      "claim": "There is a moderate possibility that Bitcoin gets hacked, and smart money is positioned for when, not if.",
+      "tickers": [
+        "IBIT"
+      ],
+      "company": "Bitcoin",
+      "is_private": false,
+      "sector": "crypto",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "AI-driven advances against cryptography threaten Bitcoin's security model, and Chamath reads Bitcoin's price as reflecting that risk.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, where it gets hacked? Do you think?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 5111,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "JxMjFeuXS3w-s07"
+    }
+  ],
+  "macro_themes": [
+    {
+      "theme": "investing",
+      "stance_summary": "The hosts praised Buffett's integrity and circle-of-competence discipline, while Sacks noted he succeeded by avoiding tech and disruption.",
+      "speakers": [
+        "David Sacks",
+        "Chamath Palihapitiya",
+        "David Friedberg"
+      ],
+      "timestamp_seconds": 116
+    },
+    {
+      "theme": "media",
+      "stance_summary": "Sacks argued the Chinese-spy honeypot narrative about Jensen has been walked back and that the NYT laundered one government faction's view.",
+      "speakers": [
+        "David Sacks"
+      ],
+      "timestamp_seconds": 1112
+    },
+    {
+      "theme": "ai regulation",
+      "stance_summary": "Friedberg sees politicians using the AI-race framing to take control of the AI stack; Chamath sees government intrusion as pressure on the sector.",
+      "speakers": [
+        "David Friedberg",
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 1503
+    },
+    {
+      "theme": "credit markets",
+      "stance_summary": "Chamath said credit spreads stayed elevated and nearly seized before Jensen's reinstatement, signaling a risk-off view of the AI trade.",
+      "speakers": [
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 1835
+    },
+    {
+      "theme": "china",
+      "stance_summary": "Sacks argued chip export policy was continuous from Biden to Trump and has since tightened to effectively no chips to China; Jason framed the AI race with China as existential and Chamath called that hyperbolic.",
+      "speakers": [
+        "David Sacks",
+        "Jason Calacanis",
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 2268
+    },
+    {
+      "theme": "ai capex",
+      "stance_summary": "Sacks criticized moratoriums that killed US data center projects and argued compute buildout is a national security priority.",
+      "speakers": [
+        "David Sacks"
+      ],
+      "timestamp_seconds": 2928
+    },
+    {
+      "theme": "cybersecurity",
+      "stance_summary": "AI math breakthroughs raised fears that encryption could be broken; Friedberg expects software to be rebuilt around security, and Chamath says to assume cryptography is broken.",
+      "speakers": [
+        "David Friedberg",
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 3436
+    },
+    {
+      "theme": "crypto",
+      "stance_summary": "Chamath called crypto a speculative game that is being undone and sees a moderate, when-not-if possibility of Bitcoin being hacked.",
+      "speakers": [
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 3158
+    }
+  ],
+  "polymarket_candidates": [
+    {
+      "prediction_id": "JxMjFeuXS3w-p01",
+      "question": "Will Elizabeth Warren become chair of the Senate Banking Committee in 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.9,
+      "search_keywords": [
+        "Elizabeth Warren Banking Committee",
+        "Senate Banking chair",
+        "Senate control 2027"
+      ]
+    },
+    {
+      "prediction_id": "JxMjFeuXS3w-p06",
+      "question": "Will the US approve Nvidia chip sales to China before the end of 2027?",
+      "hosts_answer": "no",
+      "implied_probability": 0.2,
+      "search_keywords": [
+        "Nvidia China chips",
+        "Nvidia China export",
+        "H200 China"
+      ]
+    },
+    {
+      "prediction_id": "JxMjFeuXS3w-p11",
+      "question": "Will Bitcoin's cryptography be publicly broken or hacked by December 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.3,
+      "search_keywords": [
+        "Bitcoin hacked",
+        "Bitcoin quantum",
+        "Bitcoin cryptography"
+      ]
+    }
+  ],
+  "analyzed_at": "2026-12-05T08:04:17Z",
+  "model": "claude-opus-5-5",
+  "backend": "claude-code",
+  "chunked": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 25601,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 37403,
+    "thinking_tokens": 16757,
+    "cost_usd_equivalent": 0.811252,
+    "duration_ms": 207342,
+    "calls": 1
+  },
+  "quote_verification": {
+    "checked": 25,
+    "verified": 25,
+    "flagged": 0,
+    "dropped": 0
+  },
+  "attribution_check": {
+    "items": 32,
+    "cited": 31,
+    "verified": 26,
+    "out_of_window": 5,
+    "dropped": 0,
+    "downgraded": 0,
+    "claimed": {
+      "high": 14,
+      "low": 1,
+      "medium": 17
+    },
+    "final": {
+      "high": 14,
+      "low": 1,
+      "medium": 17
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:21:59Z",
+  "updated_at": "2026-12-05T08:04:17Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -495,6 +495,22 @@
       "last_error": null,
       "transcript_source": "podcast-whisper:small.en",
       "analyzed_at": "2026-11-21T07:24:41Z",
+      "matched_at": null,
+      "chapters": []
+    },
+    "JxMjFeuXS3w": {
+      "video_id": "JxMjFeuXS3w",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "published_at": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
+      "duration_seconds": 5200,
+      "status": "analyzed",
+      "discovered_at": "2026-12-05T07:47:04Z",
+      "transcript_attempts": 1,
+      "last_attempt_at": "2026-12-05T08:00:48Z",
+      "last_error": null,
+      "transcript_source": "podcast-whisper:small.en",
+      "analyzed_at": "2026-12-05T08:04:17Z",
       "matched_at": null,
       "chapters": []
     }

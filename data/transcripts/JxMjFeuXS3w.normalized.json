@@ -1,0 +1,1055 @@
+{
+  "video_id": "JxMjFeuXS3w",
+  "language": "en",
+  "source": "podcast-whisper:small.en",
+  "is_generated": true,
+  "source_detail": "libsyn ALLIN-E299_Ch.mp3; podcast 5200s vs youtube 5200s; small.en int8 rtf=0.16 hotwords",
+  "paragraphs": [
+    {
+      "start": 0.0,
+      "end": 29.92,
+      "text": "All right, everybody. Welcome back to the number one podcast in the world. It's episode 299 of the All-In Podcast. With me, the Core Four. You demanded it. We listen. The Core Four here every week. And rest in peace, Warren Buffett passed away on Tuesday, the age of 96. Chamath, you actually got to meet Warren Buffett and Sacks, you were there as well, I believe. Any reflections on the passing?"
+    },
+    {
+      "start": 30.0,
+      "end": 61.3,
+      "text": "Of the Oracle of Omaha. Everybody eventually dies. We're all going to the same place act accordingly. Buffett said it well. He said, everybody eventually dies. And you're going to be remembered for how you treated people when nobody was looking. And you chose to absolutely disregard that advice. When we die, and we do an open funeral call, I will take the over that I have way more people at mine than yours."
+    },
+    {
+      "start": 61.34,
+      "end": 88.98,
+      "text": "Yeah, that's that's because they're gonna be there to collect the money you owe them. But seriously, Sacks, any thoughts here? You got to meet him one time. And yeah, obviously, he was a giant in the field. Yeah, so he's one of the greatest investors who ever lived, obviously amazing returns, I think he averaged like 20% a year over what is it five or six decades 19.9 over 64."
+    },
+    {
+      "start": 89.14,
+      "end": 115.1,
+      "text": "Yeah, whereas the market return was around 10% over that time. So I mean, he just consistently beat the market tremendous investor, apparently did it with tremendous integrity. You know, he was tough, but he had a few close calls. Well, people seem to regard him as being tough, but very fair and conducting himself with integrity. And, you know, everyone's seen his interviews, he was sort of a font of wisdom."
+    },
+    {
+      "start": 116.22,
+      "end": 141.14,
+      "text": "I will say, I mean, this is not a criticism, but the truth of it is he made his money in a way by betting against tech or betting against disruption. His whole investment style was to find names that he could hold for decades. And his criteria, one of them was that he didn't want them to be disruptable. Even if they got poor management in for a while, he said he wanted his companies to be able to be run by monkeys, because one day they could be."
+    },
+    {
+      "start": 141.58,
+      "end": 160.18,
+      "text": "And so he wanted ever. Yeah, he looked for durability was maybe the thing he prized. Pounding durability, I think. And he said, don't bet on tech companies, because they're too disruptive. He couldn't tell which ones were going to last. And so he was never really a tech investor. If you look at like the world's richest people, pretty much it's all tech people in Warren Buffett."
+    },
+    {
+      "start": 160.82,
+      "end": 188.74,
+      "text": "He was sort of the one who managed to do extremely well, avoiding tech. And I think towards the end, he finally got invested in Apple and Google. But the reason he did that is because he thought by that point that becomes so durable, he thought they were pretty much indestructible. So it's a very different style of investing. But look, he sort of universally regarded for his wisdom and integrity. And we got to experience it when we did that lunch. Do we ever have that photo, Chamath, of us at that at that lunch that we did?"
+    },
+    {
+      "start": 188.86,
+      "end": 213.54,
+      "text": "I want to say something just leading into this. He was an absolute, absolute hero of mine. Absolute. And I was very afraid to go to this lunch because I didn't want to meet him. Because I thought, if you meet your hero, and he's not like what you've constructed in your brain, right, this image of this person, it's just going to be a real letdown."
+    },
+    {
+      "start": 214.54,
+      "end": 241.58,
+      "text": "And so I was really nervous. And I didn't really say much. And I didn't really get out what I wanted to get out. But the thing that he said that that has had the most impact on me is you have to find what is your passion and core competence, and then just never deviate. And what somebody else's is is not what yours is."
+    },
+    {
+      "start": 242.06,
+      "end": 264.22,
+      "text": "And I know it sounds so simple, but it is so easy to get distracted and want what somebody else has or what somebody else is doing. And the opposite side of what Sacks said is he kind of stick to what he knew. And he was really, really rewarded. So is it that he was rewarded for being anti tech? I don't know. But he was definitely rewarded for sticking to his knitting."
+    },
+    {
+      "start": 264.5,
+      "end": 299.82,
+      "text": "This is what he referred to as a circle of competence, right? Like knowing your circle of competence. Circle of competence. Knowing when you're sharing outside of it, right? And I think that was a compounders. I think he really liked those businesses, right? And the durable businesses. Friedberg, any thoughts there on the passing? I met him a bunch of times. I've had a couple of meals with him. Very straightforward guy, easy to talk to and obviously quite brilliant. I think to Chamath's point, the thing I really appreciated about him. He's a lot like he reminds me of Giro and the documentary Giro dreams of sushi."
+    },
+    {
+      "start": 300.74,
+      "end": 326.74,
+      "text": "He had his craft and he mastered his craft and he was humble about it and he was satisfied doing it and he didn't live a life of exuberance. It wasn't about the fame and it wasn't about the exuberant life and it wasn't about luxury and it was about the principles of the work and he loved it. And he was a simple man in that sense, but he mastered his craft. Very profound way of living."
+    },
+    {
+      "start": 326.98,
+      "end": 354.7,
+      "text": "And he really did create a community and this Woodstock of capitalism, which he doesn't get a lot of credit for, but really inspired a lot of people to buy that one share, to write it, to hold it, to learn about it in a very positive way. I think in terms of being an advocate for capitalism and the quotes are so great. Like I did a little research on the quotes as people were doing these remembrances online."
+    },
+    {
+      "start": 355.34,
+      "end": 381.02,
+      "text": "One I love, it's far better to buy a wonderful company at a fair price than a fair company at a wonderful price. Fantastic. I think he got that one from Charlie Munger. I think he credits Charlie Munger who died a couple of years ago and they were obviously long term partners for decades and decades. But I think Buffett credits Munger for that shift in his career when at the beginning of his career, he was just kind of, it was almost more like a hedge fund where he was looking for deals, you know."
+    },
+    {
+      "start": 381.42,
+      "end": 402.02,
+      "text": "And Munger encouraged him to don't worry about trying to get a short term arbitrage on, you know, not a great company, try to just get in at a fair price on a great company that you can hold for decades. And that's kind of when his mindset shifted and then he bought Berkshire Hathaway, which was a textile mill of all things."
+    },
+    {
+      "start": 402.02,
+      "end": 421.22,
+      "text": "But it gave him the vehicle to be able to do that super long term style investing. Yeah. Do you know the story behind Berkshire? It's one of the best stories. Go ahead, tell him. Berkshire is a textile mill and the CEO does a tender offer and communicates with Buffett and says, we're going to do the tender offer at $11.50 a share."
+    },
+    {
+      "start": 422.22,
+      "end": 443.9,
+      "text": "And the tender notice comes out a few weeks later and Buffett gets it in the mail and he had ticked off an eighth. So instead of buying it at 11 and four eights or 11.50, he was trying to buy it at 11 and three eights. And Buffett was so annoyed by trying to get Jip for the eighth of a penny that he went down and he started to accumulate the stock, bought the company and then Berkshire was born."
+    },
+    {
+      "start": 444.18,
+      "end": 462.62,
+      "text": "And he has the actual physical letter. And it's framed and it's on the wall and you can see it, which was very cool. But that whole company existed because of one of an eighth of an eighth of a dollar that this guy tried to get it over on Buffett. And Buffett was like, I'm not having it. You said 11.50."
+    },
+    {
+      "start": 462.82,
+      "end": 484.78,
+      "text": "I'm not selling it up to three eights instead, bought the whole thing. I have to say I do like our style of investing better. I mean, I'm not saying we're better than Buffett. I'm just saying it's kind of nice to be able to write checks into these startups and you don't have to worry about whether they make or beat two cents a share or whatever in a given quarter."
+    },
+    {
+      "start": 484.78,
+      "end": 503.02,
+      "text": "Right. It's about are they going to be huge or zeros? And you can tolerate having a lot of zeros because it'll be that one company in your portfolio that does better than everything else. It basically becomes a home run. I mean, again, I'm not saying that's a better asset class or we're better than a different. It's different."
+    },
+    {
+      "start": 503.02,
+      "end": 524.26,
+      "text": "And it's a lot more fun, I think, to participate in what we're doing. The power law is what you're referring to like one, the Pareto principle, the power law. And he was the opposite of that. Yeah. Go ahead, Chamath. He was he was sort of anti-tech. I actually think Sacks is saying something that's the really important thing, which is you got to do what you love because and I'm going to say something that maybe sound uncouth, but it's true."
+    },
+    {
+      "start": 524.94,
+      "end": 549.7,
+      "text": "In 10 or 15 years, very, very, very few people will actually say Buffett's name and zero people will remember exactly how much he was worth, which is to say that we all have these fleeting experiences. And so if you are not having fun in the way that you define fun, you are losing. And for him, the accumulation maybe was the game for him and he loved it."
+    },
+    {
+      "start": 549.98,
+      "end": 568.94,
+      "text": "And to you, Sacks, being a part of the disruption and being a part of new things and making new things is the passion. And so as long as you can focus on that, the amount of money that you make will not matter beyond a certain point. And everybody, you know, at least the four of us were lucky to be past that point."
+    },
+    {
+      "start": 569.46,
+      "end": 584.38,
+      "text": "The more you spend it on money, the more miserable you'll be. The more you spend it on doing the thing you love, the happier you'll be. And if you're in a position to be happy, be happy. Absolutely. Yeah. Nobody will remember how much money this guy had even even a year from now, maybe even actually next week."
+    },
+    {
+      "start": 584.42,
+      "end": 601.54,
+      "text": "Nobody will know. You mean no one's going to remember that he made one hundred fifty seven point two billion dollars. Exactly. I'm going to ask you again in a week and you will not remember. No, I think that was Wise Words by Chamath. Yeah. Wise Words. This is your Wise Words from Chamath. This is another great one."
+    },
+    {
+      "start": 601.58,
+      "end": 619.38,
+      "text": "Our favorite holding period is forever. And now again, these are from the letters. So it could be Munger, could be Hammond. They seem to do that. Price is what you pay. Value is what you get. I love these quotes. Did you apply that to your hotel room? Hotel room. I would like to give a shout out to the Pendri."
+    },
+    {
+      "start": 620.18,
+      "end": 637.38,
+      "text": "The price is what you paid is zero. The value of what you got is nothing. Let me tell you something. If you want to understand the dynamics of free markets and regulatory capture, let me show us your room. Show us your room. This is the beautiful. It's the Pendri Hotel. Oh, my God. You're the best. I had a suite for the entire."
+    },
+    {
+      "start": 637.38,
+      "end": 654.26,
+      "text": "You do not have a suite. I had a suite. And I downsized one room because my family left. But let me tell you something. I appreciate you sweet shaming me. Why didn't you leave and have the bed made? Because I'm working on preparing the world. How do you think we are number one? It's because I prep and you show up 20 minutes late."
+    },
+    {
+      "start": 654.42,
+      "end": 668.62,
+      "text": "But let me thank you for sweet shaming me because as a function of you sweet shaming me now, the Pendri Hotel, the John who hotel, when I shout them out, they're upgrading me left and right. Anybody who like this, they didn't update you. I didn't even know you were in a hotel room. That looks like a professional office there."
+    },
+    {
+      "start": 668.62,
+      "end": 685.1,
+      "text": "I got to say you did the background maxing perfectly there. That was a Nick was we did a little background maxing for me. Can I make one other observation on the Buffett thing? Can we just go back to that photo? Because I observe something that other people might have missed. And I'm wondering if you guys can see what I see."
+    },
+    {
+      "start": 685.22,
+      "end": 707.18,
+      "text": "I think zoom in on it. I saw it. Zoom in zoom in on Sanders name tag. Yeah, please. Can we get in there because it does. Yeah. Yeah. OK, what is that? What is that? So this is the back story was when we organized this lunch, the only way that he would do it. Was if people would consider donating to Hillary's campaign."
+    },
+    {
+      "start": 707.42,
+      "end": 725.38,
+      "text": "And right. I think that's what happened. So it was like I saw I saw that name tag and I'm like, oh, that's how I donated to Hillary Clinton. The media for 10 years has always pointed out Sacks was a Hillary Clinton supporter because it's in some efforts. I'm like, oh, that's how it happened. We went to some lunch with Buffett and we had to make a donation."
+    },
+    {
+      "start": 725.62,
+      "end": 748.11,
+      "text": "It's a question we asked you. And I want an honest answer here. Do you think that Buffett would be as universally revered, especially in the press as he is if he was a Republican? No, he was a Republican. I actually didn't. I assumed he was a Republican. I'll be honest. He would be considered a rapacious capitalist if he was a Republican."
+    },
+    {
+      "start": 748.27,
+      "end": 770.03,
+      "text": "I think there's a lot of truth in that. I mean, I wonder today if someone can be a Warren Buffett in terms of that stature and that universal recognition. I think it's more difficult today because I think, look, I think Buffett in terms of his values, believed in most of the things that we believe in. Definitely wasn't a DSA type liberal by any means, but he basically supported the Democratic establishment."
+    },
+    {
+      "start": 770.07,
+      "end": 787.03,
+      "text": "And I think if you don't do that, I do think that your reputation comes under attack in a way. That's different. I do think that Republicans do get called out. Look at what's going on with Elon. He gets a different era, though. Right. Like, I mean, that's kind of what I'm saying. Yeah. Being a Clinton era Democrat means you're a moderate."
+    },
+    {
+      "start": 787.31,
+      "end": 804.11,
+      "text": "And if you look at how Trump has led the country, he's kind of Clinton-esque. He's very pro and Obama. This is not a critique of his politics, because I think like I'm saying, you know, you look back and Bill Clinton in the 1990s today would be a Republican. I mean, that's just the truth. Absolutely. So this is not a critique."
+    },
+    {
+      "start": 804.11,
+      "end": 822.03,
+      "text": "I'm just saying that I do wonder whether it was a necessary part of Buffett's formula that he was willing to basically tip the hat to the Democratic Party establishment. And that the reward for that is you get better media, you get better press. And I do think that if he is a Republican, I think it would not be the same."
+    },
+    {
+      "start": 822.19,
+      "end": 844.39,
+      "text": "I think it's probably that he. That's the problem with the mainstream media. I mean, that's just the reality. The fact is, he was very probably pro-worker and pro-America and the middle class. And that's what it meant to be a Democrat back then, which is kind of what it means to be a Republican now, is that you're pro the middle class, you're pro the working individual in America, the middle class and the blue collar workers."
+    },
+    {
+      "start": 844.39,
+      "end": 874.63,
+      "text": "It just flipped parties. But get to the doctor. Yeah, it's time to go to the doctor. All right. Jensen is back as CEO. We took Thanksgiving week off. So this is the first time we're on air post President Trump and J.D. Vance intervening and pushing NVIDIA's board to restate Jensen as the CEO of NVIDIA. White House assured board members last week that Jensen had not broken any national security laws in his first week back."
+    },
+    {
+      "start": 874.87,
+      "end": 895.63,
+      "text": "He had to face two high stakes congressional hearings. We taped on Thursdays, as you know, and published on Fridays. So today he just wrapped up when we're taping here the open testimony and he did a closed testimony on Tuesday. The House Foreign Affairs Committee and the CCP Committee had a closed door hearing that lasted over 11 hours."
+    },
+    {
+      "start": 895.83,
+      "end": 921.43,
+      "text": "And today there was one of these performative gotcha five minute at a clip. This is a yes or no question moments with the Senate Banking Committee. And that was live streamed to the public. What we learned from the 11 hour marathon on Tuesday was that Alice Wong obtained unsupervised access to his smartphone and computer. That doesn't mean she hacked it, but she had access to it."
+    },
+    {
+      "start": 922.63,
+      "end": 951.39,
+      "text": "Jensen had no knowledge evidence that Alice was a Chinese spy and he was wondering why he wasn't read in. And Jensen admitted chip smuggling, this according to reports, had occurred. He referred to it as a complex problem due to supply chain complexities. I guess we have to go to you first here, Sacks. Jensen being back in the seat and Trump and J.D. Vance pushing for him to be returned."
+    },
+    {
+      "start": 951.43,
+      "end": 976.99,
+      "text": "Was that in the best interest of obviously it's in the best interest of shareholders. I'm not going to see that. Was that in the best interest of America in the race for super intelligence or do you feel like it was overreach in some way when you saw that happen? Were you surprised like most people were? Look, I mean, Jensen made a chip that's so great that Washington wants to export control it."
+    },
+    {
+      "start": 977.31,
+      "end": 994.79,
+      "text": "So we have to remember that now that doesn't give anyone permission to break the export controls if he did. And he denies that he did. And we need to see evidence of what actually happened there. But what's indisputable is he created a chip that has given us a multi-year lead in the race at that layer of the stack."
+    },
+    {
+      "start": 995.39,
+      "end": 1022.63,
+      "text": "And so I think that if there's not evidence here of him participating in a crime, I think it would be a great loss for America to not have this founder at the helm of Nvidia. I mean, again, we want Nvidia to be Huawei. It can only help the Chinese if Nvidia becomes destabilized without its founding CEO. And you saw the markets were melting down when that happened."
+    },
+    {
+      "start": 1022.63,
+      "end": 1044.15,
+      "text": "And when he came back, just Nvidia share price went up by a trillion dollars in one day. And look, this is not about stock market value. It's about the fact that Nvidia is one of our most important companies, is certainly one of the most strategic companies in the A.I. race. If it becomes destabilized, America loses a big advantage and it could have a huge impact on the economy."
+    },
+    {
+      "start": 1044.15,
+      "end": 1067.75,
+      "text": "So I think that the president was looking out for the American economy. That's why he did what he did. We don't have all the facts yet. But again, I think the president truthed out today, he said, look, the Senate should do its inquiry. Be fair, be tough, be concise. And if there's no crimes here that are proven that he participated in or knew about, let him go back to work."
+    },
+    {
+      "start": 1067.75,
+      "end": 1090.83,
+      "text": "That's what's in the interest of the country. I think that's right. I think that's the answer to your question. OK. Jacob, let me just go back to where we were a few weeks ago, which last time we talked about this. I basically said that there were two tracks here, two ops, right? One was the smuggling, right? The alleged smuggling, you got this investigation into Megaspede and whatever they were doing, whatever Alice Wong was doing."
+    },
+    {
+      "start": 1091.07,
+      "end": 1112.55,
+      "text": "And we need to get all the facts on that. That's what I said a few weeks ago. I still believe there should be an investigation. We should get all the facts. We need to get to the bottom of that. Nobody supports smuggling of leading edge chips if that was what was going on. But there was a second track or op as well that we talked about, which was the allegation that Jensen had been honeypotted by a Chinese spy."
+    },
+    {
+      "start": 1112.83,
+      "end": 1138.03,
+      "text": "And the very specific allegation, going back to the original Your Time story, was that the MSS, the Chinese Ministry of State Security, had essentially recruited an agent to entrap or honeypot Jensen in this relationship and thereby to get access to national security secrets. There's been a lot of subsequent reporting on that and suffice it to say that that narrative, let's say the strong version of that narrative has fallen apart."
+    },
+    {
+      "start": 1138.03,
+      "end": 1163.87,
+      "text": "You got the Wall Street Journal just the other day writing an article and I say after The New York Times, the Wall Street Journal is the strongest in this whole honeypot allegation. The headline of their latest article on this is no evidence China orchestrated Jensen Wong's affair, officials brief Congress. So now you have all these officials, the different intelligence agencies saying that, look, she may have had contacts with the MSS."
+    },
+    {
+      "start": 1164.07,
+      "end": 1185.23,
+      "text": "They may have talked to her, but she was not an agent working for the MSS. This relationship was not instigated by China. Those are the facts. So how did this whole thing begin? It began with this feeding frenzy in the media that Jensen had been honeypotted by this Chinese spy. Now Chinese spy is being walked back. They say alleged or suspected."
+    },
+    {
+      "start": 1185.27,
+      "end": 1201.31,
+      "text": "Frankly, that word alleged now is doing a lot of work. I think if they're being a little bit more honest, they could say potential or suspected asset. That would be a little bit more fair. But the fact of the matter is that that Chinese spy narrative now has been rejected by all the intelligence officials, all the intelligence agencies."
+    },
+    {
+      "start": 1201.31,
+      "end": 1219.91,
+      "text": "Everyone has been willing to go on the record. And all The New York Times has to support its point of view is anonymous sources saying things. And even The New York Times, which has tried to stand by this story, is now writing subsequent stories saying, well, what is a spy exactly? They're trying to redefine what we're back to."
+    },
+    {
+      "start": 1219.91,
+      "end": 1240.19,
+      "text": "I think you said it right there. There are assets and there are spies. And I think just in common language, you would say a spy is somebody who has been trained in the act of spycraft and sent out like a soldier. You could put them as a full time employee of the state. And an asset is somebody who gets flipped, subsequently who has a job in the real world, but isn't part of the security apparatus."
+    },
+    {
+      "start": 1240.19,
+      "end": 1257.99,
+      "text": "They're just an asset that gives them information. It's pretty clear they started with spy. We've now moved to asset. Yeah. And let me just make my final point on this. Here's what I'm trying to get at here is that we now have all these officials and politicians saying, well, it's not about the spy or the sex. It's about the smuggling."
+    },
+    {
+      "start": 1258.03,
+      "end": 1280.91,
+      "text": "Okay, fair enough. But there was originally an investigation into the smuggling. I mean, Megaspede was already under investigation. The DOJ was looking into it. Apparently there were already indictments. Again, that was being fully investigated. And it was also reported in the New York Times already. That investigation was ongoing. What made this into an international incident? What created this feeding frenzy?"
+    },
+    {
+      "start": 1280.91,
+      "end": 1302.03,
+      "text": "What is the reason why we have these hearings today? It was because of this spy narrative, this honeypot narrative that has now been walked back and yet there's no recognition. And where did that come from, Sacks? That in all likelihood, it came from Marco Rubio, according to reports, and the China Hawks inside the administration. So the New York Times didn't just make this up out of thin air."
+    },
+    {
+      "start": 1302.03,
+      "end": 1332.23,
+      "text": "They were given this information and they ran with it. They are, despite any criticism we can give them, and there's plenty. They're not going to put themselves out there if they don't have their eyes and dotted and their T's crossed on that basic fact. They have credible sources clearly from inside the administration or the intelligence services. But what I object to about the New York Times is that they when they report a story like this, they are just laundering the point of view of their anonymous sources."
+    },
+    {
+      "start": 1332.23,
+      "end": 1358.79,
+      "text": "And they never make that clear. They never make it clear that there's other people in the government who have a different point of view. The Washington Post did that. CNN, Natasha Bertrand, as well, sourced in the Deep State, they put out subsequent stories saying, you know what, there are other factions of the government, of the intelligence services that have a different point of view. The New York Times represented this just as the truth, as the facts, as opposed to the point of view of one faction in the government."
+    },
+    {
+      "start": 1358.95,
+      "end": 1374.39,
+      "text": "That there could have been an agenda, yes. They left out that entire part. And the problem I have with the New York Times isn't that they sometimes get the story wrong, it's that they will never do a correction. I mean, this has been my experience with them. And this is why they're writing articles about how, well, what's the definition of spy anyway?"
+    },
+    {
+      "start": 1374.63,
+      "end": 1406.91,
+      "text": "They're trying to stick with this narrative now that the rest of the intelligence community has walked back. Let me bring you in here, Friedberg. The intervention by the president, pretty provocative, unique moment in the history of the country. If you believe that we are on the cusp of super intelligence and this will dovetail with other stories we're about to talk about, if you actually believe that this is in some way analogous to, say, the Manhattan Project, Oppenheimer, et cetera, that we're in a very existential race for the future of humanity."
+    },
+    {
+      "start": 1406.91,
+      "end": 1425.59,
+      "text": "I actually believe that with the race for super intelligence. And we see that in the math problems being solved. And the cryptography story we're about to get to, then losing any member of the super team that is analogous to the super team that built the atomic bomb will be untenable for America. Let me just say it that way."
+    },
+    {
+      "start": 1425.59,
+      "end": 1464.43,
+      "text": "So when you're assessing this, the president's actions and intervening, which is pretty provocative. What's your take on Jensen's importance? This has come up over and over again as a concept. Like, do they need Jensen? Is this key man that key? And then what do you think of the president stepping in here? Look, I think it's probably the wrong framing because from my view, I don't think this is like the Manhattan Project or the Apollo mission, both of which were government programs, government funded, government run, government organized with a singular goal or outcome, build a bomb land on the moon."
+    },
+    {
+      "start": 1465.55,
+      "end": 1502.71,
+      "text": "This is part of a continuum of technology development that's been going on for decades and it's happening outside of government. It's happening in the free market. It's happening in a capitalist economy. It's being driven and succeeding because of the forces of the market and the entrepreneurism of the individuals that we enable and allow uniquely in the United States to build and develop and innovate and succeed, which other places do not like Europe, like China, where they have not delivered the same outcomes that we have at the same time."
+    },
+    {
+      "start": 1503.99,
+      "end": 1538.9,
+      "text": "I think that this technology is a real threat to the functioning of the state itself. I think that is the core motivation for the aversion to the success of AI by politicians, because it is more powerful than the government. It becomes something that is distributed into the hands of individuals around the world that gives them the ability to do things without the government and the politicians really don't like it."
+    },
+    {
+      "start": 1538.94,
+      "end": 1569.9,
+      "text": "The state as an entity fears that it is a challenge to the state. And you're talking here specifically about the United States, which has a free market economy doing this. I'm talking about the state, which is the state of the EU, the state of the CCP, the state of the United States government. I think the idea of the state, which is more powerful and has control and authority over the group of individuals, that the model of the modern state is kind of a unique model."
+    },
+    {
+      "start": 1570.42,
+      "end": 1598.74,
+      "text": "Remember, we had monarchies and we had city states and we have different systems of structure of power. The modern state, I think, is at risk by AI. And so I think that's where a lot of the motion comes from. I don't think it's about the government, the US government. Like think about these politicians. You can watch the Jensen thing this morning and there were large numbers of politicians suddenly stating that we're in an AI race with China that scoffed at that statement months ago."
+    },
+    {
+      "start": 1599.54,
+      "end": 1625.66,
+      "text": "But it now fits the narrative for them to take the guy out and they want to take out the industry. And if you pull up Elizabeth Warren's closing statement and she's going to be the chair of the banking committee next year. That they had good customers. I think you said you were delighted today in answer to Mr. Kim's question."
+    },
+    {
+      "start": 1625.66,
+      "end": 1645.54,
+      "text": "No, we were talking about when mega speed was formed. When mega speed was formed. We'll go back and check the record. You were delighted back then, but you didn't want to mention today. You should not be left in charge of writing your own rules and investigating yourselves when things go wrong. The American people are not delighted. It is appalling and it is outrageous."
+    },
+    {
+      "start": 1645.54,
+      "end": 1673.38,
+      "text": "And Congress is going to stop your company from endangering our national security. That's, I think, where this all ends up. Elizabeth Warren and other politicians want Congress to stop this company and they want Congress to ultimately seize the influence over the models, the chips, the data centers, and the entire technology stack. And we can debate whether that is good or bad."
+    },
+    {
+      "start": 1673.38,
+      "end": 1697.74,
+      "text": "But I think that's the fundamental underlying motivation and objective with all of this. And I don't think it's about Jensen being super team lead for the United States on winning an AI race. I think the framing of the AI race allows this seizure of private industry, this seizure of technology, this control system. And I think that that's where this is all headed."
+    },
+    {
+      "start": 1697.86,
+      "end": 1721.1,
+      "text": "And I think that this is the tip of the iceberg of what's probably a big effort to follow. This is just the opening gambit. And I think there's probably a lot more to come. Well, Trump has talked about not nationalizing Nvidia, but owning a stake in Chamath. And I guess just right off the bat, do you think that the race for super intelligence here is existential for democracy in the world, for humanity?"
+    },
+    {
+      "start": 1721.3,
+      "end": 1742.54,
+      "text": "And then what do you think of Jensen? I think everybody wants to understand what we all think about him being restated and the way he was reinstated. The statement that a specific technology is existential, I think it's hyperbolic. I think the reality is there is a lot of really good stuff that can come out of AI. There's a lot of long tail bad stuff that can come out of AI."
+    },
+    {
+      "start": 1743.9,
+      "end": 1766.18,
+      "text": "It's no different than other forms of software, except that the cycle time to do those things is much faster. And in as much as we want societal improvement, we need free markets to do their thing with reasonable checks and balances so that if they say things that aren't true, there's consequences. But will democracy fail in the next five years in one way or the other?"
+    },
+    {
+      "start": 1766.18,
+      "end": 1784.02,
+      "text": "I don't think it will. And so I don't think those are the stakes. And part of why I get to that answer is it's important to take the emotion out of it when things like this happen and actually look at signals that are more reliable than wants and desires. Am I on the in team? Am I on the inside?"
+    },
+    {
+      "start": 1784.02,
+      "end": 1810.66,
+      "text": "Am I on the field versus out of the field? Instead, one good way to think about this is what do the dispassionate people that have a lot of money at stake say and how are they voting? Not to use a colorful term, but I think it makes sense here. You can't lose your virginity. And what I mean by that is the world of three weeks ago when Jensen was the king of the king of the kings will not come back even with him at the helm of the company."
+    },
+    {
+      "start": 1810.66,
+      "end": 1835.5,
+      "text": "And you can see that in the financial markets. And that's not me prognosticating a desire one way or the other, but it's just observing. And what I mean by this is Nick, you can show the first chart. There's been a really interesting decoupling. And the decoupling has happened in two ways. The first is that the equity markets have become mostly retail oriented and largely momentum driven."
+    },
+    {
+      "start": 1835.5,
+      "end": 1860.42,
+      "text": "I would postulate that that is not where the smart money is. I would say that the smart money is in the credit markets, the very dispassionate money and the massive large scale capital. And what's interesting is credit spreads have risen since the announcement to when he's returned. And it's an important question worth asking independent of what you think about whether he returned or not."
+    },
+    {
+      "start": 1861.14,
+      "end": 1888.98,
+      "text": "Why are the credit markets behaving this way? And I think what they're trying to demonstrate is that there are two factors that are problematic in AI right now that people need to couple with. Number one is the AI trade is largely directionally all about the GDP of the United States. And within that, there's cracks. And if you go to the second chart, Nick, this sort of shows you what the cracks are."
+    },
+    {
+      "start": 1888.98,
+      "end": 1914.42,
+      "text": "You're starting to see the very smart money trying to sort out and figure out what is actually going on here. So what does this say? It says that this is path independent of one individual. OK, so that's a very important observation. The second is between November 12th and November 23rd. The key question is not what happened inside of NVIDIA because now that's well documented."
+    },
+    {
+      "start": 1915.42,
+      "end": 1940.42,
+      "text": "The question is, what were the conversations like at Dell, at SK Hynix, at Samsung, at all of the other ODM's, at all of the suppliers? And those questions were probably around, oh, my gosh, this grand figure who was the pinnacle of our industry, who kept this all thing together, is no longer here. What do we do? Right, Jason?"
+    },
+    {
+      "start": 1940.42,
+      "end": 1959.38,
+      "text": "And this is what I mean by they crack the egg on contingency planning. And then 13 or 14 days later, they go, oh, thank God. But what do they do with those plans? Because I suspect that if you're not a complete moron, you put a plan together. Do you just put the plan back in the shelf and say, forget about this?"
+    },
+    {
+      "start": 1959.38,
+      "end": 1984.94,
+      "text": "Let's forget that this ever happened. Or do you start to hedge? And I think what the market is trying to tell us is that we are not going to reward single source risk. We're going to want to see diversification. We're going to want to see risk management. For example, if you're a model company that you can run on heterogeneous forms of silicon at scale."
+    },
+    {
+      "start": 1985.9,
+      "end": 2010.86,
+      "text": "And those are the kinds of things that I think have to now get sorted out. The real questions are on both sides of NVIDIA, the suppliers and the distributors and the end users. What are they doing with the plans that they started to develop on November the 11th through November 23rd? What are they going to do? And that's going to take months and months to get into the water table."
+    },
+    {
+      "start": 2011.3,
+      "end": 2032.86,
+      "text": "And my suspicion is what the market is betting is that the consequences are not zero. Number one. And then number two is this trade is tenuous because of what Friedberg said. There is an existential sort of Damocles that is a combination of societal anger and government mistrust over this entire sector. And they're going to try to insert themselves."
+    },
+    {
+      "start": 2032.86,
+      "end": 2055.22,
+      "text": "And as they do that, it's going to create pressure on this industry. That is why you see that the smart market, the credit market is saying this is a risk off market, irrespective of what the equity market does. That's my observation sitting. Yeah. Well, I mean, Jensen coming back, I think, does eliminate one concern, which was a lot of the handshake deals."
+    },
+    {
+      "start": 2055.22,
+      "end": 2075.26,
+      "text": "We have a chart here, I think, of all the investments he was doing. The Bank of Jensen was a very real thing over the last five years, Chamath, obviously. They participated in a lot of rounds. Here's a chart from our partners at AlphaSense. This chart was generated by Super Analysts, which is their AI agent. You can see the number of deals they did every quarter."
+    },
+    {
+      "start": 2075.26,
+      "end": 2100.58,
+      "text": "Obviously, Q4 here is not over, so there might be more announced, but that's also when this chaos landed. But they are the lead or co-lead in 38 rounds and they've invested in 187 companies across 224 rounds. This is a lot of money at stake, a lot of deals. Sacks. And so, NVIDIA plays in like three or four different ways with the ecosystem."
+    },
+    {
+      "start": 2100.58,
+      "end": 2120.46,
+      "text": "Obviously, the large language models are dependent on them. Open source was a major push by Jensen, a major push by Jensen. And we talked about it here and I kept bringing it up, like, hey, why is he buying all these open source platforms? He's investing in it. And I said, I think he's the, you know, he's going to be the champion for America."
+    },
+    {
+      "start": 2120.46,
+      "end": 2150.46,
+      "text": "Another champion emerged this week, Jeff Bezos. Came out and tweeted on behalf of Amazon their new open source model and talked a little bit about their chips, which leads to a bit of conspiracy corner, Sacks. Is Jensen the open source champion of America? Is he looked at, you know, as an open source champion and therefore became a bit of a target for anthropic and frontier models and their entire political machine?"
+    },
+    {
+      "start": 2150.58,
+      "end": 2177.94,
+      "text": "There is a conspiracy theory out on the Web. We keep getting pulled into it. I see people seeing us, anthropic plus China Hawk. Post-election Jensen, you know, getting deposed and then put back in. So what are your thoughts on Jensen as the open source champion and as the bank of Jensen investing in so many different startups and projects, what people sometimes refer to as the circular transactions?"
+    },
+    {
+      "start": 2178.94,
+      "end": 2210.1,
+      "text": "Look, Nvidia is a linchpin company in the whole build out of super intelligence. We know this. It's not just the chips. It's also the support for open source and removing Jensen. If that happens, it destabilizes the company and it basically can destabilize all the different things he was working on, including open source. By the way, all the China Hawks in Congress, I think they correctly understand that open source is an area where it's one of the only areas where the U.S."
+    },
+    {
+      "start": 2210.1,
+      "end": 2229.62,
+      "text": "is actually behind China. And I think most of them would like to see an American open source initiative. Well, guess who was the deep pocket funding that it was Nvidia. So just to be clear, the China Hawks who you're not a China Hawk, I think you were in the engagement gap. No, I'm not. I would actually consider myself a China Hawk."
+    },
+    {
+      "start": 2230.02,
+      "end": 2249.14,
+      "text": "OK, so explain that for the realist. A realist. OK, so the China Hawks want no engagement. They see them as our adversary. We're in a war footing with them. I think that's, you know, like a super adversarial position. Are you just a little bit more moderate than that? Because you were a proponent of, hey, let's get them on Kuda."
+    },
+    {
+      "start": 2249.14,
+      "end": 2268.38,
+      "text": "Let's sell them the last generation of chips and let's engage them with our platform. We talked about that here many times. So the China Hawks don't want any engagement. They don't want a single chip sold there. So explain the nuance here in your position and where you stand today, please. Well, look, I would categorize myself as a China Hawk because as a realist, I believe in great power competition."
+    },
+    {
+      "start": 2268.38,
+      "end": 2290.38,
+      "text": "It's just a fact that the US and China are the two most powerful countries in the world. And so we're engaged in a vigorous security competition. That competition is also an economic competition. I want the United States to be the strongest, most powerful, richest country in the world. This is the reason why the administration adopted the central framing of A.I."
+    },
+    {
+      "start": 2290.38,
+      "end": 2309.06,
+      "text": "and the first year of the administration was we have to win the A.I. race. Who do you think that race was against? It was against China. Sometimes we said it explicitly. Sometimes it was implied. But we understood that we were in a globally competitive situation and we wanted to win that race. I believe that the Biden administration had become very complacent about that fact."
+    },
+    {
+      "start": 2309.06,
+      "end": 2326.46,
+      "text": "If you go back to 2024, most people thought that China was two to three years behind us in models. And then the first week of the Trump administration, remember what happened? We had the DeepSeek moment. All of a sudden, DeepSeek comes out and people realize, oh, wait a second. We're not two to three years ahead of China."
+    },
+    {
+      "start": 2326.46,
+      "end": 2348.34,
+      "text": "We're maybe six months ahead of them in models. So that was the situation that the Biden administration bequeathed us was that China was catching up. Now, the main way that you beat China is you have to unleash innovation. You have to support your founders and entrepreneurs. The innovation is done by the private sector. It's not done by the government."
+    },
+    {
+      "start": 2348.58,
+      "end": 2367.18,
+      "text": "The idea that you can just regulate your way to winning, you can't. You have to support innovation. You have to support infrastructure and energy. And you have to want the American tech stack to be the global standard. Those were all the major pillars of the policy that the Trump administration rolled out in the first year because we wanted to beat China."
+    },
+    {
+      "start": 2367.5,
+      "end": 2391.62,
+      "text": "Now, on the chips, let's talk about the chip policy for a second. There was a bipartisan agreement on chips that goes back to 2022 and 2023. When the Biden administration first put export controls in place and the agreement was this. You cannot sell leading edge chips to China, but you can sell deprecated chips. Moreover, the export controls were only on the physical chips."
+    },
+    {
+      "start": 2391.86,
+      "end": 2419.02,
+      "text": "So it was the physical transport and importation into China and other countries of concerns that was illegal. However, Chinese companies were allowed to rent compute from data centers in Malaysia or Singapore or in the United States and they could rent GPU time essentially from those data centers. That's referred to as remote access. Okay. Now, why was that the policy?"
+    },
+    {
+      "start": 2419.42,
+      "end": 2449.46,
+      "text": "If you go back to 2022 and 2023, when the policy was first put in place, the idea was to try and stop Chinese access to training frontier models that could have a dual use purpose. But the policy goal was not to cut off all commercial interaction with Chinese companies. And the then Secretary of Commerce, Gina Raimondo, said that NVIDIA can, will, and should sell deprecated chips into China."
+    },
+    {
+      "start": 2450.06,
+      "end": 2470.42,
+      "text": "Should. Now, what you're hearing today is a lot of memory holding. You're hearing Democrats say that any sale of any chip into China was tantamount to treason, but that was not the policy they put in place of the Biden administration. The policy was no leading edge chips, but deprecated chips can be sold. They will be sold. And as the then Secretary of Commerce said, should be sold."
+    },
+    {
+      "start": 2470.42,
+      "end": 2499.3,
+      "text": "Now, why should? Because it was believed that if NVIDIA could take significant market share from Huawei in China with an inferior chip, with a deprecated chip, it would prevent Huawei's scale up or interfere. And it would slow them down. That was the bipartisan belief. Now, there's another reason that's really important, which is we're still in a trading relationship with China where we need things to and people forget this."
+    },
+    {
+      "start": 2499.3,
+      "end": 2520.22,
+      "text": "We're still dependent on their reverse. I wish it wasn't the case. I wish we were completely independent of China, but there are still things we need from them. And that was part of the calculation for why you would still allow Chinese companies, you know, non-military Chinese companies from being able to buy or rent deprecated chips, not the leading edge."
+    },
+    {
+      "start": 2520.34,
+      "end": 2540.22,
+      "text": "Because again, we still need to acquire rare earths from them. And they have retaliated against us in the past by cutting off our access to rare earths. So Jason, go back to your question about being a China. Yes, I'm a China hawk, but I don't want to do things that shoot ourselves in the foot. I think Secretary Besson put it well, which is we want to de-risk, not fully decouple."
+    },
+    {
+      "start": 2540.5,
+      "end": 2556.42,
+      "text": "I don't think we're in a position to fully decouple yet. We're still trying to de-risk. Great point. Again, this has all been memory-hold because what people want to say today is if you sell any chip into China or a Chinese company has remote access, then you must have been breaking the law. But that was not the law that was set up several years ago."
+    },
+    {
+      "start": 2556.42,
+      "end": 2582.46,
+      "text": "People just understand what the law was. Now, what's happened since then? A couple of things. The Trump administration actually tightened up the export of the the age 20 chip was the chip that the Biden administration approved. The Biden administration approved the age 20 on an unlicensed and unlimited basis. NVIDIA could sell as many as they wanted into China without even going through a licensing process."
+    },
+    {
+      "start": 2582.86,
+      "end": 2605.74,
+      "text": "The Trump administration tightened that up. They said that the age 20 could continue to be sold, but it has to be done on a licensed and limited basis. Those licenses were applied for through the Commerce Department. There was a fee that was imposed on that. Then a similar policy was subsequently added for the age 200 chip, which back in 2023 was a leading chip."
+    },
+    {
+      "start": 2605.74,
+      "end": 2628.86,
+      "text": "But by the end of 2025 was now two generations old. We were on Blackwell and Vera Rubin was going into production. So that was basically the policy. And the truth of the matter is that the Trump policy was largely continuous with the Biden policy. You've got a lot of Democrats today trying to memory hold this and portray it as something different."
+    },
+    {
+      "start": 2628.86,
+      "end": 2649.54,
+      "text": "But that's not that's obviously become a political issue. Now, where do we go from here? Let me just sit this last point. That's where we go from here. So we've talked about on previous shows, China hasn't even accepted the chips. They rejected the age 20. They've rejected, as far as we know, the age 200. There's a news story about how there's 600,000 age 200s at a dock in Hong Kong and the Chinese authorities won't let them into the country."
+    },
+    {
+      "start": 2649.82,
+      "end": 2671.38,
+      "text": "Why is that? Why are those chips sitting in a warehouse somewhere? It's because the Chinese government wants to prop up Huawei as its national champion. They're not excited about having those Nvidia chips being imported. And so so far they want to protect the domestic industry. They want people to buy local chips, not American chips. And by the way, this idea that China can't produce chips, not true."
+    },
+    {
+      "start": 2671.9,
+      "end": 2688.7,
+      "text": "Huawei has a GPU called the Ascend that I've seen estimates by think tanks like I.D.C. that they're expected to produce. The base case is 1.5 million this year. So they're in the millions now in terms of production of these chips. The idea that China can't. They're not as good. I'm not saying they're as good as the American chip."
+    },
+    {
+      "start": 2688.7,
+      "end": 2706.02,
+      "text": "They're obviously behind it. But in any event, so China doesn't want to take these chips. Apparently, Nvidia has now said they're not going to keep trying. We don't have a bipartisan agreement any longer on the sale of deprecated chips. I think the whole deprecated chips thing is dead because no one can agree. We're in too politicized an environment."
+    },
+    {
+      "start": 2706.02,
+      "end": 2723.78,
+      "text": "And the reality is if you try to approve a deprecated chip, then the other party will accuse you of treason. It's just we can't get a bipartisan agreement. I think basically the whole deprecated chip thing is dead. So I think the de facto policy we've arrived at is no leading at chips and no deprecated chips. That is the policy today."
+    },
+    {
+      "start": 2724.1,
+      "end": 2741.58,
+      "text": "I'm fine with that. We're just going to disengage. Yeah, no chips to China. Yeah, that's basically the policy moving forward. I'm just saying that it was different in the past. People should not pretend otherwise. And the other thing is that the Trump administration last month closed the so-called cloud loophole. So they introduced a new rule that disallows remote access."
+    },
+    {
+      "start": 2741.58,
+      "end": 2766.66,
+      "text": "So Chinese firms now for the first time cannot access this advanced GPU compute in foreign data centers. And that's a big change. It was not done by the Biden administration. They never closed the remote access loophole. That was just done by the Trump administration. So anyway, the point is the policies are changing. And I'm comfortable with the way that the policies are changing."
+    },
+    {
+      "start": 2766.98,
+      "end": 2797.58,
+      "text": "But I just what I don't like is when people pretend that the policy we have today is what was in existence years ago. And they're trying to pretend that NVIDIA was noncompliant with the law as they wanted, not as the way the law actually was. I'm going to encourage folks to put aside their politics here and maybe their hatred of billionaires and the tech industry for just a second and just look at the fact that Jensen is in fact singular in this industry."
+    },
+    {
+      "start": 2797.86,
+      "end": 2823.94,
+      "text": "Would NVIDIA continue? Yeah, we can continue in the same way Apple continued under Tim Cook, but they wouldn't be as innovative. And these investments that I showed earlier are absolutely critical in the ecosystem. You can criticize them as circular or you can look at them and say this company, which is the leader in NVIDIA, was the largest company in the world, was incredible at finding winners and empowering them through cash and through these chips."
+    },
+    {
+      "start": 2825.02,
+      "end": 2848.7,
+      "text": "I do believe we're in a bit of an existential race here. Now, I don't want to be hyperbolic that the world's going to end. I don't have a p-doom on 100 here or even 10. But the fact is what we've just seen in the last 60 days in terms of math problems getting solved, cryptography warnings and the pace at which these frontier models are going, not the open source ones, but the frontier ones are."
+    },
+    {
+      "start": 2848.7,
+      "end": 2874.14,
+      "text": "And you can say that Dario once regulatory capture, but the folks who are at all three top labs are saying this stuff is moving very quickly and we have very acute. Cyber threats that we need to address cryptography that we have to address. It's obviously moving at an incredibly fast pace. America does need to win versus China, not in some silly kind of way, but in a very practical way."
+    },
+    {
+      "start": 2874.38,
+      "end": 2893.22,
+      "text": "These math problems that are being solved, these innovations that are being solved are going to have downstream effects. They're going to have downstream effects in energy. They're going to have downstream effects in weapons and obviously economically. And if China gets there first, they're going to get the benefit of those. Now, that doesn't mean we suddenly beat China if we get to super intelligence."
+    },
+    {
+      "start": 2893.22,
+      "end": 2909.3,
+      "text": "Well, no, you're right. But if they get there before us, that is extremely damaging if they were to get to super intelligence before us. So we just have to beat them there. So I think we are winning. Look, we are winning J-Cal. And in fact, if you look at the Chinese share of global compute over the last few years, it's gone down."
+    },
+    {
+      "start": 2909.3,
+      "end": 2927.98,
+      "text": "I think the numbers I saw was gone down from 12 percent to 8 percent. We're winning at basically every layer of the stack. So our policies are working. But let's just note the hypocrisy here. I think you and I agree that part of winning the AI race, which is existential, requires us to build out the most compute."
+    },
+    {
+      "start": 2928.3,
+      "end": 2952.78,
+      "text": "We just had an election, a midterm election in which data centers were demonized. And chips were treated. Why Republicans and Democrats? And Democrats. But I'd say more Democrats because at least the president was defending data centers. You took a lot of knocks for that. But the president was willing to defend the build out of compute. Now we're hearing some of these senators are playing the clips on the Hill from all of a sudden they're saying the chips are a national security issue."
+    },
+    {
+      "start": 2952.78,
+      "end": 2972.26,
+      "text": "They're fundamental national security. Well, if you believe that, why are you trying to put a moratorium on the build out of compute in the U.S.? I mean, what is their preferred policy to have these chips stack up in a warehouse but never get plugged in? And have America lose to China and then China is going to build the next generation of industries."
+    },
+    {
+      "start": 2972.3,
+      "end": 2989.66,
+      "text": "Right. So how about this is a compromise? OK. But in terms of moving forward is OK. So obviously we can't sell leading chips to China. Everyone agrees on that. We don't sell deprecated chips either because no one can agree on that policy either anymore. And by the way, China doesn't want that. A little too nuanced for people to get."
+    },
+    {
+      "start": 2989.66,
+      "end": 3014.9,
+      "text": "Basically, we implement this remote access rule. OK. And we go back to building data centers in the United States. We just killed 40 out of 41 data center projects. So if we can get everybody on the same page that actually the compute is a national security issue, then we should put a little bit more effort into overcoming some of these NIMBY objections and actually build out the compute in the U.S. so the chips can get plugged in."
+    },
+    {
+      "start": 3015.02,
+      "end": 3034.42,
+      "text": "People might, Chamath, have problems with President Trump on a number of issues. I certainly have been vocal on them. You can't be critical of him on a business level. He's going to go down as the greatest president in history for business. M&A, building these data centers, getting out of the way and getting these regulations out of the way."
+    },
+    {
+      "start": 3034.42,
+      "end": 3062.1,
+      "text": "So we win versus China is just so existential because even if they just economically start beating us in automotive, in aeroplanes, in aerospace, in weapons technology. I mean, there's so many industries, biology and agriculture, they can just beat us and run the table on us on a global basis, built-in road initiatives on all this new technology. I think that's hyperbolic and not true also."
+    },
+    {
+      "start": 3062.1,
+      "end": 3079.62,
+      "text": "I do want to give credit. Which one? No, be specific, because if you're going to call it hyperbolic, I want to be able to defend it. Go ahead. Which is hyperbolic? Let's just say that you wanted to invent a new cancer vaccine. You can't just do that because all of a sudden some super intelligence shows up. You have to have the proper models."
+    },
+    {
+      "start": 3079.62,
+      "end": 3103.94,
+      "text": "You have to have the right kind of prompting. You have to have the right kind of intelligence of the people that guide these models. So I just think it's this circular argument where people are trying to create a boogeyman that doesn't exist. The reality is that if you want a drug to cure disease, you are going to have to do extremely detailed and thoughtful, in-body, in vivo studies that AI will never accelerate."
+    },
+    {
+      "start": 3103.94,
+      "end": 3120.18,
+      "text": "And the risk mitigation for somebody to do it for compassionate use and for one-off cases will never scale. So this idea that even if you have super intelligence, all of a sudden they cure the diseases and we don't is just not fundamentally true. So I'll put that one aside. It's not true. But let me give you a different example."
+    },
+    {
+      "start": 3120.18,
+      "end": 3136.58,
+      "text": "Well, no, I'll give you an example that we're experiencing right now, which is cryptography. Whoever breaks cryptography first wins a very big prize. I think you would agree on that. And we're going to be the country that does. I think cryptography is already broken. Okay, so if you believe that and we broke it ahead of them, that means we're unpacking all the stuff we stole from China that was encrypted right now."
+    },
+    {
+      "start": 3136.58,
+      "end": 3158.66,
+      "text": "I think what's happening is people's awareness that it has been broken and there has been backdoors is finally emerging. This has been broken and there have been backdoors for years. Let me be clear for years. And so the problem now is that all of these long tail non-utility functions that relied on cryptography are being exploited because the non-utility meant that not enough people were actually paying attention."
+    },
+    {
+      "start": 3158.66,
+      "end": 3188.82,
+      "text": "That's what you're dealing with now. And I've said this before, like, you know, I would love to say that cryptography was the thing that allowed crypto to be this incredibly great solution. It wasn't. Crypto is a speculative game. And now that game is being undone slowly, first slowly and then all at once. So if you are worried about what happened in the markets or what happens to your email, these things were insecure for far longer before this."
+    },
+    {
+      "start": 3188.82,
+      "end": 3209.86,
+      "text": "Backdoors completely different, though. I do want to make one statement, though. The thing that the president actually needs to get, he and JD, they need to get an enormous amount of credit for one very specific thing where even if you dislike him or both of them, you have to know this. The credit markets were prepared to seize on Sunday."
+    },
+    {
+      "start": 3209.86,
+      "end": 3241.54,
+      "text": "Explain what that means. Just to explain what this means, Jason, and I showed you on that chart. The credit markets have been pricing in an elevated amount of risk since the resignation. And post him coming back, it didn't budge. If anything, it's been trending back up. The credit markets were signaling flashing red lights. And I think what could have happened after that weekend, if the president and JD did not intervene, is you would have had people calling their lines of credit."
+    },
+    {
+      "start": 3242.42,
+      "end": 3269.94,
+      "text": "You would have had people saying, I want to get paid back right away. You would have had some amount of structured defaults. Now, it wouldn't have happened in one day, but it would have been a slippery slope. And I think the writing was on the wall. And so for all of the corporate governance experts now who became experts on X, who now have an opinion on being reinstated, one thing that I think people need to understand is in extraordinary moments, there needs to be extraordinary effort."
+    },
+    {
+      "start": 3270.82,
+      "end": 3288.1,
+      "text": "That thing did calm the equity market. Now, it didn't solve the credit market, as we've shown, but it did calm the equity market. And I think if the equity market had continued to get roiled into the beginning of that week, combined with the elevated risks that the credit market was flashing, it would have been a very bad moment."
+    },
+    {
+      "start": 3288.1,
+      "end": 3307.62,
+      "text": "So they deserve a lot of credit for that. I think it's a really, really important point. I mean, I actually I didn't know that, Chamath. I'll just say it was bad news bears. OK, it was not a good setup for Monday. And the reason why there was this relief rally was because it was teetering, guys. It was teetering."
+    },
+    {
+      "start": 3307.62,
+      "end": 3328.66,
+      "text": "It was a Lehman style weekend. Look, the president and the vice president, they have a fundamental responsibility for the American economy. Look, Tarp, the great financial crisis, automotive, multiple times in our lifetime, the airline industry, the president has to step in if things are going to collapse. You can hate the president. You can hate J.D. Vance. You can hate Jensen."
+    },
+    {
+      "start": 3328.66,
+      "end": 3347.46,
+      "text": "You can loathe what he did and the allegations and the stupidity of, you know, dating somebody 20 years younger than him who works out one of his customers. And somebody who works from all that stuff, you can, you know, be appalled by all of it and all of the all of the characters in it. But you have to keep the American economy stable."
+    },
+    {
+      "start": 3347.46,
+      "end": 3370.26,
+      "text": "That is the one of the top jobs of keeping America safe. And let me give this to Friedberg. We have to move on here because we're on the first topic. But Friedberg, we're sitting here talking about these chips. We're talking about the exist is this existential and not that we win it. And at the same time, every math problem that humans have been able to define are getting close to being solved."
+    },
+    {
+      "start": 3370.26,
+      "end": 3391.14,
+      "text": "And then the NSA and CISA put out a joint statement on frontier models, breaking cryptography and encryption. And then we get Matthew Prince from Cloudflare giving a quote last night. Quote, do not ignore this. Do not underestimate this. Yes, we are. We were briefed on something. Yes, it's a big deal. No, we can't give you the details yet."
+    },
+    {
+      "start": 3391.14,
+      "end": 3410.98,
+      "text": "But it is urgent to move encrypted systems to post-quantum, maybe more probably called post-AI standards. People are ringing fire alarms. People are very scared, very nervous. Just trust the experts, J-Cal. Just trust the experts. We have an expert here. We got Friedberg. Trust the experts. Well, I mean, you did for COVID. You did for COVID. That's the worst that can happen."
+    },
+    {
+      "start": 3410.98,
+      "end": 3435.78,
+      "text": "Just trust the experts. Exactly. Well, let's get the expert Friedberg here. Friedberg, when you see a man of science here, all these problems get solved. And then you see these RSA warnings. What's your take on this? There's obviously, Chamath talked a little bit about backdoors, and then there's actually solving and breaking cryptography, which is used as the underpinning for the modern banking and cryptography and cryptocurrency space."
+    },
+    {
+      "start": 3436.42,
+      "end": 3462.98,
+      "text": "I think it's worth just tracking what's been going on over the last couple of weeks. The thing that makes mathematics uniquely addressable with these AI capabilities is you can mathematically test something in silico. You don't need to go through another loop. You don't need to go through some physical, real-world test to see if some approach is correct or not."
+    },
+    {
+      "start": 3462.98,
+      "end": 3499.02,
+      "text": "You can actually test if it's correct or not entirely digitally. And so the AI can drive these agents to work in concert to test lots of loops, lots of theories, lots of ideas, lots of approaches to solve these problems. And the broad set of problems that AI is tackling in mathematics are problems of complexity. And this is the stuff that's being talked about lately, where in computer science, you ask this question, if I have a problem, how long does it take to solve that problem in an optimal way?"
+    },
+    {
+      "start": 3499.58,
+      "end": 3541.34,
+      "text": "And when I say how long, that means how many steps in an algorithm in a software program to solve that problem. And the second question is, as that problem gets bigger, does the number of steps or the amount of time scale linearly, non-linearly, and how big does it get depending on how big the problem gets? And one of the key sets of questions in computer science and in mathematics is, are there algorithms, are there approaches for solving classes of problems that as those problems get bigger and bigger and bigger, you don't see this exponential explosion of the amount of compute that's needed,"
+    },
+    {
+      "start": 3541.98,
+      "end": 3569.9,
+      "text": "which ultimately means that a bunch of problems are non-solvable, because you can never make a galactic or a galaxy-sized computer. And so a lot of the discoveries that are happening in mathematics right now are starting to resolve better, faster algorithms for solving complex problems, such that in a bigger state, those problems can actually be solved using computers that we have."
+    },
+    {
+      "start": 3569.9,
+      "end": 3589.34,
+      "text": "Okay, hold on, let me repeat that so the audience understands it. And if I got it correct, you needed an otherworldly amount of compute to solve certain problems, but then you created, the mathematicians have created techniques, algorithms, and software to solve them without the necessity of that much compute. And now we're starting to see the dominoes drop in terms of math problems."
+    },
+    {
+      "start": 3589.34,
+      "end": 3609.5,
+      "text": "Is that, am I getting it right? No, no, no. Am I close? This is a set of, well, so what you're saying is right. Partially, yes. As a set of things that they are using AI to figure out better algorithms. So let me just walk you through. And so AI is being kind of pointed towards this class of problems."
+    },
+    {
+      "start": 3609.98,
+      "end": 3634.3,
+      "text": "And it's being pointed towards these unsolved mathematics hypotheses to see if it can find answers. And the AI is coming up with answers that humans not only never thought about, but it's putting together such complicated ideas into a string, that it becomes so overwhelming that humans can't even read and understand the answer that the AI is coming up with."
+    },
+    {
+      "start": 3634.3,
+      "end": 3661.9,
+      "text": "So, you know, we talked about the Navy or Stokes proof that was published on September 8th. Then there was that exponential time hypothesis on October 16th, where AI figured out a way to solve what's called the three-set problem in what's called sub-exponential time, which means the AI came up with a new algorithm for solving one of these really complicated problems in a way that the amount of time it takes to solve the problem is less than exponential as the size of the problem gets bigger."
+    },
+    {
+      "start": 3661.9,
+      "end": 3684.7,
+      "text": "Does that make sense? So let's say you go from, you know, 4,000 things to 40,000 things. How much more compute do you need to solve that problem? AI figured out a way to solve the bigger problem without exponentially more compute. And the interesting thing about what you're saying there is that we as humans, when we look at the chain of thought and how it came to that conclusion, we're a little baffled in how it did it."
+    },
+    {
+      "start": 3684.7,
+      "end": 3701.34,
+      "text": "The algorithm it came up with in the case of this one is, it's all like, wow, oh my God, I can't believe it. Now then there was this one called the Riemann hypothesis, which is a proof that this thing called the Zeta function has a perfect line. And on that line is where all the prime numbers are."
+    },
+    {
+      "start": 3701.34,
+      "end": 3725.98,
+      "text": "Remember, a prime number is a number that can only be divided by itself. And so you can kind of think about prime numbers being the magic numbers. They're the core building blocks of all numbers. And this is what that plotted Riemann Zeta function looks like. And it turns out that that number 0.5, if you kind of go to the next image and track it up, this is where all the prime numbers, they all fall on that line when you create that chart."
+    },
+    {
+      "start": 3726.06,
+      "end": 3753.1,
+      "text": "And that's always been a hypothesis, but it's never been proven. And suddenly, the AI proved it. And the AI proved it in 175,000 page mathematical proof. And humans are trying to break down that 175,000 pages into smaller versions of it to try to understand it. But it is one of the most major breakthroughs in mathematics ever to figure out a proof, a mathematical proof that this is where all the prime numbers are."
+    },
+    {
+      "start": 3753.1,
+      "end": 3778.78,
+      "text": "Very esoteric mathematics. Then on November 25, OpenAI came out with this matrix multiplication number. How many steps does it take to multiply two matrices together? And it turns out that the steps is the size of the matrix to the 9 fourths power, 9 over 4. And in computer science and linear algebra in college, when you learn this, you always learn that it's actually to the third power."
+    },
+    {
+      "start": 3779.34,
+      "end": 3801.02,
+      "text": "So the AI came up with a new way of doing matrix multiplication at scale. That reduces down the amount of steps and the amount of time it would take to do matrix multiplication. It doesn't sound like a big deal to go from 3 to 2.25. But in the world of computers, that's an incredible reduction in the amount of time and compute and steps it takes to do this thing that we commonly do."
+    },
+    {
+      "start": 3801.02,
+      "end": 3842.06,
+      "text": "This is how all GPUs run and how all AI runs is matrix multiplication. So this core thing of computer science, suddenly OpenAI figured out a new way to do it in a dramatically reduced fashion. And then also on November 25, there was this other kind of release on 4A transforms that came out. And so suddenly, there's this barrage of all of these proofs and all of these mathematics papers coming out from the AI companies at the frontier, showing new algorithms and new paths to solving complex mathematical problems in a shorter period of time, in a small number of steps, which changes everything that humans can do with computers."
+    },
+    {
+      "start": 3842.06,
+      "end": 3865.58,
+      "text": "It makes what otherwise would have been really, really hard problems much easier. And it means that they're practical, meaning we can use computers to solve them. So cryptography, you take a string of letters or numbers, and there's a formula that transforms it into what's called a hash. But you can't reverse it. But it turns out that that reverse engineering challenge may start to crack."
+    },
+    {
+      "start": 3865.58,
+      "end": 3889.5,
+      "text": "AI, because of the way we just described AI's figuring out these new algorithms and these new ways of stepping through, solving really complex, otherwise mathematically complex problems, AI is starting to figure stuff out. One of which may be factoring numbers into their primes. And AI may have discovered new methods for factoring numbers that makes it much faster and quicker to factor numbers."
+    },
+    {
+      "start": 3890.22,
+      "end": 3921.42,
+      "text": "Separately, on November 30th, Anthropic published four AI-assisted papers on what they're calling galactic quasipollinomial quantum algorithms targeting structured module lattices behind post-quantum standards like ML Chem and ML DSA. What that means is that there has been this idea that we can move from all the ways that we do encryption today into these new standards where you couldn't even solve them with a quantum computer."
+    },
+    {
+      "start": 3921.42,
+      "end": 3954.62,
+      "text": "And what Anthropic showed is that there may even be a way to solve these cryptography problems with a quantum computer, that they figured out a way to actually use a quantum computer to break the post-quantum computer cryptography standards that everyone said we're going to all have to move to. So not only may there be, and there has not been anything published, to be really clear on this, nothing has been published that the AI companies have figured out a way to break modern standards of cryptography that we use on the internet."
+    },
+    {
+      "start": 3954.62,
+      "end": 3979.74,
+      "text": "Why is everybody freaking out why the warning? Because there's rumors. Nothing's been published. But there may be unpublished research showing approaches to fast factoring that may resolve some of these current modern encryption standards. And so the NSA put out a warning yesterday, said everyone should move to post-quantum. But the scary thing is the Anthropic paper came out, and that paper said, hey, we've got an approach for cracking on a galactic scale."
+    },
+    {
+      "start": 3980.46,
+      "end": 4011.82,
+      "text": "Again, this means that you need insane amounts of compute. But it shows that there is a way that computers theoretically could break post-quantum cryptography as well. And there was OpenAI, I think earlier in November, had asked everybody to pause doing any research on cracking cryptography. I think it's worth just saying a couple implications here. The first implication, I really do think that all software becomes cybersecurity."
+    },
+    {
+      "start": 4011.82,
+      "end": 4042.3,
+      "text": "I think that the idea of software being a thing you buy and install and run and use is over. I think software is going to be dynamically generated. It is going to be dynamically generated by some underlying AI system or agentic system that's probably continuously remaking the software and continuously restructuring the data storage systems and continuously changing the infrastructure and the network that manages all of this."
+    },
+    {
+      "start": 4042.3,
+      "end": 4062.94,
+      "text": "What that means is that everything goes from being historically, call it pseudo-static, where you install software and run it and it does stuff, and then you upgrade it once in a while, to being continuously upgraded. It's continuously being remade. And that is because if you don't do that, AI agents will find ways to exploit your software, exploit your data, and get access to things."
+    },
+    {
+      "start": 4063.5,
+      "end": 4084.94,
+      "text": "As a result, I think that the foundation of software will become cybersecurity. It will be all about how do you manage a more dynamical system? How do you move things around quickly? How do you change how they're set up? How do you change your encryption continuously so that you're effectively keeping cyber attacks and cyber exploitation from happening?"
+    },
+    {
+      "start": 4085.74,
+      "end": 4105.18,
+      "text": "I think that we're probably at the beginning of this phase transition where software goes from generally static to generally dynamic with cyber security at the core of the intentionality of whoever's running the software systems. It's not about choosing software anymore because the AI will just do that for you. It'll make what you need. It'll deliver what you need. It'll store what you need, and so on."
+    },
+    {
+      "start": 4105.82,
+      "end": 4132.45,
+      "text": "And I think it's going to become much more about how do you deploy a system that's going to be stable and secure against this continuous attack factor that's going to happen. Whether we like it or not, that's where we're at. And that's the reality. I think there's also a more profound philosophical question, which is, in a decade or two, what happens in a world without encryption?"
+    },
+    {
+      "start": 4134.29,
+      "end": 4159.73,
+      "text": "Oh, when we're all living in public? Yeah, there's this book that's called The Transparency Society. It's like a 60-page book, and he talks about how when a society moves to being more transparent, if you think about it, all of our social structure is built around this information asymmetry. The information that the government has is different than the information you or I have."
+    },
+    {
+      "start": 4159.73,
+      "end": 4180.53,
+      "text": "It's different than the businesses have about us, and so on. And this information hierarchy, this information structure, if it breaks, it changes the nature of society. His argument in the book is that it becomes a control society, because suddenly if everyone sees everything of everyone else, then you're constantly trying to control. And I'm not saying we necessarily go all the way there."
+    },
+    {
+      "start": 4183.82,
+      "end": 4214.14,
+      "text": "I would also argue that at the same time, which his book fails to recognize, we're kind of moving towards a world of, I call it the Star Trek replicator, like we all can make anything we want any time we want. If we get to a world where we all have robots and software and things that can very quickly and easily make things for us, and we get this kind of abundant world, where it's no longer like a fixed pie, like the Elizabeth Warren kind of primary school approach to the world is like it's all a fixed pie and we're just chopping it up. But if the pie becomes"
+    },
+    {
+      "start": 4214.14,
+      "end": 4244.7,
+      "text": "like, hey, I can get whatever I want whenever I want it. The infinite pie factory. There's a much more harmonious world that emerges where it's not about competing with other people for limited resources. And therefore this kind of approach to structured control maybe becomes less relevant. That's a long form conversation we could have another time when we're drinking or something. But I think it's super interesting because I've been thinking a lot about what happens in kind of a post-encryption or pseudo post-encryption kind of world, and how things are going to change socially. But I think things get very weird."
+    },
+    {
+      "start": 4244.7,
+      "end": 4266.62,
+      "text": "Polycules. Polycules. Yeah. They'll be molecules. Oh, we're starting one, the four of us? Okay. Welcome to the All-In Polycule. We're going to be taking over the penthouse on the top of the... In your hotel room, Jason? Yeah, absolutely. Do you think P equals NP? Yeah. So that's the big question. I think it does. Yeah. You guys are going to have to explain this."
+    },
+    {
+      "start": 4267.34,
+      "end": 4302.14,
+      "text": "Yeah. So you want to do it, Chamath, or would you like me to do it? I mean, my take on P equals NP is there are things that are easily verifiable but not easily solvable. And so in order to verify, for example, that Friedberg has signed and encrypted a message, I can do that very quickly. But if I had to try to hack his key in order to do it, it would be basically impossible because the prime number that he would use to hash and sign it is just so large that it would take infinite amounts of compute. But if there were compute"
+    },
+    {
+      "start": 4302.14,
+      "end": 4343.87,
+      "text": "systems that could solve problems, essentially, linearly in complexity with the problem, you have, I guess people would say, an enormous risk. I think that what we're going to find is that there are techniques of computing. There's techniques of algorithm design that we don't necessarily even understand, that once it does, as Friedberg says, become more manufacturable quickly, that you will have solutions to problems that you didn't think were possible. So do I think that we're going to have cryptography the way it exists today? No. Is it mostly broken? Not yet,"
+    },
+    {
+      "start": 4343.87,
+      "end": 4376.99,
+      "text": "but we're on the road. And so behaving as if it is broken is probably the better risk adjusted position than pretending that we're safe. And so I've always thought to myself, like, what am I trying to hide? I'm not trying to hide anything. And it makes life simpler. Do I use two-factor authentication? Sure. But then at some level, what is the point? You know, it still takes 19 manual signatures for my team to send a wire. I don't even know what my pin number is to my f***ing ATM card. That's probably a better risk posture than having layers of security that's"
+    },
+    {
+      "start": 4376.99,
+      "end": 4411.07,
+      "text": "just been turned upside down as of yesterday. So I just wonder whether the better posture isn't for us to just live in a kind of like post-encryption, post-cryptography world of transparency. It's just simpler. Just keep your life simple. I will say this podcast does prove it, Sacks, because what Chamath says in the group chat versus what Chamath says on this podcast is pretty close. I think we're like, maybe about 15% off. I mean, you guys wouldn't be surprised at that 15% delta. Well, I think it takes a couple of hours to really unpack this. Like, I've kind"
+    },
+    {
+      "start": 4411.07,
+      "end": 4443.63,
+      "text": "of tried to think about it, read it, write about it, and talk about it. And it's very hard when you start going through this idea that if there's two sides to the coin, the one side of the coin is like information wants to be free. You know, there's this idea that like... The wired idea. Yeah, what if I had access to all the information that some special elite person has that I don't have access to, and I could now have all that information. I would share in that value that they've created. It would democratize the world was the promise. Democratize the world. And if"
+    },
+    {
+      "start": 4443.63,
+      "end": 4469.95,
+      "text": "you could democratize information, you start to create a more equal society. Yeah, what happened when we did that? The flip side of the coin, however, is that you lose privacy. You lose what this guy in this book calls the backstage. You lose this space where you can retreat to build and see and think because and then show up on stage with your things that are built."
+    },
+    {
+      "start": 4469.95,
+      "end": 4502.03,
+      "text": "Can I say, can I challenge this idea? Most the only people that care about that argument are non-normies. Normies, people who have normal jobs, normal families, I drive home, I have lunch, I have dinner, hang out with my kids, I watch football. None of us are trying to hide anything. It's always people that are slightly considered weirdos that are doing all kinds of sketchy little things on the side that are like, they are the ones that are always trying to like, oh my God, what privacy am I protecting? I don't understand that argument."
+    },
+    {
+      "start": 4502.03,
+      "end": 4526.51,
+      "text": "What do you think is going on with Flock? By the way, sorry, the other thing, nobody cares what I think. Just like nobody cares what the rest of us think. Yeah, we're all going to die, and so I'll move. It's all a big nothing. And so all these people that are like, oh, woe is B. I'm going to get judged A. Nobody gives a f*** about you. And B, as most people have nothing to hide because most people's lives are relatively normal, and there's nothing wrong with that."
+    },
+    {
+      "start": 4526.51,
+      "end": 4560.11,
+      "text": "Right. And so look, I just want to zoom back out on the question of P equals NP, right? This question of does P equal NP? What it fundamentally asks is, can every problem in the universe be computed in a reasonable amount of time? Yes. That's the core question. And what this means, NP means non-polynomial time, which means that as a problem gets bigger and bigger, the amount of time it takes accelerates or gets much, much bigger, such that there aren't enough atoms in the universe to compute an answer to the question."
+    },
+    {
+      "start": 4560.67,
+      "end": 4601.71,
+      "text": "And the question is, can you take every problem, every question that humans might want to ask, and reduce it down to a computable problem, which means you can write an algorithm that walks through a series of steps and has a computer chip come up with an answer? And if the answer is yes, P equals NP, then there is an extraordinary world ahead for our civilization. And what's happening right now in mathematics, and the reason there's a bit of a frenzy, is a lot of the questions that lead to P equals NP are getting answered. A lot of these really hard math problems are getting knocked down. A lot of the fundamental hypotheses that are"
+    },
+    {
+      "start": 4601.71,
+      "end": 4640.67,
+      "text": "related to complexity, that are related to is P equal NP, are getting answered. And it's accelerating. Nick, can you pull up this video showing the kind of math proofs over time? So this is kind of a graph that shows the open problems in math. And you can kind of see, as AI took off, and we started to point computers at trying to find answers to all these questions, the results kind of accelerated. And there's this acceleration happening right now, where not just complex math problems, but fundamental math problems that are related to"
+    },
+    {
+      "start": 4640.67,
+      "end": 4683.47,
+      "text": "the question ultimately of is P equal NP are getting answered. And that's really where this kind of holy, holy goodness gracious me, the gates are opening and the light is flooding into us. That's what's really going on at the bleeding edge right now. Scott Aronson, who's one of the best commentators on quantum computing, he worked at OpenAI for a while. He published a blog post, Nick, I'll give you the link right here, which caused a bit of a frenzy. And funny bit of trivia, Scott Aronson and I were sweet mates in Potsdam, New York, when I was 16, and he was 15,"
+    },
+    {
+      "start": 4683.47,
+      "end": 4720.27,
+      "text": "and we both went to Clarkson University. And he was 50? That's normal. Yeah, 15. He spent the entire year in his room on his computer. And I was like at the bar and probably misbehaving and all sorts of stuff. But the title of his blog post, holy, holy, holy, holy, there is this moment of friendziness happening right now in communities of mathematics, and computer science, and you can read through Scott's blog post, and I'll reach out to him and see if he wants to do an interview on what's going on. But it is a profound moment."
+    },
+    {
+      "start": 4720.27,
+      "end": 4739.07,
+      "text": "I do think it's really important to just like debate end of days and just be okay with it. It's all the weirdos that want to have a molecule and people. Everyone kind of will. I mean, here's the thing. What are we doing? People think that you're advocating for this sort of new world if you start talking about it."
+    },
+    {
+      "start": 4739.07,
+      "end": 4763.47,
+      "text": "And I think the truth is, like we can talk about it, may not happen. But there is a real question to be asked and answered, which is how does society restructure if encryption breaks? If encryption breaks, there's a complete rewiring of everything. And I think that that's so scary. Give an example here. Like you have to go to the bank to get your money, and you can't use an ATM card. Give examples here that make it real for people."
+    },
+    {
+      "start": 4763.47,
+      "end": 4785.47,
+      "text": "Yeah, that's an interesting one, which is like, how do you secure property rights? Guns. Like we used to. No, but I mean, like how do you legally document your ownership of something? And where does that legal document sit? Because if all infrastructure is hackable, let's call it that, or readable, and even if it's in an encrypted way."
+    },
+    {
+      "start": 4785.47,
+      "end": 4803.55,
+      "text": "Compromisable might be a good word. Compromisable. This is where I kind of come to the conclusion that I think on the one hand, like we are going to refactor all software continuously. Like it is not going to be a world where you just kind of like, as soon as software sits out for five days, a new attack factor will emerge. Like you're gonna have to refactor."
+    },
+    {
+      "start": 4803.55,
+      "end": 4819.87,
+      "text": "I mean, I've heard people on the other side say we're going to make the most robust, you know, self curing software out there. And it's going to be, you know, we just have to clean up the technical debt. So I've heard both sides of this argument that this new technology makes it even stronger, and we're going to have to worry less."
+    },
+    {
+      "start": 4819.87,
+      "end": 4849.47,
+      "text": "This is where I think it becomes much more stable, much more safe, much more secure. And that's the one path that I think we are likely to walk. The other path is the path where the final scene in Fight Club becomes a reality, just like everything gets reset. And then you're basically rebuilding social structure, social hierarchy, ownership rights, all this stuff in a very different way. But the key thing to note, I'm taking Sacks's house. I'm getting the 50 cal."
+    },
+    {
+      "start": 4850.11,
+      "end": 4884.51,
+      "text": "The key thing to note is that you can't underestimate the abundance that is forthcoming. That like, you know, theoretically, if automation is unleashed, if the ability to do it. You know, I think it was I was gonna interrupt you earlier, but you were on a roll. We already have software abundance, like you can make any piece of software you want, you can make any digital object now incredibly cheaply for free. And it was the same thing that happened when information wanted to be free. You could learn any skill you wanted on the internet, you could take any course from MIT, all the videos were out there. And then the YouTube"
+    },
+    {
+      "start": 4884.51,
+      "end": 4924.19,
+      "text": "videos of like Stanford courses and MIT courses were getting 300,000 views. So then it was like, oh, well, humans are just not motivated to go watch those videos and do those assignments. Information is free, humans are still not motivated to actually take advantage of that, right? So we'll have to solve for motivation. I think that's right. I think, look, I mean, what people do to find purpose in the world is an age old question about humans. And I don't think that that has ever gone away. I don't think it will go away. And every kind of technology evolution of our species, it's been a rewriting and a recasting"
+    },
+    {
+      "start": 4924.27,
+      "end": 4954.03,
+      "text": "of the role of the human. I mean, we were the majority almost all farmers at one point in our history, because you had to make your own food. And, you know, as farming became industrialized, as all production systems became centralized, people did other things and a services economy grew, and then a knowledge economy grew. And, you know, the question is, what's next? Like, where do people find themselves in this next evolution? And, you know, I think we can, we can try and predict all we want, but we'll probably be wrong."
+    },
+    {
+      "start": 4954.91,
+      "end": 4981.31,
+      "text": "I do think that humans are going to value humans far more. Like, you know, I'm going to want to have the barista that hand makes my coffee, and I'm going to pay a huge premium for that. I'm going to want to have, you know, everyone's going to basically become a human to human services. Play, play. I think that's going to be very valuable. And I think live experiences are going to be very valuable. And I think people spending time together is going to be very valuable. And I think that those sorts of things are going to become priced at a premium."
+    },
+    {
+      "start": 4981.31,
+      "end": 5019.79,
+      "text": "What's truly human becomes more valuable. Our societal posture should be that the problems are going to be solved. Okay, cost of computation. I always say like, if aliens came from outer space and said, explain your society, I would just show them this chart. This is the most important chart in all of humanity, which is the cost of computation. And what does it show you? It shows that we have just been compounding at this incredible capability. If you take the reason why we've been able to solve these leading edge math problems is because of this chart. Okay, the reason why OpenAI and Anthropic have built"
+    },
+    {
+      "start": 5019.79,
+      "end": 5040.19,
+      "text": "the businesses the way they have is because of this chart. The reason why Nvidia is a $4 trillion company is because of this chart, it is all a computation problem. And I think what we have to assume for us to not continue on this curve, is that all of a sudden computation hit some sort of a brick wall, some fundamental brick wall, and I just don't think it's true."
+    },
+    {
+      "start": 5040.19,
+      "end": 5081.55,
+      "text": "And so if you look at the trend, the trend is everything we know today is going to get undone. So if you are holding on to this illusion, this illusory belief that some encryption standard is defensible, you will be proven wrong. If you are waiting for some problem to never be solved, you will be proven wrong. And I think it's better to assume that that is the case and operate accordingly. So we should assume p equals mp. We should assume cryptography is basically hacked. We should assume that certain crypto standards will not be able to self-organize themselves. And you should protect yourself. That's what I would say. All right. Meanwhile,"
+    },
+    {
+      "start": 5081.55,
+      "end": 5111.15,
+      "text": "the less weird you are, the less you'll care about hiding whatever bullsh**t that nobody cares about you in the first place. Does Bitcoin go to zero then, boys? Is it going to be cracked? I mean, I always felt it was unique that I had tweeted it and I got a lot of hell for it that Bitcoin hadn't been hacked because it's such an incredible attack vector. There's so much at stake. So like five other days. Yeah, I've been saying this for like a decade. Like, how come it hasn't been hacked? Is it really that good? And now are we at that point,"
+    },
+    {
+      "start": 5111.15,
+      "end": 5137.79,
+      "text": "Chamath, where it gets hacked? Do you think? Is it even possible that it gets hacked? I thought it was a small possibility. Now I'm sorry. I think it's a moderate possibility. Bitcoin's price behavior tells you that the smart money is now more on the posture of when not if. Let's leave it at that. When not if. Okay. There it is, folks. All right, everybody. Another amazing episode of the All-In Podcast for the core four. We'll see you next time. Episode 300 coming up."
+    },
+    {
+      "start": 5137.79,
+      "end": 5139.87,
+      "text": "Bye-bye. Love you, boys. Bye-bye."
+    }
+  ],
+  "word_count": 15526
+}
