@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:04:17Z",
+  "updated_at": "2026-12-05T20:29:58Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -753,6 +753,20 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-03T07:21:59Z"
+    },
+    "NC4olbz1JXk": {
+      "video_id": "NC4olbz1JXk",
+      "title": "Chamath: Nvidia May Never Be the Same, Even With Jensen Back",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-05T20:29:54Z"
+    },
+    "i7vcSC_fz1s": {
+      "video_id": "i7vcSC_fz1s",
+      "title": "David Friedberg: Politicians Want to Seize AI Because It Threatens the Power of “The State”",
+      "duration_seconds": 97,
+      "reason": "duration_97s_below_2700s_floor",
+      "seen_at": "2026-12-05T20:29:58Z"
     }
   }
 }
