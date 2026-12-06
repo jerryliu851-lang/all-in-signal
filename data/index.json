@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:29:58Z",
+  "updated_at": "2026-12-06T20:32:08Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -767,6 +767,13 @@
       "duration_seconds": 97,
       "reason": "duration_97s_below_2700s_floor",
       "seen_at": "2026-12-05T20:29:58Z"
+    },
+    "kikUN3UGO20": {
+      "video_id": "kikUN3UGO20",
+      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+      "duration_seconds": 81,
+      "reason": "duration_81s_below_2700s_floor",
+      "seen_at": "2026-12-06T20:32:08Z"
     }
   }
 }
