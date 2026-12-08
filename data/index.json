@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:32:08Z",
+  "updated_at": "2026-12-08T02:00:17Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -774,6 +774,20 @@
       "duration_seconds": 81,
       "reason": "duration_81s_below_2700s_floor",
       "seen_at": "2026-12-06T20:32:08Z"
+    },
+    "Y90vhs_35ZI": {
+      "video_id": "Y90vhs_35ZI",
+      "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-08T02:00:17Z"
+    },
+    "PKikBY9h5JA": {
+      "video_id": "PKikBY9h5JA",
+      "title": "Jason Calacanis: The “Bank of Jensen” Is Back in Business",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-08T02:00:17Z"
     }
   }
 }
