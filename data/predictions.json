@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-10T03:02:58Z",
+  "updated_at": "2026-12-10T22:45:23Z",
   "count": 315,
   "predictions": [
     {
@@ -406,8 +406,8 @@
       "episode_published_at": "2026-12-05",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=JxMjFeuXS3w&t=5111s",
       "polymarket_question": "Quantum breaks Bitcoin by December 31, 2027?",
-      "polymarket_yes_probability": 0.085,
-      "polymarket_divergence_points": 21.5,
+      "polymarket_yes_probability": 0.075,
+      "polymarket_divergence_points": 22.5,
       "timeframe_passed": false
     },
     {
@@ -4439,8 +4439,8 @@
       "episode_published_at": "2026-10-30",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=4905s",
       "polymarket_question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "polymarket_yes_probability": 0.3425,
-      "polymarket_divergence_points": 0.75,
+      "polymarket_yes_probability": 0.3415,
+      "polymarket_divergence_points": 0.85,
       "timeframe_passed": false
     },
     {
@@ -4957,8 +4957,8 @@
       "episode_published_at": "2026-10-23",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=6czo-C3FU7I&t=2754s",
       "polymarket_question": "France declares state of emergency by December 31, 2026?",
-      "polymarket_yes_probability": 0.0075,
-      "polymarket_divergence_points": 17.25,
+      "polymarket_yes_probability": 0.0085,
+      "polymarket_divergence_points": 17.15,
       "timeframe_passed": false
     },
     {
@@ -5660,8 +5660,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1099s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2028?",
-      "polymarket_yes_probability": 0.245,
-      "polymarket_divergence_points": 14.5,
+      "polymarket_yes_probability": 0.265,
+      "polymarket_divergence_points": 16.5,
       "timeframe_passed": false
     },
     {
@@ -5697,8 +5697,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1132s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2027?",
-      "polymarket_yes_probability": 0.145,
-      "polymarket_divergence_points": 4.5,
+      "polymarket_yes_probability": 0.15,
+      "polymarket_divergence_points": 5.0,
       "timeframe_passed": false
     },
     {
@@ -6733,8 +6733,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=3811s",
       "polymarket_question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "polymarket_yes_probability": 0.3785,
-      "polymarket_divergence_points": 5.15,
+      "polymarket_yes_probability": 0.3795,
+      "polymarket_divergence_points": 5.05,
       "timeframe_passed": false
     },
     {
@@ -8435,7 +8435,7 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=1754s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.6335,
+      "polymarket_yes_probability": 0.6285000000000001,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -8916,8 +8916,8 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=4244s",
       "polymarket_question": "Will the next Google Gemini Pro model be released by December 31, 2026?",
-      "polymarket_yes_probability": 0.1465,
-      "polymarket_divergence_points": 20.35,
+      "polymarket_yes_probability": 0.138,
+      "polymarket_divergence_points": 21.2,
       "timeframe_passed": false
     },
     {
@@ -9878,8 +9878,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=417s",
       "polymarket_question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "polymarket_yes_probability": 0.036,
-      "polymarket_divergence_points": 16.4,
+      "polymarket_yes_probability": 0.0355,
+      "polymarket_divergence_points": 16.45,
       "timeframe_passed": false
     },
     {
@@ -10063,8 +10063,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=959s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.6335,
-      "polymarket_divergence_points": 3.35,
+      "polymarket_yes_probability": 0.6285000000000001,
+      "polymarket_divergence_points": 2.85,
       "timeframe_passed": false
     },
     {
@@ -10840,8 +10840,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=634s",
       "polymarket_question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "polymarket_yes_probability": 0.013,
-      "polymarket_divergence_points": 77.7,
+      "polymarket_yes_probability": 0.0115,
+      "polymarket_divergence_points": 77.85,
       "timeframe_passed": false
     },
     {
@@ -11506,8 +11506,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=4509s",
       "polymarket_question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "polymarket_yes_probability": 0.018,
-      "polymarket_divergence_points": 19.2,
+      "polymarket_yes_probability": 0.0125,
+      "polymarket_divergence_points": 19.75,
       "timeframe_passed": false
     },
     {
