@@ -1,18 +1,18 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-05T08:05:07Z",
+  "updated_at": "2026-12-10T03:02:58Z",
   "counting_rule": "own_view predictions only; reported views and devil's advocate excluded",
   "hosts": {
     "Chamath Palihapitiya": {
       "host": "Chamath Palihapitiya",
       "overall": {
         "total": 103,
-        "resolved": 5,
-        "correct": 3,
+        "resolved": 6,
+        "correct": 4,
         "incorrect": 2,
-        "pending": 98,
+        "pending": 97,
         "unresolvable": 0,
-        "accuracy": 0.6
+        "accuracy": 0.667
       },
       "by_category": {
         "politics": {
@@ -62,12 +62,12 @@
         },
         "macro": {
           "total": 17,
-          "resolved": 0,
-          "correct": 0,
+          "resolved": 1,
+          "correct": 1,
           "incorrect": 0,
-          "pending": 17,
+          "pending": 16,
           "unresolvable": 0,
-          "accuracy": null
+          "accuracy": 1.0
         },
         "tech": {
           "total": 8,
@@ -91,12 +91,12 @@
       "calibration": {
         "medium": {
           "total": 48,
-          "resolved": 3,
-          "correct": 2,
+          "resolved": 4,
+          "correct": 3,
           "incorrect": 1,
-          "pending": 45,
+          "pending": 44,
           "unresolvable": 0,
-          "accuracy": 0.667
+          "accuracy": 0.75
         },
         "unstated": {
           "total": 30,
