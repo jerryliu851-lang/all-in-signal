@@ -1,0 +1,1359 @@
+{
+  "schema_version": "1",
+  "episode": {
+    "video_id": "6wnC6cTiHW0",
+    "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+    "published_at": "2026-12-12",
+    "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+    "duration_seconds": 5068,
+    "chapters": [
+      {
+        "start_time": 0.0,
+        "end_time": 247.0,
+        "title": "Episode 300 and Dario wins TIME Person of the Year!"
+      },
+      {
+        "start_time": 247.0,
+        "end_time": 1005.0,
+        "title": "Open source surging vs closed model token usage and spend"
+      },
+      {
+        "start_time": 1005.0,
+        "end_time": 2653.0,
+        "title": "Anthropic's power grab, the end of open source?"
+      },
+      {
+        "start_time": 2653.0,
+        "end_time": 3311.0,
+        "title": "Massive negative impact of potential open source restrictions"
+      },
+      {
+        "start_time": 3311.0,
+        "end_time": 3931.0,
+        "title": "Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy"
+      },
+      {
+        "start_time": 3931.0,
+        "end_time": 5068.0,
+        "title": "Recession risk, Fed hikes again, AI debt contagion?"
+      }
+    ]
+  },
+  "hosts_present": [
+    "Chamath Palihapitiya",
+    "David Sacks",
+    "David Friedberg",
+    "Jason Calacanis"
+  ],
+  "guests": [],
+  "key_takes": [
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "just hand it over to you Friedberg",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Friedberg says his company cut its Anthropic spend sharply and now runs more work on an internal open-weight model, while frontier work goes to Anthropic and, more and more, Gemini.",
+      "quote": "we reduced our anthropic spend by 30% or 40% month over month",
+      "timestamp_seconds": 389,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, you're working and doing a lot of enterprise integrations",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Chamath argues enterprises are adopting open source because it is far cheaper for most work, and that open source's share of AI spend will keep rising regardless of KYC.",
+      "quote": "I suspect by next year you're going to pass 50 percent",
+      "timestamp_seconds": 647,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "All right, Sacks. Let's let you jump in here.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks backs open models as software freedom and as the antidote to concentrated power held by big tech and government.",
+      "quote": "I support open source because open source is software freedom.",
+      "timestamp_seconds": 716,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "segment_role",
+      "attribution_evidence": "which leads us to our second topic here",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Jason argues that Anthropic is pursuing regulatory capture, partly in response to the open-source surge, and that the TRACE Act uses KYC to kill open source.",
+      "quote": "And Tropic is going full regulatory capture.",
+      "timestamp_seconds": 1002,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, your thoughts on the construction of these bills",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath says lightweight KYC with auditing is reasonable, but rules written by non-technical legislators on recursive self-improvement are unworkable and won't be implemented as written.",
+      "quote": "I think what is reasonable, is a lightweight KYC.",
+      "timestamp_seconds": 1268,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Are you nervous about these proposed legislations, Friedberg?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Friedberg argues regulation can't keep pace with AI, compares the effort to attempts to control the Gutenberg press, and says open weights are speech that can't be put back in the box.",
+      "quote": "I think that this may be a little bit of a fool's errand.",
+      "timestamp_seconds": 1514,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "self_reference",
+      "attribution_evidence": "And they all said that Sacks is a conspiracy theorist or whatever.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks argues Anthropic and its donor network have captured Washington through spending, think tanks, journalists and the revolving door, and that Dario is now openly admitting it.",
+      "quote": "So look, they have fully captured Washington.",
+      "timestamp_seconds": 1995,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "That's explicitly what I'm saying.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Jason says Anthropic's security concerns aren't credible because it hasn't released a cyber-defense product and instead stokes fear to push regulation.",
+      "quote": "Where's their cyber product?",
+      "timestamp_seconds": 2306,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "Chamath, are you saying that Jamie Dime is going to basically rally",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath argues that if regulation goes through a regulatory body, powerful industry lobbies such as banking will push for open source to protect their profits and ability to defend themselves.",
+      "quote": "I think if this is the outcome, we'll be OK.",
+      "timestamp_seconds": 2642,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, if this does result in banning the Chinese models",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Friedberg argues a US ban on open source would cripple the economy and likely fail in court, and expects the state to seek control by regulating data centers like utilities.",
+      "quote": "treating data centers like a regulated utility.",
+      "timestamp_seconds": 2887,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "Fair enough, Sacks, we agree.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks argues Anthropic's proposed 10^25 FLOP threshold is outdated and built to pull startups into regulation, when only about five US frontier labs exist.",
+      "quote": "10 to the 25th flops is a ridiculously low standard",
+      "timestamp_seconds": 3175,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "So I'm just telling you, like, Chamath, my point is not",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks calls it hypocritical for senators to treat compute as a national security issue while pushing a nationwide moratorium on new data centers.",
+      "quote": "We should be data center-maxing.",
+      "timestamp_seconds": 3756,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management issue",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath says markets have shifted to a risk-off stance because too much of the economy depends on AI and too much of AI is financed by weak balance sheets, and Fed hikes make this worse.",
+      "quote": "too much of AI is hitched to creaky balance sheets",
+      "timestamp_seconds": 4037,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "We're escalating it with China, Sacks.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Sacks warns that new China restrictions in Congress could set off a trade war and a rare-earth cutoff, and argues the president should keep discretion to make deals like the Busan agreement.",
+      "quote": "I don't think that Congress should meddle in that relationship",
+      "timestamp_seconds": 4848,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "topic_or_style",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "summary": "Citing a Chinese atomic-scale x-ray inspection paper, the speaker argues China will catch up on chips, so US export restrictions and self-imposed limits will backfire.",
+      "quote": "Huawei and others will be able to do competitive chip design and manufacturing",
+      "timestamp_seconds": 4938,
+      "attribution_evidence_verified": "none",
+      "quote_verified": "verified"
+    }
+  ],
+  "predictions": [
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, you're working and doing a lot of enterprise integrations",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Open-source models' share of AI model spend (dollars, as in the OpenRouter data) will pass 50% by next year.",
+      "category": "AI",
+      "direction": "up",
+      "timeframe": {
+        "text": "by next year",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "OpenRouter or similar reporting shows open-source/open-weight models above 50% of spend during or by end of 2027.",
+      "stated_confidence": "I suspect",
+      "confidence_bucket": "medium",
+      "quote": "I suspect by next year you're going to pass 50 percent",
+      "timestamp_seconds": 647,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p01",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Are you nervous about these proposed legislations, Friedberg?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "If the US slows AI development with a restrictive regulatory regime, China will accelerate past the United States in AI.",
+      "category": "AI",
+      "direction": null,
+      "timeframe": {
+        "text": "next few years",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "After restrictive US AI regulation passes, Chinese AI models or capabilities overtake US frontier models on standard benchmarks.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "then China will accelerate past the United States, right?",
+      "timestamp_seconds": 1390,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p02",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "I think that J-Cal is right about where all of this is headed",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Current AI regulation is a setup for an eventual US ban on Chinese open-source models, enforced with fines and justified on safety grounds.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "eventually",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "A US law or regulation bans or fines the use of Chinese open-source/open-weight AI models by US persons.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "a setup to eventually ban open source models from China",
+      "timestamp_seconds": 1530,
+      "attribution_evidence_verified": "flagged",
+      "id": "6wnC6cTiHW0-p03",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "self_reference",
+      "attribution_evidence": "2025 is when I was the A.I. is all right.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Open models will eventually be regulated out of existence in the US, while the rest of the world keeps using them.",
+      "category": "AI",
+      "direction": "yes",
+      "timeframe": {
+        "text": "eventually",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "US regulation restricts open-weight models enough that they can no longer practically be used in the US.",
+      "stated_confidence": "I think the cake is baked",
+      "confidence_bucket": "high",
+      "quote": "I think they will eventually be regulated out of existence.",
+      "timestamp_seconds": 1808,
+      "attribution_evidence_verified": "flagged",
+      "id": "6wnC6cTiHW0-p04",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "self_reference",
+      "attribution_evidence": "And they all said that Sacks is a conspiracy theorist or whatever.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "The best case for open models in the US is a Microsoft-style regime where they may only run on officially approved clouds that work closely with the government, and that is where policy is heading.",
+      "category": "AI",
+      "direction": null,
+      "timeframe": {
+        "text": "coming legislative cycle",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "US law or regulation limits running open models to approved or licensed cloud providers.",
+      "stated_confidence": "that's where this is all headed",
+      "confidence_bucket": "medium",
+      "quote": "officially approved clouds that work closely with the government",
+      "timestamp_seconds": 1885,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p05",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "That's explicitly what I'm saying.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Anthropic will release an email product, a browser and an operating system within the next year or two.",
+      "category": "company-specific",
+      "direction": "yes",
+      "timeframe": {
+        "text": "in the next year or two",
+        "date": "2028-12-12",
+        "inferred": false
+      },
+      "resolution_criteria": "Anthropic announces email, browser and operating system products by December 2028.",
+      "stated_confidence": "I'm sure; It's inevitable",
+      "confidence_bucket": "high",
+      "quote": "I'm sure they'll release email and a browser and an operating system",
+      "timestamp_seconds": 2245,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p06",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "If a bill banning or heavily restricting open-source AI passed, the US stock market would crater on the day it passed.",
+      "category": "markets",
+      "direction": "down",
+      "timeframe": {
+        "text": "on passage of such a bill",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Large drop in major US indices on the day such a bill passes.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "basically it would crater the stock market.",
+      "timestamp_seconds": 2553,
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-p07",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "You need a crisis, Sacks.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Instead of an outright open-source ban, Congress will create a new AI regulatory agency that sets harms and standards, adds KYC, and gradually tightens rules until open models are infeasible to use.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "coming legislative cycle",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Federal legislation creates a new AI regulatory agency or unit with authority over open models and KYC requirements.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "they're going to create a new regulatory agency",
+      "timestamp_seconds": 2602,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p08",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "Chamath, are you saying that Jamie Dime is going to basically rally",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "If AI rules are handed to a regulatory body, big industry lobbies like banking (e.g., Jamie Dimon) will fight restrictions and support open source, so the worst outcome will be avoided.",
+      "category": "politics",
+      "direction": null,
+      "timeframe": {
+        "text": "during the coming regulatory fight",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Major banks or industry lobbies publicly oppose open-source AI restrictions, and final rules do not effectively ban open models.",
+      "stated_confidence": "There's no way",
+      "confidence_bucket": "high",
+      "quote": "Yeah, he'll fight the restrictions and be pro open source.",
+      "timestamp_seconds": 2743,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p09",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, if this does result in banning the Chinese models",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "If the US bans open source, other countries will gain the advantage, and US employment growth, wage growth, capital investment and equities will suffer.",
+      "category": "macro",
+      "direction": "down",
+      "timeframe": {
+        "text": "after any ban",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "After an open-source ban, US employment growth, wage growth and equity indices weaken relative to peers.",
+      "stated_confidence": "The US is over.",
+      "confidence_bucket": "high",
+      "quote": "It will cripple employment growth in the United States.",
+      "timestamp_seconds": 2808,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p10",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, if this does result in banning the Chinese models",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Any US open-source AI ban would be challenged in the Supreme Court and likely would not hold up.",
+      "category": "politics",
+      "direction": "no",
+      "timeframe": {
+        "text": "after any ban is enacted",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "A US open-source model ban is struck down or blocked by the courts.",
+      "stated_confidence": "likely",
+      "confidence_bucket": "medium",
+      "quote": "It likely won't hold up.",
+      "timestamp_seconds": 2887,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p11",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, if this does result in banning the Chinese models",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "US policymakers will move to control AI by regulating data centers like utilities, including licenses to run a data center.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "multi-year",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Federal or state law treats data centers as regulated utilities or requires licenses to operate them.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "treating data centers like a regulated utility.",
+      "timestamp_seconds": 2887,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p12",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "But I do agree with you, Sacks, this will get netted out",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "The fight over federal AI legislation will be settled within about three months, with a major push at the start of the new Congress.",
+      "category": "politics",
+      "direction": null,
+      "timeframe": {
+        "text": "next three months",
+        "date": "2027-03-12",
+        "inferred": false
+      },
+      "resolution_criteria": "Major federal AI legislation advances or passes Congress by around March 2027.",
+      "stated_confidence": "This is all going to get settled",
+      "confidence_bucket": "high",
+      "quote": "This is all going to get settled in the next three months.",
+      "timestamp_seconds": 3041,
+      "attribution_evidence_verified": "flagged",
+      "id": "6wnC6cTiHW0-p13",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "Now, Jason, you would say, well, what about desktops?",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "An AI regulation bill will reach President Trump's desk for signature or veto before summer 2027.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "before the summertime",
+        "date": "2027-06-21",
+        "inferred": false
+      },
+      "resolution_criteria": "Congress passes AI regulation legislation and sends it to the president before June 21, 2027.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "before the summertime, something is going to get across President Trump's desk",
+      "timestamp_seconds": 3445,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p14",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "And the data center, you're right, J-Cal, actually.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "If policymakers crash the economy, there will be a recession and US unemployment will climb from about 4% toward 12%.",
+      "category": "macro",
+      "direction": "up",
+      "timeframe": {
+        "text": "if the economy crashes",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "BLS unemployment rate rises substantially from ~4%, toward double digits.",
+      "stated_confidence": null,
+      "confidence_bucket": "low",
+      "quote": "this 4% unemployment we have, which is the lowest of our lifetimes",
+      "timestamp_seconds": 3680,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p15",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "The US is entering a recession, and GDP growth will turn negative.",
+      "category": "macro",
+      "direction": "down",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "BEA reports negative real GDP growth quarters / NBER recession in 2027.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "We're entering a recession, Jason.",
+      "timestamp_seconds": 3921,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p16",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": "3407418",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Fed hikes will raise borrowing costs and slow growth, and the AI trade will feel it first as credit spreads widen.",
+      "category": "markets",
+      "direction": "down",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-12",
+        "inferred": true
+      },
+      "resolution_criteria": "AI-related equities and credit (e.g., AI infrastructure bonds, neocloud stocks) underperform as credit spreads widen.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "I think you're going to start to see it touch the AI trade first.",
+      "timestamp_seconds": 3945,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p17",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "The Fed will raise two or three more times, taking Fed funds to 5% or higher and pushing mortgage rates to about 8-9%, which would break the housing market.",
+      "category": "macro",
+      "direction": "up",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Effective Fed funds rate at or above 5% and 30-year mortgage rates near 8-9% during 2027.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "you're going to have Fed funds 5% or greater",
+      "timestamp_seconds": 4092,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p18",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "SpaceX and Google are fully financed, while Amazon, Meta and the neoclouds face serious trouble from rising borrowing costs.",
+      "category": "markets",
+      "direction": "down",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-12",
+        "inferred": true
+      },
+      "resolution_criteria": "Neocloud stocks and Amazon/Meta credit underperform Google and SpaceX over the next year.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "Amazon, meta, and the Neos are in a lot of trouble.",
+      "timestamp_seconds": 4260,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p19",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "What I got uncomfortable with was the fact that, to your point, Sacks,",
+      "attribution_confidence": "high",
+      "stance_type": "reported_view",
+      "claim": "The Fed's base case is two quarter-point hikes in 2027 with unemployment around 4.2% and no recession.",
+      "category": "macro",
+      "direction": "up",
+      "timeframe": {
+        "text": "2027",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "The Fed raises rates by a total of 50bp in 2027.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "they basically are forecasting two quarter point raises for 2027.",
+      "timestamp_seconds": 4376,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p20",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "A recession would help Democrats politically heading into the 2028 elections.",
+      "category": "politics",
+      "direction": "win",
+      "timeframe": {
+        "text": "2028 elections",
+        "date": "2028-11-07",
+        "inferred": true
+      },
+      "resolution_criteria": "Democrats gain in the 2028 elections after a recession.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "low",
+      "quote": "this is mana from heaven for the Democrats going into 28.",
+      "timestamp_seconds": 4399,
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-p21",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "We're escalating it with China, Sacks.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "There is a very high chance of a US-China trade war next year, driven by China retaliating against new chip restrictions.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "China retaliates against new US measures with major trade actions (e.g., rare earth export cutoffs, tariffs) in 2027.",
+      "stated_confidence": "very high chance",
+      "confidence_bucket": "high",
+      "quote": "there's a very high chance of there actually being a trade war next year",
+      "timestamp_seconds": 4555,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p22",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "Of course I hold them responsible. I'm an independent.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "With no economic growth, companies will cut spending to protect earnings, and unemployment will rise.",
+      "category": "macro",
+      "direction": "up",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "BLS unemployment rate rises meaningfully above ~4% in 2027.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "We're going to get the unemployment because companies are going to need to cut.",
+      "timestamp_seconds": 4611,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p23",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "We're escalating it with China, Sacks.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "When the Busan deal deferring the affiliates rule expires on January 10, 2027, China could cut off rare earth exports.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "in one month (January 10, 2027)",
+        "date": "2027-01-10",
+        "inferred": false
+      },
+      "resolution_criteria": "China reimposes rare earth export restrictions on the US around or after January 10, 2027.",
+      "stated_confidence": "could",
+      "confidence_bucket": "low",
+      "quote": "So that means that they could cut off the rare earths in one month.",
+      "timestamp_seconds": 4776,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-p24",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "topic_or_style",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "Over the next couple of years, Huawei and other Chinese firms will be able to design and manufacture competitive chips in China at scale.",
+      "category": "tech",
+      "direction": "yes",
+      "timeframe": {
+        "text": "over the next couple of years",
+        "date": "2028-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Huawei or other Chinese firms produce leading-edge competitive chips domestically at scale by end of 2028.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "Huawei and others will be able to do competitive chip design and manufacturing",
+      "timestamp_seconds": 4938,
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-p25",
+      "episode_id": "6wnC6cTiHW0",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    }
+  ],
+  "stock_implications": [
+    {
+      "claim": "If the US bans open source AI, the US economy would be crippled and the right move is to short the equity market.",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "broad market",
+      "direction": "bearish",
+      "timeframe": "on passage of open-source restrictions",
+      "rationale": "Friedberg says a ban would cripple employment, wages and capital investment and explicitly says to short the equity market.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, if this does result in banning the Chinese models",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 2786,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s01"
+    },
+    {
+      "claim": "Fed hikes will push Fed funds to 5% or higher and mortgage rates to 8-9%, breaking the housing market.",
+      "tickers": [
+        "ITB",
+        "XHB",
+        "TLT"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "housing / rates",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "Higher policy and mortgage rates hurt homebuilders, and rising rates push long-duration Treasury prices down.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 4092,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s02"
+    },
+    {
+      "claim": "Neoclouds are in serious trouble because rising borrowing costs hit AI firms without large free cash flow.",
+      "tickers": [
+        "CRWV",
+        "NBIS"
+      ],
+      "company": "Neoclouds",
+      "is_private": false,
+      "sector": "AI infrastructure",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "Debt-funded AI infrastructure firms face higher borrowing costs and trouble raising capital.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 4260,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s03"
+    },
+    {
+      "claim": "Google is fully financed and can ride out higher borrowing costs, unlike debt-reliant AI players.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "company": "Alphabet",
+      "is_private": false,
+      "sector": "big tech",
+      "direction": "bullish",
+      "timeframe": "next 12 months",
+      "rationale": "Large free cash flow protects Google from the credit squeeze Chamath describes.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 4260,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s04"
+    },
+    {
+      "claim": "SpaceX is the only fully financed player in the AI build-out and is up while the market falls.",
+      "tickers": [],
+      "company": "SpaceX",
+      "is_private": false,
+      "sector": "AI infrastructure / aerospace",
+      "direction": "bullish",
+      "timeframe": "next 12 months",
+      "rationale": "Being fully financed shields it from rising credit costs.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I mean, Chamath, do you think there could be a long-term capital management",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 4260,
+      "note": "The episode refers to SpaceX trading but gives no ticker, and I can't confirm one.",
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s05"
+    },
+    {
+      "claim": "SoftBank's credit default swaps are going parabolic as markets price default risk from its debt-funded AI investments.",
+      "tickers": [],
+      "company": "SoftBank",
+      "is_private": false,
+      "sector": "AI investment / credit",
+      "direction": "bearish",
+      "timeframe": "near term",
+      "rationale": "Widening CDS signals impaired assets behind its debt and higher default risk.",
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "timestamp_seconds": 3962,
+      "note": "SoftBank trades in Tokyo; it has no liquid primary US listing.",
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-s06"
+    },
+    {
+      "claim": "Anthropic's data center partner Nscale paused a multi-gigawatt build-out because it couldn't raise financing, so the credit squeeze is reaching the AI labs.",
+      "tickers": [],
+      "company": "Anthropic / OpenAI",
+      "is_private": true,
+      "sector": "AI labs",
+      "direction": "bearish",
+      "timeframe": "near term",
+      "rationale": "A financing squeeze slows compute build-outs and pressures lab valuations, such as OpenAI's reduced fundraise.",
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "timestamp_seconds": 4198,
+      "note": "OpenAI and Nscale are private, and no Anthropic ticker is confirmed in the episode.",
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-s07"
+    },
+    {
+      "claim": "A trade war in which China cuts off rare earths would badly damage US manufacturing and car companies that still depend on Chinese rare earths.",
+      "tickers": [
+        "GM",
+        "F"
+      ],
+      "company": "US automakers",
+      "is_private": false,
+      "sector": "autos",
+      "direction": "bearish",
+      "timeframe": "next year",
+      "rationale": "Sacks names car companies as dependent on Chinese rare earths and magnets, so a cutoff would hurt them.",
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "We're escalating it with China, Sacks.",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 4776,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "6wnC6cTiHW0-s08"
+    },
+    {
+      "claim": "Chinese advances in atomic-scale chip inspection and alternatives to ASML systems will let China manufacture competitive chips domestically.",
+      "tickers": [
+        "ASML"
+      ],
+      "company": "ASML",
+      "is_private": false,
+      "sector": "semiconductor equipment",
+      "direction": "bearish",
+      "timeframe": "next couple of years",
+      "rationale": "Working Chinese alternatives to ASML systems would weaken Western chip-equipment and chip leadership.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "topic_or_style",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "timestamp_seconds": 4938,
+      "note": null,
+      "attribution_evidence_verified": "none",
+      "id": "6wnC6cTiHW0-s09"
+    }
+  ],
+  "macro_themes": [
+    {
+      "theme": "open source ai",
+      "stance_summary": "All four hosts strongly back open-weight models on cost, sovereignty and freedom, and see their share of AI usage and spend surging.",
+      "speakers": [
+        "Jason Calacanis",
+        "Chamath Palihapitiya",
+        "David Friedberg",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 247
+    },
+    {
+      "theme": "ai regulation",
+      "stance_summary": "The hosts see Anthropic's push (SAFE Act, TRACE Act, low compute thresholds) as regulatory capture. Sacks and Jason expect open models to be restricted; Chamath and Friedberg think industry pushback and courts will limit the damage.",
+      "speakers": [
+        "David Sacks",
+        "Jason Calacanis",
+        "Chamath Palihapitiya",
+        "David Friedberg"
+      ],
+      "timestamp_seconds": 1002
+    },
+    {
+      "theme": "ai safety",
+      "stance_summary": "Sacks cites the Misanthropic statement as evidence that AI safety leaders are breaking with Anthropic over power concentration and capture of the safety ecosystem.",
+      "speakers": [
+        "David Sacks"
+      ],
+      "timestamp_seconds": 2060
+    },
+    {
+      "theme": "ai capex",
+      "stance_summary": "The hosts worry about data center moratoriums and AI debt contagion (SoftBank CDS, Nscale pause, neoclouds). Only the fully financed players, SpaceX and Google, are seen as safe.",
+      "speakers": [
+        "David Sacks",
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 3716
+    },
+    {
+      "theme": "rates",
+      "stance_summary": "Chamath expects more Fed hikes that push Fed funds above 5% and squeeze AI borrowers. Sacks says the Fed's base case is only two quarter-point hikes in 2027 with no recession.",
+      "speakers": [
+        "Chamath Palihapitiya",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 3921
+    },
+    {
+      "theme": "inflation",
+      "stance_summary": "Inflation sits at a sticky ~3.7%, about double the Fed's target. That explains the hawkish Fed, though Sacks notes it isn't rising.",
+      "speakers": [
+        "Chamath Palihapitiya",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 4301
+    },
+    {
+      "theme": "labor market",
+      "stance_summary": "Jason warns unemployment will rise from ~4% as companies cut, while the Fed projects 4.2%.",
+      "speakers": [
+        "Jason Calacanis",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 3680
+    },
+    {
+      "theme": "housing",
+      "stance_summary": "Chamath says mortgage rates of 8-9% would break the housing market.",
+      "speakers": [
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 4092
+    },
+    {
+      "theme": "trade",
+      "stance_summary": "Sacks sees a high chance of a US-China trade war in 2027 as the Busan rare-earth truce expires, and opposes congressional meddling.",
+      "speakers": [
+        "David Sacks",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 4555
+    },
+    {
+      "theme": "china",
+      "stance_summary": "Friedberg and Sacks argue US restrictions will backfire as China catches up on models and chips.",
+      "speakers": [
+        "David Friedberg",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 4867
+    },
+    {
+      "theme": "elections",
+      "stance_summary": "The hosts debate whether Democrats would benefit from or be blamed for a recession heading into 2028.",
+      "speakers": [
+        "Jason Calacanis",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 4399
+    }
+  ],
+  "polymarket_candidates": [
+    {
+      "prediction_id": "6wnC6cTiHW0-p22",
+      "question": "Will the US and China enter a trade war (major retaliatory trade measures) in 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.8,
+      "search_keywords": [
+        "US China trade war",
+        "China rare earth export ban",
+        "US China tariffs 2027"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p24",
+      "question": "Will China restrict rare earth exports to the US after the January 10, 2027 deal expiry?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.35,
+      "search_keywords": [
+        "China rare earth export",
+        "rare earth export ban",
+        "US China Busan deal"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p18",
+      "question": "Will the Fed funds rate reach 5% or higher by end of 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.65,
+      "search_keywords": [
+        "Fed rate hike 2027",
+        "Fed funds rate end of 2027",
+        "FOMC 2027"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p16",
+      "question": "Will the US enter a recession in 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.65,
+      "search_keywords": [
+        "US recession 2027",
+        "US GDP negative 2027"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p14",
+      "question": "Will Congress send a federal AI regulation bill to President Trump before June 21, 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.65,
+      "search_keywords": [
+        "federal AI legislation",
+        "AI regulation bill Congress",
+        "Trump sign AI bill"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p06",
+      "question": "Will Anthropic release a web browser by end of 2028?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.8,
+      "search_keywords": [
+        "Anthropic browser",
+        "Anthropic email",
+        "Anthropic operating system"
+      ]
+    },
+    {
+      "prediction_id": "6wnC6cTiHW0-p03",
+      "question": "Will the US ban the use of Chinese open-source AI models?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.65,
+      "search_keywords": [
+        "ban Chinese AI models",
+        "DeepSeek ban US",
+        "open source AI ban"
+      ]
+    }
+  ],
+  "analyzed_at": "2026-12-12T09:49:48Z",
+  "model": "claude-opus-5-5",
+  "backend": "claude-code",
+  "chunked": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 34828,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 37929,
+    "thinking_tokens": 20784,
+    "cost_usd_equivalent": 1.0,
+    "duration_ms": 276603,
+    "calls": 1
+  },
+  "quote_verification": {
+    "checked": 40,
+    "verified": 40,
+    "flagged": 0,
+    "dropped": 0
+  },
+  "attribution_check": {
+    "items": 49,
+    "cited": 42,
+    "verified": 39,
+    "out_of_window": 3,
+    "dropped": 0,
+    "downgraded": 0,
+    "claimed": {
+      "high": 19,
+      "low": 7,
+      "medium": 23
+    },
+    "final": {
+      "high": 19,
+      "low": 7,
+      "medium": 23
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:00:17Z",
+  "updated_at": "2026-12-12T09:49:48Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -513,6 +513,53 @@
       "analyzed_at": "2026-12-05T08:04:17Z",
       "matched_at": null,
       "chapters": []
+    },
+    "6wnC6cTiHW0": {
+      "video_id": "6wnC6cTiHW0",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "published_at": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+      "duration_seconds": 5068,
+      "status": "analyzed",
+      "discovered_at": "2026-12-12T09:35:44Z",
+      "transcript_attempts": 1,
+      "last_attempt_at": "2026-12-12T09:45:10Z",
+      "last_error": null,
+      "transcript_source": "podcast-whisper:small.en",
+      "analyzed_at": "2026-12-12T09:49:48Z",
+      "matched_at": null,
+      "chapters": [
+        {
+          "start_time": 0.0,
+          "end_time": 247.0,
+          "title": "Episode 300 and Dario wins TIME Person of the Year!"
+        },
+        {
+          "start_time": 247.0,
+          "end_time": 1005.0,
+          "title": "Open source surging vs closed model token usage and spend"
+        },
+        {
+          "start_time": 1005.0,
+          "end_time": 2653.0,
+          "title": "Anthropic's power grab, the end of open source?"
+        },
+        {
+          "start_time": 2653.0,
+          "end_time": 3311.0,
+          "title": "Massive negative impact of potential open source restrictions"
+        },
+        {
+          "start_time": 3311.0,
+          "end_time": 3931.0,
+          "title": "Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy"
+        },
+        {
+          "start_time": 3931.0,
+          "end_time": 5068.0,
+          "title": "Recession risk, Fed hikes again, AI debt contagion?"
+        }
+      ]
     }
   },
   "excluded": {
