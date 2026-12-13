@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-13T04:27:55Z",
+  "updated_at": "2026-12-13T21:38:17Z",
   "count": 340,
   "predictions": [
     {
@@ -1331,8 +1331,8 @@
       "episode_published_at": "2026-12-05",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=JxMjFeuXS3w&t=5111s",
       "polymarket_question": "Quantum breaks Bitcoin by December 31, 2027?",
-      "polymarket_yes_probability": 0.075,
-      "polymarket_divergence_points": 22.5,
+      "polymarket_yes_probability": 0.09,
+      "polymarket_divergence_points": 21.0,
       "timeframe_passed": false
     },
     {
@@ -3144,7 +3144,7 @@
       "episode_published_at": "2026-11-07",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=1690s",
       "polymarket_question": "Will no Fed rate cuts happen in 2027?",
-      "polymarket_yes_probability": 0.43999999999999995,
+      "polymarket_yes_probability": 0.44499999999999995,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -5882,8 +5882,8 @@
       "episode_published_at": "2026-10-23",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=6czo-C3FU7I&t=2754s",
       "polymarket_question": "France declares state of emergency by December 31, 2026?",
-      "polymarket_yes_probability": 0.009,
-      "polymarket_divergence_points": 17.1,
+      "polymarket_yes_probability": 0.0075,
+      "polymarket_divergence_points": 17.25,
       "timeframe_passed": false
     },
     {
@@ -6585,8 +6585,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1099s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2028?",
-      "polymarket_yes_probability": 0.24,
-      "polymarket_divergence_points": 14.0,
+      "polymarket_yes_probability": 0.275,
+      "polymarket_divergence_points": 17.5,
       "timeframe_passed": false
     },
     {
@@ -7658,8 +7658,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=3811s",
       "polymarket_question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "polymarket_yes_probability": 0.4315,
-      "polymarket_divergence_points": 0.15,
+      "polymarket_yes_probability": 0.4245,
+      "polymarket_divergence_points": 0.55,
       "timeframe_passed": false
     },
     {
@@ -7732,8 +7732,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=4140s",
       "polymarket_question": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
-      "polymarket_yes_probability": 0.735,
-      "polymarket_divergence_points": 6.5,
+      "polymarket_yes_probability": 0.765,
+      "polymarket_divergence_points": 3.5,
       "timeframe_passed": false
     },
     {
@@ -9360,7 +9360,7 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=1754s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.6835,
+      "polymarket_yes_probability": 0.6735,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -9841,8 +9841,8 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=4244s",
       "polymarket_question": "Will the next Google Gemini Pro model be released by December 31, 2026?",
-      "polymarket_yes_probability": 0.1115,
-      "polymarket_divergence_points": 23.85,
+      "polymarket_yes_probability": 0.1105,
+      "polymarket_divergence_points": 23.95,
       "timeframe_passed": false
     },
     {
@@ -10803,8 +10803,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=417s",
       "polymarket_question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "polymarket_yes_probability": 0.035,
-      "polymarket_divergence_points": 16.5,
+      "polymarket_yes_probability": 0.032,
+      "polymarket_divergence_points": 16.8,
       "timeframe_passed": false
     },
     {
@@ -10988,8 +10988,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=959s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.6835,
-      "polymarket_divergence_points": 8.35,
+      "polymarket_yes_probability": 0.6735,
+      "polymarket_divergence_points": 7.35,
       "timeframe_passed": false
     },
     {
@@ -11173,8 +11173,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=2023s",
       "polymarket_question": "U.S. enacts AI safety bill before 2027?",
-      "polymarket_yes_probability": 0.0265,
-      "polymarket_divergence_points": 8.35,
+      "polymarket_yes_probability": 0.0145,
+      "polymarket_divergence_points": 9.55,
       "timeframe_passed": false
     },
     {
@@ -11765,8 +11765,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=634s",
       "polymarket_question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "polymarket_yes_probability": 0.007,
-      "polymarket_divergence_points": 78.3,
+      "polymarket_yes_probability": 0.0075,
+      "polymarket_divergence_points": 78.25,
       "timeframe_passed": false
     },
     {
@@ -12431,8 +12431,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=4509s",
       "polymarket_question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "polymarket_yes_probability": 0.0315,
-      "polymarket_divergence_points": 17.85,
+      "polymarket_yes_probability": 0.0225,
+      "polymarket_divergence_points": 18.75,
       "timeframe_passed": false
     },
     {
