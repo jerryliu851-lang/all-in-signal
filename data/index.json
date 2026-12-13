@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:49:48Z",
+  "updated_at": "2026-12-13T04:27:12Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -835,6 +835,20 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-08T02:00:17Z"
+    },
+    "unSwfBnLDkU": {
+      "video_id": "unSwfBnLDkU",
+      "title": "David Sacks: “There's a very high chance of there actually being a trade war next year.”",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-13T04:27:11Z"
+    },
+    "_7D2xRTjLbg": {
+      "video_id": "_7D2xRTjLbg",
+      "title": "Jason Calacanis on Anthropic: “I don’t trust them. They’re using fear tactics to stop open source.”",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-13T04:27:12Z"
     }
   }
 }
