@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:27:12Z",
+  "updated_at": "2026-12-14T14:06:26Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -849,6 +849,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-13T04:27:12Z"
+    },
+    "sxvrIaZaNa4": {
+      "video_id": "sxvrIaZaNa4",
+      "title": "Friedberg: “If they do this, the US is over.”",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-14T14:06:26Z"
     }
   }
 }
