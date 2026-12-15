@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:06:26Z",
+  "updated_at": "2026-12-15T13:56:58Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -856,6 +856,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-14T14:06:26Z"
+    },
+    "lzlI-O3it9c": {
+      "video_id": "lzlI-O3it9c",
+      "title": "“Yikes”: Chamath Explains Why the Smart Money is Starting to Panic About AI",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-15T13:56:58Z"
     }
   }
 }
