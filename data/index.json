@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:56:58Z",
+  "updated_at": "2026-12-16T21:04:30Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -863,6 +863,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-15T13:56:58Z"
+    },
+    "cvQpGNXe4kw": {
+      "video_id": "cvQpGNXe4kw",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-16T21:04:30Z"
     }
   }
 }
