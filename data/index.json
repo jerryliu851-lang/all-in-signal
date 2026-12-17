@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:04:30Z",
+  "updated_at": "2026-12-17T22:06:11Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -870,6 +870,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-16T21:04:30Z"
+    },
+    "_sRSveVyX6M": {
+      "video_id": "_sRSveVyX6M",
+      "title": "Amazon CEO: AWS will have over a TRILLION dollars in annual revenue in 10-20 years",
+      "duration_seconds": 54,
+      "reason": "duration_54s_below_2700s_floor",
+      "seen_at": "2026-12-17T22:06:11Z"
     }
   }
 }
