@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-17T22:06:52Z",
+  "updated_at": "2026-12-18T05:24:33Z",
   "count": 340,
   "predictions": [
     {
@@ -5364,8 +5364,8 @@
       "episode_published_at": "2026-10-30",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=4905s",
       "polymarket_question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "polymarket_yes_probability": 0.3225,
-      "polymarket_divergence_points": 2.75,
+      "polymarket_yes_probability": 0.3205,
+      "polymarket_divergence_points": 2.95,
       "timeframe_passed": false
     },
     {
@@ -6585,8 +6585,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1099s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2028?",
-      "polymarket_yes_probability": 0.275,
-      "polymarket_divergence_points": 17.5,
+      "polymarket_yes_probability": 0.27,
+      "polymarket_divergence_points": 17.0,
       "timeframe_passed": false
     },
     {
@@ -7732,8 +7732,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=4140s",
       "polymarket_question": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
-      "polymarket_yes_probability": 0.75,
-      "polymarket_divergence_points": 5.0,
+      "polymarket_yes_probability": 0.745,
+      "polymarket_divergence_points": 5.5,
       "timeframe_passed": false
     },
     {
@@ -9360,7 +9360,7 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=1754s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.774,
+      "polymarket_yes_probability": 0.772,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -9841,8 +9841,8 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=4244s",
       "polymarket_question": "Will the next Google Gemini Pro model be released by December 31, 2026?",
-      "polymarket_yes_probability": 0.07,
-      "polymarket_divergence_points": 28.0,
+      "polymarket_yes_probability": 0.073,
+      "polymarket_divergence_points": 27.7,
       "timeframe_passed": false
     },
     {
@@ -10803,8 +10803,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=417s",
       "polymarket_question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "polymarket_yes_probability": 0.675,
-      "polymarket_divergence_points": 47.5,
+      "polymarket_yes_probability": 0.676,
+      "polymarket_divergence_points": 47.6,
       "timeframe_passed": false
     },
     {
@@ -10988,8 +10988,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=959s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.774,
-      "polymarket_divergence_points": 17.4,
+      "polymarket_yes_probability": 0.772,
+      "polymarket_divergence_points": 17.2,
       "timeframe_passed": false
     },
     {
@@ -11765,8 +11765,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=634s",
       "polymarket_question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "polymarket_yes_probability": 0.0095,
-      "polymarket_divergence_points": 78.05,
+      "polymarket_yes_probability": 0.0065,
+      "polymarket_divergence_points": 78.35,
       "timeframe_passed": false
     },
     {
@@ -12431,8 +12431,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=4509s",
       "polymarket_question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "polymarket_yes_probability": 0.0345,
-      "polymarket_divergence_points": 17.55,
+      "polymarket_yes_probability": 0.024,
+      "polymarket_divergence_points": 18.6,
       "timeframe_passed": false
     },
     {
