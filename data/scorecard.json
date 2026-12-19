@@ -1,26 +1,44 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-12T09:51:11Z",
+  "updated_at": "2026-12-19T05:29:42Z",
   "counting_rule": "own_view predictions only; reported views and devil's advocate excluded",
   "hosts": {
     "Chamath Palihapitiya": {
       "host": "Chamath Palihapitiya",
       "overall": {
-        "total": 110,
+        "total": 114,
         "resolved": 6,
         "correct": 4,
         "incorrect": 2,
-        "pending": 104,
+        "pending": 108,
         "unresolvable": 0,
         "accuracy": 0.667
       },
       "by_category": {
-        "AI": {
-          "total": 24,
+        "markets": {
+          "total": 13,
           "resolved": 0,
           "correct": 0,
           "incorrect": 0,
-          "pending": 24,
+          "pending": 13,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "AI": {
+          "total": 26,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 26,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "other": {
+          "total": 2,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 2,
           "unresolvable": 0,
           "accuracy": null
         },
@@ -41,15 +59,6 @@
           "pending": 18,
           "unresolvable": 0,
           "accuracy": 1.0
-        },
-        "markets": {
-          "total": 12,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 12,
-          "unresolvable": 0,
-          "accuracy": null
         },
         "company-specific": {
           "total": 25,
@@ -77,18 +86,27 @@
           "pending": 8,
           "unresolvable": 0,
           "accuracy": null
-        },
-        "other": {
-          "total": 1,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 1,
-          "unresolvable": 0,
-          "accuracy": null
         }
       },
       "calibration": {
+        "unstated": {
+          "total": 35,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 35,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "high": {
+          "total": 13,
+          "resolved": 1,
+          "correct": 1,
+          "incorrect": 0,
+          "pending": 12,
+          "unresolvable": 0,
+          "accuracy": 1.0
+        },
         "medium": {
           "total": 51,
           "resolved": 4,
@@ -97,24 +115,6 @@
           "pending": 47,
           "unresolvable": 0,
           "accuracy": 0.75
-        },
-        "high": {
-          "total": 11,
-          "resolved": 1,
-          "correct": 1,
-          "incorrect": 0,
-          "pending": 10,
-          "unresolvable": 0,
-          "accuracy": 1.0
-        },
-        "unstated": {
-          "total": 33,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 33,
-          "unresolvable": 0,
-          "accuracy": null
         },
         "low": {
           "total": 15,
@@ -130,15 +130,24 @@
     "David Sacks": {
       "host": "David Sacks",
       "overall": {
-        "total": 75,
+        "total": 77,
         "resolved": 2,
         "correct": 1,
         "incorrect": 1,
-        "pending": 73,
+        "pending": 75,
         "unresolvable": 0,
         "accuracy": 0.5
       },
       "by_category": {
+        "tech": {
+          "total": 4,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 4,
+          "unresolvable": 0,
+          "accuracy": null
+        },
         "AI": {
           "total": 26,
           "resolved": 0,
@@ -166,15 +175,6 @@
           "unresolvable": 0,
           "accuracy": 1.0
         },
-        "tech": {
-          "total": 2,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 2,
-          "unresolvable": 0,
-          "accuracy": null
-        },
         "macro": {
           "total": 7,
           "resolved": 0,
@@ -195,6 +195,15 @@
         }
       },
       "calibration": {
+        "unstated": {
+          "total": 27,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 27,
+          "unresolvable": 0,
+          "accuracy": null
+        },
         "high": {
           "total": 10,
           "resolved": 0,
@@ -213,15 +222,6 @@
           "unresolvable": 0,
           "accuracy": 0.5
         },
-        "unstated": {
-          "total": 25,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 25,
-          "unresolvable": 0,
-          "accuracy": null
-        },
         "low": {
           "total": 8,
           "resolved": 0,
@@ -236,21 +236,48 @@
     "David Friedberg": {
       "host": "David Friedberg",
       "overall": {
-        "total": 55,
+        "total": 59,
         "resolved": 0,
         "correct": 0,
         "incorrect": 0,
-        "pending": 55,
+        "pending": 59,
         "unresolvable": 0,
         "accuracy": null
       },
       "by_category": {
-        "AI": {
-          "total": 20,
+        "tech": {
+          "total": 6,
           "resolved": 0,
           "correct": 0,
           "incorrect": 0,
-          "pending": 20,
+          "pending": 6,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "AI": {
+          "total": 21,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 21,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "other": {
+          "total": 2,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 2,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "politics": {
+          "total": 10,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 10,
           "unresolvable": 0,
           "accuracy": null
         },
@@ -260,24 +287,6 @@
           "correct": 0,
           "incorrect": 0,
           "pending": 12,
-          "unresolvable": 0,
-          "accuracy": null
-        },
-        "politics": {
-          "total": 9,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 9,
-          "unresolvable": 0,
-          "accuracy": null
-        },
-        "tech": {
-          "total": 5,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 5,
           "unresolvable": 0,
           "accuracy": null
         },
@@ -307,24 +316,24 @@
           "pending": 1,
           "unresolvable": 0,
           "accuracy": null
-        },
-        "other": {
-          "total": 1,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 1,
-          "unresolvable": 0,
-          "accuracy": null
         }
       },
       "calibration": {
         "unstated": {
-          "total": 19,
+          "total": 22,
           "resolved": 0,
           "correct": 0,
           "incorrect": 0,
-          "pending": 19,
+          "pending": 22,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "low": {
+          "total": 6,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 6,
           "unresolvable": 0,
           "accuracy": null
         },
@@ -345,47 +354,47 @@
           "pending": 25,
           "unresolvable": 0,
           "accuracy": null
-        },
-        "low": {
-          "total": 5,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 5,
-          "unresolvable": 0,
-          "accuracy": null
         }
       }
     },
     "Jason Calacanis": {
       "host": "Jason Calacanis",
       "overall": {
-        "total": 55,
+        "total": 58,
         "resolved": 5,
         "correct": 5,
         "incorrect": 0,
-        "pending": 50,
+        "pending": 53,
         "unresolvable": 0,
         "accuracy": 1.0
       },
       "by_category": {
         "politics": {
-          "total": 18,
+          "total": 19,
           "resolved": 4,
           "correct": 4,
           "incorrect": 0,
-          "pending": 14,
+          "pending": 15,
           "unresolvable": 0,
           "accuracy": 1.0
         },
         "company-specific": {
-          "total": 15,
+          "total": 16,
           "resolved": 1,
           "correct": 1,
           "incorrect": 0,
-          "pending": 14,
+          "pending": 15,
           "unresolvable": 0,
           "accuracy": 1.0
+        },
+        "other": {
+          "total": 2,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 2,
+          "unresolvable": 0,
+          "accuracy": null
         },
         "macro": {
           "total": 4,
@@ -422,18 +431,27 @@
           "pending": 2,
           "unresolvable": 0,
           "accuracy": null
-        },
-        "other": {
-          "total": 1,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 1,
-          "unresolvable": 0,
-          "accuracy": null
         }
       },
       "calibration": {
+        "unstated": {
+          "total": 17,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 17,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "low": {
+          "total": 16,
+          "resolved": 1,
+          "correct": 1,
+          "incorrect": 0,
+          "pending": 15,
+          "unresolvable": 0,
+          "accuracy": 1.0
+        },
         "medium": {
           "total": 20,
           "resolved": 3,
@@ -451,24 +469,6 @@
           "pending": 4,
           "unresolvable": 0,
           "accuracy": 1.0
-        },
-        "low": {
-          "total": 15,
-          "resolved": 1,
-          "correct": 1,
-          "incorrect": 0,
-          "pending": 14,
-          "unresolvable": 0,
-          "accuracy": 1.0
-        },
-        "unstated": {
-          "total": 15,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 15,
-          "unresolvable": 0,
-          "accuracy": null
         }
       }
     }
@@ -477,15 +477,33 @@
     "Unknown": {
       "host": "Unknown",
       "overall": {
-        "total": 15,
+        "total": 17,
         "resolved": 0,
         "correct": 0,
         "incorrect": 0,
-        "pending": 15,
+        "pending": 17,
         "unresolvable": 0,
         "accuracy": null
       },
       "by_category": {
+        "tech": {
+          "total": 1,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 1,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "company-specific": {
+          "total": 5,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 5,
+          "unresolvable": 0,
+          "accuracy": null
+        },
         "markets": {
           "total": 5,
           "resolved": 0,
@@ -521,24 +539,24 @@
           "pending": 3,
           "unresolvable": 0,
           "accuracy": null
-        },
-        "company-specific": {
-          "total": 4,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 4,
-          "unresolvable": 0,
-          "accuracy": null
         }
       },
       "calibration": {
         "medium": {
-          "total": 8,
+          "total": 9,
           "resolved": 0,
           "correct": 0,
           "incorrect": 0,
-          "pending": 8,
+          "pending": 9,
+          "unresolvable": 0,
+          "accuracy": null
+        },
+        "unstated": {
+          "total": 2,
+          "resolved": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "pending": 2,
           "unresolvable": 0,
           "accuracy": null
         },
@@ -552,15 +570,6 @@
           "accuracy": null
         },
         "high": {
-          "total": 1,
-          "resolved": 0,
-          "correct": 0,
-          "incorrect": 0,
-          "pending": 1,
-          "unresolvable": 0,
-          "accuracy": null
-        },
-        "unstated": {
           "total": 1,
           "resolved": 0,
           "correct": 0,

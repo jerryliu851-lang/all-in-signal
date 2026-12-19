@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:06:11Z",
+  "updated_at": "2026-12-19T05:29:11Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -560,6 +560,22 @@
           "title": "Recession risk, Fed hikes again, AI debt contagion?"
         }
       ]
+    },
+    "5MY_uE3aTmk": {
+      "video_id": "5MY_uE3aTmk",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+      "published_at": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
+      "duration_seconds": 4662,
+      "status": "analyzed",
+      "discovered_at": "2026-12-19T05:13:18Z",
+      "transcript_attempts": 1,
+      "last_attempt_at": "2026-12-19T05:26:05Z",
+      "last_error": null,
+      "transcript_source": "podcast-whisper:small.en",
+      "analyzed_at": "2026-12-19T05:29:11Z",
+      "matched_at": null,
+      "chapters": []
     }
   },
   "excluded": {

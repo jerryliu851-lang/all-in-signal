@@ -774,5 +774,46 @@
       "matched:0",
       "unmatched:1"
     ]
+  },
+  {
+    "started_at": "2026-12-19T05:26:05Z",
+    "finished_at": "2026-12-19T05:29:11Z",
+    "command": "analyze",
+    "new_episodes": [],
+    "analyzed": [
+      "5MY_uE3aTmk"
+    ],
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 23760,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 35586,
+      "thinking_tokens": 14993,
+      "cost_usd_equivalent": 0.759896,
+      "duration_ms": 185133,
+      "calls": 1
+    },
+    "notes": []
+  },
+  {
+    "started_at": "2026-12-19T05:29:11Z",
+    "finished_at": "2026-12-19T05:29:41Z",
+    "command": "match",
+    "new_episodes": [],
+    "analyzed": [],
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 224,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2838,
+      "thinking_tokens": 0,
+      "cost_usd_equivalent": 0.027192,
+      "duration_ms": 2215,
+      "calls": 1
+    },
+    "notes": [
+      "matched:0",
+      "unmatched:1"
+    ]
   }
 ]

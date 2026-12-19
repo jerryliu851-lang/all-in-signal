@@ -1,0 +1,5041 @@
+{
+  "video_id": "5MY_uE3aTmk",
+  "source": "podcast-whisper:small.en",
+  "snippets": [
+    {
+      "text": "All right, everybody. Welcome back. It's episode 301 of the number one podcast in the world. I'm your",
+      "start": 0.0,
+      "duration": 5.6
+    },
+    {
+      "text": "host Jason Calacanis, the world's greatest moderator bar none on the world's greatest podcast, number one",
+      "start": 5.6,
+      "duration": 6.16
+    },
+    {
+      "text": "podcast in the world with me, of course, David Sacks, David Friedberg and Chamath Palihapitiya. We got a full",
+      "start": 11.76,
+      "duration": 7.200000000000001
+    },
+    {
+      "text": "docket. Let's get into it. Howard Lutnick had his much anticipated Senate hearing today, Thursday.",
+      "start": 18.96,
+      "duration": 6.32
+    },
+    {
+      "text": "We tape on Thursdays, you guys get the pod on Fridays most weeks. This obviously was all about",
+      "start": 25.28,
+      "duration": 5.279999999999998
+    },
+    {
+      "text": "Nvidia export controls and chip smuggling but Sacks, I think best plan here is to just play the clips.",
+      "start": 30.56,
+      "duration": 8.239999999999998
+    },
+    {
+      "text": "It was a pretty amazing and informative hearing. All right, here's your first clip, Sacks.",
+      "start": 38.8,
+      "duration": 6.240000000000002
+    },
+    {
+      "text": "Lutnick came in very confident and obviously had a great performance.",
+      "start": 45.68,
+      "duration": 3.8400000000000034
+    },
+    {
+      "text": "What are we saying here? Well, this is before the hearing. He comes up to all the Senate",
+      "start": 50.4,
+      "duration": 5.440000000000005
+    },
+    {
+      "text": "Inquisitors and starts shaking their hand. He's smiling. Obviously, the body language here is",
+      "start": 55.84,
+      "duration": 3.519999999999996
+    },
+    {
+      "text": "very confident but he's even shaking the hands of the enemies and it's almost like intimating",
+      "start": 59.36,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "that I know that this is all performative, that you have a job to do but you know,",
+      "start": 65.92,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "we can all be friends at the end of the day. Anyway, it just came across as being",
+      "start": 70.64,
+      "duration": 4.319999999999993
+    },
+    {
+      "text": "very confident and nothing to hide here. Obviously, premeditated, diffused the whole room.",
+      "start": 75.6,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "And Jensen tried a version of this where he tried to shake hands with Elizabeth Warren",
+      "start": 82.48,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "during his hearing and we'll get into comparing this hearing to Jensen's. But let's go to the",
+      "start": 87.36,
+      "duration": 4.959999999999994
+    },
+    {
+      "text": "next clip here and we'll actually get into the meat and potatoes here. Obviously, we're talking",
+      "start": 92.32,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "about the smuggling, alleged smuggling of chips and obviously Jensen's affairs with the",
+      "start": 96.56,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "alleged Chinese spy. Here's Senator Elizabeth Warren. CBS reported last night that the State",
+      "start": 102.56,
+      "duration": 7.200000000000003
+    },
+    {
+      "text": "Department officials sounded the alarm six months ago about your failure to police a",
+      "start": 109.76,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "systemic industrial scale diversion network. They warned that at least $1.2 billion in",
+      "start": 116.48,
+      "duration": 7.200000000000003
+    },
+    {
+      "text": "smuggled chips and hardware had reached China over the past 18 months. Massive smuggling",
+      "start": 123.68,
+      "duration": 6.639999999999986
+    },
+    {
+      "text": "that involved dozens of companies. State Department wanted to add a big stack of suspected",
+      "start": 130.32,
+      "duration": 6.0
+    },
+    {
+      "text": "smuggler companies to the blacklist to shut this down but commerce under your leadership",
+      "start": 136.32,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "did absolutely nothing. Is that just more fake news from the State Department? This is so",
+      "start": 142.56,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "fantastic for BIS. That report that you've just quoted, that state was, they were distributing",
+      "start": 149.12,
+      "duration": 7.359999999999985
+    },
+    {
+      "text": "a BIS report. It's literally a BIS report of the $1.2 trillion. It led to indictments.",
+      "start": 156.48,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "It led to work. This is proving. The State Department is not telling the truth. No,",
+      "start": 163.76,
+      "duration": 4.159999999999997
+    },
+    {
+      "text": "no, no. The State Department was distributing a BIS statement. If you understand the news,",
+      "start": 167.92,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "it is great for us. Let's do one final example. It's written incorrectly, but it's a BIS report.",
+      "start": 173.28,
+      "duration": 7.1200000000000045
+    },
+    {
+      "text": "It was our work. It was fantastic. Chamath, we rarely see Elizabeth Warren get",
+      "start": 180.4,
+      "duration": 5.9199999999999875
+    },
+    {
+      "text": "shut down like that. Obviously, these are largely performative affairs,",
+      "start": 186.32,
+      "duration": 4.960000000000008
+    },
+    {
+      "text": "but maybe you could talk a little bit to the substance of this moment.",
+      "start": 191.28,
+      "duration": 3.039999999999992
+    },
+    {
+      "text": "I think that we realize that the government has no idea what's going on.",
+      "start": 194.32,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "I mean, Congress could have understood all of this. I think Howard's been trying to explain this",
+      "start": 200.24,
+      "duration": 9.120000000000005
+    },
+    {
+      "text": "for months and months now. What did we learn? We learned that the company in question",
+      "start": 209.36,
+      "duration": 8.379999999999995
+    },
+    {
+      "text": "was blacklisted by NVIDIA as soon as they found out. We learned that the blacklist exists in two",
+      "start": 218.62,
+      "duration": 9.519999999999982
+    },
+    {
+      "text": "forms, a public list and a private list. Both essentially say the same thing. We learned that",
+      "start": 228.14,
+      "duration": 7.280000000000001
+    },
+    {
+      "text": "commerce had them on the blacklist as soon as NVIDIA figured out that they shouldn't be selling",
+      "start": 235.5,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "chips to them anymore. Now we go through this performative theater to try to play Gotcha.",
+      "start": 241.18,
+      "duration": 5.039999999999992
+    },
+    {
+      "text": "Instead, I got to give a lot of credit to Howard. He came and punched him right in the nose.",
+      "start": 247.18,
+      "duration": 4.719999999999999
+    },
+    {
+      "text": "What are you to take away except the Senate could have been briefed on how all of this works.",
+      "start": 253.02,
+      "duration": 5.039999999999992
+    },
+    {
+      "text": "Everything was available to them and they tried to make something appear that wasn't there. I think",
+      "start": 258.7,
+      "duration": 7.360000000000014
+    },
+    {
+      "text": "the whole thing is just we should really expect better of our politicians was my big deal.",
+      "start": 266.06,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "Let's play the third clip and then we'll get your input for you both and go around the horn.",
+      "start": 269.98,
+      "duration": 3.4399999999999977
+    },
+    {
+      "text": "The report last night from Vanity Fair that showed, I believe, texts from your sons who run",
+      "start": 273.42,
+      "duration": 8.159999999999968
+    },
+    {
+      "text": "Canter Fitzgerald talking about communications with dad about a variety of deals. Is that all",
+      "start": 281.58,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "false news? Fake news? Even that was all before I was confirmed. Of course I talked business before",
+      "start": 287.34,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "I was confirmed with my sons. Why wouldn't that be fine? Of course I did. This was during the",
+      "start": 293.82,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "confirmation process, right? While I owned my firm, of course I talked to my sons before I",
+      "start": 299.02,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "sold it to them. And you think it is? I don't know what was reported. I didn't read the Vanity",
+      "start": 305.58,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "Fair article but I'm happy to testify that I talked to my boys. And you've had no communications",
+      "start": 312.06,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "with your sons about business matters or your role as commerce secretary in the two years.",
+      "start": 317.34,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "I've spoken no commerce business with my sons since I've been confirmed at all. Alright,",
+      "start": 323.02,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Friedberg, I guess they're trying to do the gacha on him as well for people who don't know.",
+      "start": 329.26,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "Howard Lettnick obviously has a very robust business prior to taking office and working in",
+      "start": 334.46,
+      "duration": 7.28000000000003
+    },
+    {
+      "text": "the administration. So they're trying to get him there on when he stopped talking to his children",
+      "start": 341.74,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "who he gave the firm to. Your thoughts, Friedberg, on the three clips we've seen so far.",
+      "start": 346.62,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "Well, I think watching someone manage Elizabeth Warren is like drinking maple syrup. It's sort",
+      "start": 351.9,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "of like my rodeo. I love that clip. I don't know how to assess the goings-on here with",
+      "start": 357.1,
+      "duration": 6.9599999999999795
+    },
+    {
+      "text": "what got banned when. There's a lot of confusion for me. It's not really clear.",
+      "start": 364.7,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "I think there's a lot of performative theater going on here all to kind of set up",
+      "start": 370.7,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "a big legislative efforts that are already underway in the new year. And this is meant",
+      "start": 375.98,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "to kind of buttress that, meaning it's meant to create sort of this dramatic reason why",
+      "start": 380.62,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "Congress needs to quote, do more, get more involved in managing commerce. And I think we've",
+      "start": 386.94,
+      "duration": 6.079999999999984
+    },
+    {
+      "text": "talked about this in the past. It's very much related to the importance for parties,",
+      "start": 393.02,
+      "duration": 6.319999999999993
+    },
+    {
+      "text": "political parties, and legislators to feel like they have the control and power that's enabled by",
+      "start": 400.06,
+      "duration": 7.600000000000023
+    },
+    {
+      "text": "AI and that it doesn't diffuse to individuals and diffuse in the world, which I think is the way",
+      "start": 407.66,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "that AI is going to help lift everyone up. Instead, they want to maintain centralized control",
+      "start": 412.7,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "and command of AI systems, AI technology, and platforms. And so this is, call it a side show.",
+      "start": 417.42,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "I don't think it went very well for them. I think they look pretty bad. I think they looked,",
+      "start": 423.98,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "as Chamath said, kind of underinformed. And I think Howard looked just incredibly in command of",
+      "start": 427.5,
+      "duration": 8.079999999999984
+    },
+    {
+      "text": "being able to kind of respond to these points and knock them back down. And I do think that",
+      "start": 435.58,
+      "duration": 4.160000000000025
+    },
+    {
+      "text": "the media, specific journalists, specific publications have played a pretty nefarious role in kind of",
+      "start": 439.74,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "fanning this narrative and driving it, that there's a high degree of corruption. Now, look,",
+      "start": 445.42,
+      "duration": 5.599999999999966
+    },
+    {
+      "text": "I could be wrong. And it may be the case that there was some corruption. I think we'll see.",
+      "start": 451.02,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "I don't think they did a convincing job pulling that out today. And so if they have evidence,",
+      "start": 455.98,
+      "duration": 3.839999999999975
+    },
+    {
+      "text": "if they have documentation, if they have a belief, they should bring the evidence forward",
+      "start": 459.82,
+      "duration": 4.0
+    },
+    {
+      "text": "and be very clear rather than doing another congressional hearing that literally just",
+      "start": 463.82,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "references hearsay published in the press and in the media, rather than bringing evidence forward",
+      "start": 469.34,
+      "duration": 5.520000000000039
+    },
+    {
+      "text": "and directly addressing key points. Sacks, your thoughts here overall on what we saw today. And",
+      "start": 475.02,
+      "duration": 7.680000000000007
+    },
+    {
+      "text": "then the larger case and what's going on with where we are in the timelines. Obviously Jensen,",
+      "start": 482.7,
+      "duration": 5.840000000000032
+    },
+    {
+      "text": "when Jensen faced his hearings, he did a terrible job. He seemed to be a bit dishonest, squirrely,",
+      "start": 491.42,
+      "duration": 8.0
+    },
+    {
+      "text": "not confident, exact opposite of today. And obviously he had a bunch of affairs. So I guess",
+      "start": 500.14,
+      "duration": 5.520000000000039
+    },
+    {
+      "text": "it makes it kind of difficult when that's the starting point here. And one of the affairs,",
+      "start": 505.66,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "obviously, with somebody who's an alleged spy, or at least an asset. And we'll find out the truth",
+      "start": 509.42,
+      "duration": 5.759999999999934
+    },
+    {
+      "text": "about that probably in short order. But your thoughts here on his performance compared to",
+      "start": 515.18,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "Jensen's and then the larger narrative here, that there was a giant smuggling operation that Howard",
+      "start": 519.58,
+      "duration": 6.399999999999977
+    },
+    {
+      "text": "Lutnick and Jensen were fully aware of and profiting from that the allegation here. That's",
+      "start": 525.98,
+      "duration": 5.439999999999941
+    },
+    {
+      "text": "the insinuation Sacks. Right. So that's the expressed accusation. But first, let me just",
+      "start": 531.42,
+      "duration": 4.560000000000059
+    },
+    {
+      "text": "make a comment about the structural disadvantage that the witness faces in these hearings. You're",
+      "start": 535.98,
+      "duration": 5.67999999999995
+    },
+    {
+      "text": "up against, I don't know, a couple of dozen senators have these large staffs and they've written",
+      "start": 541.66,
+      "duration": 4.32000000000005
+    },
+    {
+      "text": "all these questions in the most pointed way, the most accusatory way. And you have no idea",
+      "start": 545.98,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "what they're going to ask. So they can sort of be extremely prepared to interrogate you. And",
+      "start": 550.7,
+      "duration": 4.959999999999923
+    },
+    {
+      "text": "there's this huge surface area of things that you have to respond to in real time. I mean,",
+      "start": 555.66,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "if this was a real fair fact finding process, they would submit their questions to you in",
+      "start": 561.1,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "advance, you'd be able to like actually do discovery and find out all the answers and get",
+      "start": 565.82,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "back. That's what would happen in a legal proceeding. But this is not that right. So",
+      "start": 569.58,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "it's an incredibly intimidating thing to have to do. And then on top of it, you've got all",
+      "start": 573.5,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "these lights in your face. And anytime you try to even answer the question, they cut you off.",
+      "start": 578.38,
+      "duration": 4.560000000000059
+    },
+    {
+      "text": "I mean, I think they gave a lot of like 20 seconds. So not only do you have to have answers",
+      "start": 582.94,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "on this incredibly wide range of subject matter, where they can literally ask you anything,",
+      "start": 588.7,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "but you have to be able to then give your answers in seconds, like extremely.",
+      "start": 594.46,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "And if you give the answer that doesn't fit their narrative, they're going to cut you off",
+      "start": 598.38,
+      "duration": 3.67999999999995
+    },
+    {
+      "text": "and be like, that's not the answer I'm looking for. Let me move on.",
+      "start": 602.06,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "Yes. Now, look, I think Jensen got off on the wrong foot when at the very beginning of that",
+      "start": 605.58,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "hearing, they're basically accusing him of being a traitor. And he's just sitting there meekly and",
+      "start": 610.14,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "sort of almost too respectfully, I would say, instead of strongly rebutting that, because I",
+      "start": 615.66,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "don't think he's a traitor. He doesn't believe he's a traitor. He needs to strongly forcefully",
+      "start": 621.02,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "rebut that. Lutnik did that right out of the gate in his opening statement, talked about his",
+      "start": 625.5,
+      "duration": 4.32000000000005
+    },
+    {
+      "text": "experience with 9-11, talked about how personally he suffered because of a failure of national",
+      "start": 629.82,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "security. He said he was never going to let that happen again under his watch. So he right away",
+      "start": 635.34,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "did not let these guys get on their soapbox and try to lecture him about how he had failed",
+      "start": 641.42,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "national security. He made it really clear that he cared about it. Then you go to the actual",
+      "start": 647.1,
+      "duration": 5.439999999999941
+    },
+    {
+      "text": "questions. We kind of knew the general thrust of what the interrogation will be about. It was",
+      "start": 652.54,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "basically this idea that somehow the Trump administration under his watch had failed",
+      "start": 657.9,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "on policy or failed on enforcement to implement these export controls. And Lutnik had answers back",
+      "start": 662.78,
+      "duration": 6.32000000000005
+    },
+    {
+      "text": "on all of it. I mean, on the failures of policy, he pointed back to the Biden administration,",
+      "start": 669.1,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "said, look, the failure came from here. The Biden administration allowed the H-800 chip and the",
+      "start": 673.9,
+      "duration": 6.080000000000041
+    },
+    {
+      "text": "H-20 chip to go to China on an unlimited basis. If you want to then change that policy, that's",
+      "start": 679.98,
+      "duration": 6.159999999999968
+    },
+    {
+      "text": "fine, but don't memory hole what the Biden administration did. He pointed out that it was",
+      "start": 686.14,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "under the Trump administration that they closed the remote access loophole. The Biden administration",
+      "start": 691.02,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "did not do that. So when it came to policy, he had all these facts at his command. And then when",
+      "start": 695.9,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "it comes to enforcement, we kept hearing in the lead up to this that it was commerce's fault,",
+      "start": 700.54,
+      "duration": 6.639999999999986
+    },
+    {
+      "text": "that all these failures took place. But he was able to say, no, actually,",
+      "start": 707.18,
+      "duration": 3.7600000000001046
+    },
+    {
+      "text": "we were enforcing this. We did these investigations. The very reports that you are claiming pointed to",
+      "start": 711.58,
+      "duration": 6.0
+    },
+    {
+      "text": "our failure were released by us. And they don't point to failure. They show that we were doing our",
+      "start": 717.58,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "jobs. And the really impressive thing was that after Lutnik made these points, there was no",
+      "start": 721.66,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "follow up. They could not come up with a follow up. I mean, you can't do a follow up, Sacks, if",
+      "start": 726.62,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "you're coming to this. And I think the problem with this overall hearing is they're coming to",
+      "start": 732.46,
+      "duration": 5.439999999999941
+    },
+    {
+      "text": "it with Lutnik being guilty as the premise, with Jensen being guilty as the premise,",
+      "start": 737.9,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "and they don't actually have any of that evidence. Nothing. So when he replies with evidence,",
+      "start": 743.1,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "then they're like, wait a second, I thought you were guilty. And then the reason these people think",
+      "start": 750.38,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "that the reason they're convinced he's guilty though, let me explain what's happening here,",
+      "start": 754.78,
+      "duration": 4.080000000000041
+    },
+    {
+      "text": "folks. And I did Stephanie Ruhl show on MS. Just stop for one second. You're absolutely right.",
+      "start": 758.86,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "They're like, hey, you're guilty. He's like, no, I'm not. And then they're like, okay,",
+      "start": 763.42,
+      "duration": 3.0400000000000773
+    },
+    {
+      "text": "no more questions. But like, literally, Stephanie Ruhl, who's super delightful, has to show on MS.",
+      "start": 766.46,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "DNC. And her kids are big fans of this podcast. So I told her, you know, like, yeah, I'd love to",
+      "start": 773.34,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "come on the show when I'm in for Thanksgiving. Go on the show. And I had like one of those,",
+      "start": 778.7,
+      "duration": 3.839999999999918
+    },
+    {
+      "text": "you know, when you like, you have like perfect clarity, I'm on the show and it's-",
+      "start": 782.54,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Did you do that by yourself? Thanks for including us.",
+      "start": 786.3,
+      "duration": 1.8400000000000318
+    },
+    {
+      "text": "I was just, it was MSNBC.",
+      "start": 788.78,
+      "duration": 2.32000000000005
+    },
+    {
+      "text": "No, I want J-Cal to go on MS. DNC.",
+      "start": 791.1,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "I went on MSNBC in the morning to defend Jensen.",
+      "start": 793.74,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "We should all have the option to join you any time you do media.",
+      "start": 796.62,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "No, I remember that episode. You crushed it.",
+      "start": 798.22,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "Yeah. I went-",
+      "start": 800.54,
+      "duration": 0.6399999999999864
+    },
+    {
+      "text": "You crushed it.",
+      "start": 801.18,
+      "duration": 0.40000000000009095
+    },
+    {
+      "text": "Thank you. I went to MS. We'll get into your shenanigans later, Friedberg.",
+      "start": 801.58,
+      "duration": 4.0
+    },
+    {
+      "text": "I went on MSNBC in the morning and then I went on Jesse Waters at night. So I was equal",
+      "start": 806.38,
+      "duration": 5.600000000000023
+    },
+    {
+      "text": "opportunity just to defend Jensen because the moment of clarity I had was these folks have",
+      "start": 811.98,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "determined that you are guilty until you prove you're innocent. They have taken that position with",
+      "start": 818.06,
+      "duration": 5.5200000000000955
+    },
+    {
+      "text": "Lutnik and they have taken that position with Jensen. And now it doesn't look good for Jensen.",
+      "start": 823.58,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "There's a bunch of mistakes he's obviously made. And they take that additionally with Lutnik,",
+      "start": 829.66,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "but where are they basing this on? And what you find out today when Lutnik is calm and composed,",
+      "start": 835.58,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "he's like, well, where are you getting this report from? And the report is from journalists.",
+      "start": 841.66,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "Now, the journalists are also in the bag. The journalists who have been going after Jensen,",
+      "start": 846.54,
+      "duration": 4.800000000000068
+    },
+    {
+      "text": "they did get a lot of really important breaking news. They broke the story",
+      "start": 851.34,
+      "duration": 3.67999999999995
+    },
+    {
+      "text": "of this person being an asset potentially and of this company's even existence.",
+      "start": 855.9,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "That ended up being factually wrong. They initially described her as a honeypot operation,",
+      "start": 861.42,
+      "duration": 3.3600000000000136
+    },
+    {
+      "text": "which turned out not to be correct. Well, she's definitely in touch with.",
+      "start": 864.78,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "That's not what they reported. They said that she was a honeypot operation instigated by the",
+      "start": 869.18,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "MSS and then that got refuted. And then they changed the definition of spy to asset.",
+      "start": 873.58,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "Right. Which is what happens in journalism.",
+      "start": 878.86,
+      "duration": 2.159999999999968
+    },
+    {
+      "text": "But look, your larger point, your larger point is correct. I think what you're saying,",
+      "start": 881.26,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "correct me if I'm wrong, is that the press was engaged in a feeding frenzy. And I do not think",
+      "start": 886.14,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "they cared that much about the truth. Their objective was to put out the next story",
+      "start": 891.18,
+      "duration": 3.7600000000001046
+    },
+    {
+      "text": "that furthered the frenzy. And the fact of the matter is when you compound the layer after",
+      "start": 894.94,
+      "duration": 4.4799999999999045
+    },
+    {
+      "text": "layer, the story starts to deviate significantly from the facts and the truth.",
+      "start": 899.42,
+      "duration": 4.32000000000005
+    },
+    {
+      "text": "It's a leaning tower of misrepresentation at the court. There are these affairs at the court.",
+      "start": 903.74,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "There is probably some gray market stuff going on. And Lutnik was like, listen,",
+      "start": 909.5,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "they're going to pay substantial fines if it is in fact that they're guilty,",
+      "start": 914.94,
+      "duration": 2.9599999999999227
+    },
+    {
+      "text": "but let's run the process. And what you realize here when you see the press, which had some part",
+      "start": 917.9,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "of the story, so I actually do give them some credit and they're going to get some things",
+      "start": 924.86,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "wrong as long as they correct it. But they are determined because they hate Trump so much.",
+      "start": 927.74,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "And because they hate this administration so much, they're determined to make them guilty",
+      "start": 932.54,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "before there's a trial. There's no due process going on here. There is no process of saying,",
+      "start": 937.5,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "like, is this true or not? If the press prints from an anonymous source, now you have Senator",
+      "start": 942.86,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "Warren basically coming out and saying, well, it was in the New York Times. Well, it's in the",
+      "start": 948.14,
+      "duration": 4.0
+    },
+    {
+      "text": "New York Times from anonymous sources who obviously have an agenda. You shouldn't be taking it as",
+      "start": 952.14,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "a Senator in a hearing, as that's the gospel. You have to actually go find those facts. And",
+      "start": 956.06,
+      "duration": 5.280000000000086
+    },
+    {
+      "text": "this should be more open-minded inquiry. Warren should be trying to learn here, not try",
+      "start": 961.34,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "and that was like, I think the objection I have to this is it's so dumb.",
+      "start": 967.9,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "J-Cal, it's a mean-spirited process because the objective is for the person who's doing",
+      "start": 971.74,
+      "duration": 6.399999999999977
+    },
+    {
+      "text": "the Inquisition to create a clip that goes on TikTok or YouTube or whatever and they get their,",
+      "start": 978.14,
+      "duration": 4.800000000000068
+    },
+    {
+      "text": "you know, 30 seconds short. And so the whole thing is a game of gotcha. And you're right",
+      "start": 982.94,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "that a lot of it is driven by news articles that themselves have a bias and can be inaccurate",
+      "start": 987.82,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "and fake news, as what Nick said. Can I just give two examples of how much the feeding frenzy has",
+      "start": 994.14,
+      "duration": 5.919999999999959
+    },
+    {
+      "text": "gotten out of control? Absolutely. And then Chamath over to you after that. Yeah. So there",
+      "start": 1000.06,
+      "duration": 3.6800000000000637
+    },
+    {
+      "text": "was a big CBS article and the headline was that Nvidia made a secret deal back in 2020 to evade",
+      "start": 1003.74,
+      "duration": 8.0
+    },
+    {
+      "text": "expert controls with the Chinese government. There's just one problem. The expert controls on",
+      "start": 1011.74,
+      "duration": 4.319999999999936
+    },
+    {
+      "text": "Chipsten starts till 2022. So obviously that story just doesn't even hold up on its face.",
+      "start": 1016.06,
+      "duration": 5.840000000000032
+    },
+    {
+      "text": "Then you had a story that was published by CNBC about how Nvidia chips were being used in an",
+      "start": 1021.9,
+      "duration": 7.280000000000086
+    },
+    {
+      "text": "Iranian satellite to target our troops in the Middle East. And of course, that's horrible.",
+      "start": 1029.18,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "That's the worst headline possible saying, Oh my God, like Nvidia chips were being used",
+      "start": 1034.54,
+      "duration": 3.6000000000001364
+    },
+    {
+      "text": "to kill our troops. Then you look into the actual details of the article and the chip",
+      "start": 1038.14,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "was an A800, which was a chip that was legal. It was unlicensed. It was legal to sell all",
+      "start": 1042.86,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "over the world. And moreover, this article claimed that this Chinese spy satellite,",
+      "start": 1049.34,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "that their model was trained with just 16 of these A800 chips. Now we know that it's not",
+      "start": 1054.14,
+      "duration": 7.599999999999909
+    },
+    {
+      "text": "possible to train a really capable frontier model with 16 chips. You need thousands",
+      "start": 1061.74,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "of cutting edge chips and the A800 is not that the A stands for ampere. This was a less powerful",
+      "start": 1068.06,
+      "duration": 6.6400000000001
+    },
+    {
+      "text": "chip even than the Hoppers. So, and if, when you dig into the article, they kind of even",
+      "start": 1074.78,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "acknowledge this fact, but again, the headline is horrible. Wait a second, Sacks, you're saying",
+      "start": 1079.26,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "that you need more than that number of chips for Ali Ababa to make a large language model.",
+      "start": 1084.7,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "I mean, these people don't know what they're talking about. They don't know the basics of",
+      "start": 1091.5,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "technology is that you need frontier models are trained on not just thousands, not just tens",
+      "start": 1095.02,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "of thousands, but now we're getting into the hundreds of thousands. Now, back then,",
+      "start": 1102.38,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "maybe tens of thousands or thousands, but the idea that you could train a frontier model",
+      "start": 1106.06,
+      "duration": 5.120000000000118
+    },
+    {
+      "text": "with 16 completely obsolete chips, like not possible, but what it probably was,",
+      "start": 1111.18,
+      "duration": 5.839999999999918
+    },
+    {
+      "text": "if there's any accuracy to it, was a computer vision app, which you could have trained with a",
+      "start": 1117.02,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "lot of different chips that China had access to. But again, this chip was allowed by Biden.",
+      "start": 1121.66,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "So if it was a failure, it was not on this administration. It was not on Lutnik.",
+      "start": 1127.26,
+      "duration": 4.0
+    },
+    {
+      "text": "It was on Biden. But again, these are facts that are completely omitted. But this is where I think",
+      "start": 1131.26,
+      "duration": 5.839999999999918
+    },
+    {
+      "text": "Lutnik did a good job of pushing back is he was able to say, look, we were not the source of",
+      "start": 1137.1,
+      "duration": 6.080000000000155
+    },
+    {
+      "text": "failure here. He acknowledged the yes, there's smuggling going on. Of course there is. But",
+      "start": 1143.18,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "he explained how his department was doing everything in his power to stop it. And again,",
+      "start": 1147.26,
+      "duration": 5.120000000000118
+    },
+    {
+      "text": "there was no follow up. There's no comeback on the other side to refute him.",
+      "start": 1152.38,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "And when they do that, you then Chamath, all this silly, like, doing the gotcha stuff falls apart when",
+      "start": 1157.58,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "you actually don't have the substance behind it. So the whole thing just felt performative and",
+      "start": 1164.94,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "stupid. Where are you? And then finally, do you want to point out the like what's happening in",
+      "start": 1170.38,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "the market today? I call this the Lutnik rally. So Nvidia is up almost 12% today.",
+      "start": 1173.9,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "Yum yum for J-Cal. I've put it on the dip. The NASDAQ is over 4%. The S&P is over 3%. I",
+      "start": 1179.26,
+      "duration": 7.839999999999918
+    },
+    {
+      "text": "call this the Lutnik rally because I think there was a real sense that this feeding frenzy was",
+      "start": 1187.26,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "getting out of control. It was almost coming. Well, there was something to it. I think people",
+      "start": 1192.14,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "were starting to believe that there was something very serious here, Chamath. And I think what we're",
+      "start": 1195.82,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "going to look back on here when the facts come out is that some salespeople and some partners of",
+      "start": 1201.58,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Nvidia's were selling some chips out the back door or giving remote access to them, which is illegal,",
+      "start": 1207.82,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "which results in a fine. And then it results in a conversation amongst our government and these",
+      "start": 1213.66,
+      "duration": 4.959999999999809
+    },
+    {
+      "text": "companies of how do we protect this from happening again in the future, which is part of the process,",
+      "start": 1218.62,
+      "duration": 5.040000000000191
+    },
+    {
+      "text": "right? Like somebody makes a mistake, they get a fine. And then, hey, what's a better solution",
+      "start": 1223.66,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "here? And Nvidia came out with a better solution. We're only going to rent these things. We're",
+      "start": 1228.78,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "going to have eyes on them, etc. So I'm not sure that's even the goal with this stuff. I think",
+      "start": 1231.74,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "the whole point of this is to- What is the goal? Get based here. Why don't you be honest,",
+      "start": 1237.42,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "Friedberg instead of- This is all a bunch of bullsh-t.",
+      "start": 1241.5,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "Okay, it's all a bunch of bullsh-t. Let it out.",
+      "start": 1244.22,
+      "duration": 2.0
+    },
+    {
+      "text": "It's all theatrical. There's no real like concern by these congressional people about chip smuggling.",
+      "start": 1246.22,
+      "duration": 7.599999999999909
+    },
+    {
+      "text": "It's all about creating more grips on power and creating more systems of control because AI is a",
+      "start": 1253.82,
+      "duration": 5.120000000000118
+    },
+    {
+      "text": "real threat and they want to be able to take advantage of the moment. So they're creating a",
+      "start": 1258.94,
+      "duration": 4.0
+    },
+    {
+      "text": "lot of hysteria and fear and fright around all this stuff. Let me tell you the reality. And I",
+      "start": 1262.94,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "shared this last week that there are systems where you can take just one of these super magical",
+      "start": 1267.42,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "advanced chips and scan it in three dimensions at one angstrom. You can basically create an entire",
+      "start": 1273.42,
+      "duration": 6.0
+    },
+    {
+      "text": "three-dimensional model of the entire chip. You can run software through the chip and",
+      "start": 1279.42,
+      "duration": 6.399999999999864
+    },
+    {
+      "text": "basically you could come up with your own chip design. China has technology that has been",
+      "start": 1285.82,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "demonstrated and talked about and published about for having very small scale lithography systems,",
+      "start": 1290.3,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "advanced systems for semiconductor manufacturing. China is going to catch up on chips.",
+      "start": 1296.22,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Unlike software where the AI models themselves have a compounding advantage.",
+      "start": 1303.34,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "Version 1 is now programming version 2, which programs version 3. So you can see that in the",
+      "start": 1308.14,
+      "duration": 6.399999999999864
+    },
+    {
+      "text": "anthropic model data that there's kind of like a runaway acceleration of model performance because",
+      "start": 1314.54,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "of RSI. It is going to be hard if we allow that to keep going and it's going to be hard for China",
+      "start": 1321.34,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "or anyone else to catch up. On chip technology, the chip technology is advancing at a rapid pace.",
+      "start": 1326.78,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "So by the time the export controls actually matter, they don't really matter anymore.",
+      "start": 1333.18,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "The next generation of chips are already here and we've got that advantage domestically before it gets",
+      "start": 1337.66,
+      "duration": 4.959999999999809
+    },
+    {
+      "text": "distributed and diffused to the rest of the world. So the chip thing doesn't matter.",
+      "start": 1343.18,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "At the end of the day, China will read, they will copy the chips and they will catch up.",
+      "start": 1347.82,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "And I think in the near term, all of the systems that are already in place seem to prevent them",
+      "start": 1352.06,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "from having a runaway mode. We just need to make sure that there are more chips on our side than",
+      "start": 1356.54,
+      "duration": 4.0
+    },
+    {
+      "text": "there are on their side and we will maintain a core advantage. So the real point of all of this",
+      "start": 1360.54,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "is not about real kind of AI threats and security concerns. It's about creating fear,",
+      "start": 1365.02,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "creating hysteria, putting certain people down that are viewed to be politically opposed",
+      "start": 1369.66,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "to the view that these people have, which is absolute control, centralized control and command",
+      "start": 1374.22,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "over a new technology, which should be diffused to the world for the benefit of humanity to every",
+      "start": 1379.42,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "individual, to every business rather than have the government sit around and tell us all what we",
+      "start": 1385.18,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "can and can't eat for f***ing lunch. Don't you feel better now that you've just been honest",
+      "start": 1389.26,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "and you let it out, Friedberg? Doesn't it feel better when you let it out? I keep it in all",
+      "start": 1393.18,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "the time. You do and I'm always encouraging you off the show to just be based and be your real",
+      "start": 1397.26,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "self. Chamath, what lessons do we learn here and going forward, what are your predictions for",
+      "start": 1401.82,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "2027, NVIDIA, and maybe this overall relationship with China, which is what this is all about at",
+      "start": 1407.5,
+      "duration": 8.88000000000011
+    },
+    {
+      "text": "the end of the day because we do need their minerals. We do need to have a working relationship",
+      "start": 1416.38,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "with them and this whole thing could have started because the China Hawks leaked this information",
+      "start": 1420.54,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "to the New York Times. That's one of the theories out there. Give us a big picture wrap-up",
+      "start": 1425.42,
+      "duration": 4.0
+    },
+    {
+      "text": "here while we wrap on the first story. I would say two things. One, at the hardware",
+      "start": 1429.5,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "layer, if you look at the stock market, I think the stock market is trying to figure out whether",
+      "start": 1434.78,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "what Friedberg said is true or not. In more market language, the key question is, has NVIDIA",
+      "start": 1441.18,
+      "duration": 11.11999999999989
+    },
+    {
+      "text": "been over earning and is that period of over earning at an end? If the answer is no,",
+      "start": 1452.38,
+      "duration": 12.399999999999864
+    },
+    {
+      "text": "they're not over earning because they have something that's extremely unique, then the stocks",
+      "start": 1464.78,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "is going to find its way back to where it was maybe in September, October. It'll erase what Sacks",
+      "start": 1470.54,
+      "duration": 8.88000000000011
+    },
+    {
+      "text": "talked about, which is about $3 trillion of losses. If on the other end, the market actually says,",
+      "start": 1479.42,
+      "duration": 7.279999999999973
+    },
+    {
+      "text": "what Friedberg says is right, which is that the software layer is getting more and more capable",
+      "start": 1487.34,
+      "duration": 8.320000000000164
+    },
+    {
+      "text": "of marginalizing the differentiation in the hardware and it matters less and less,",
+      "start": 1495.66,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "then all of the stocks that have been over earning at the hardware layer will have to give up a lot of",
+      "start": 1502.7,
+      "duration": 8.559999999999945
+    },
+    {
+      "text": "their gains because they won't be seen to be defensible in the eyes of investors. That's where",
+      "start": 1511.26,
+      "duration": 6.6400000000001
+    },
+    {
+      "text": "we are right now. There's a fork in the road where the memory stocks and the AI chip stocks",
+      "start": 1517.9,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "are going to go in one of those two directions. Now, to answer that question, you should look at",
+      "start": 1524.14,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "the answer to the software question, which is, is a software layer now good enough to essentially",
+      "start": 1530.46,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "obsolete the hardware layer? Nick, I just sent you a chart. You can just put that up there.",
+      "start": 1537.5,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "Friedberg mentioned this thing called recursive self-improvement. I just want to",
+      "start": 1545.26,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "give you a sense of what does this mean. Recursive self-improvement means you started",
+      "start": 1549.66,
+      "duration": 4.959999999999809
+    },
+    {
+      "text": "on a loop that you don't control. You essentially press a button and walk away. Version one makes",
+      "start": 1554.62,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "version two, which then makes version three, which then makes version four, and it just goes on",
+      "start": 1561.58,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "forever. A different way to think about it is, how much time will it take me today to do work",
+      "start": 1566.78,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "that used to take a long time in the past? Because essentially it can just redo and learn",
+      "start": 1574.14,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "very quickly. This is a chart that Anthropic published. We just put it in a different visual",
+      "start": 1578.7,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "format. But this is crazy. The entirety of the work that Anthropic did in all of March,",
+      "start": 1583.26,
+      "duration": 10.289999999999964
+    },
+    {
+      "text": "so 5,300 employees in 31 days, they were able to replicate in the month of October in 3.8 hours.",
+      "start": 1594.27,
+      "duration": 9.200000000000045
+    },
+    {
+      "text": "What is this trying to show you? What it's trying to show you is now we are in an",
+      "start": 1603.47,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "inexorable march forward where technology is going to improve on its own without human intervention.",
+      "start": 1608.35,
+      "duration": 7.680000000000064
+    },
+    {
+      "text": "I think what that means, if Friedberg's conclusion is then taken at face value, is this chart affects",
+      "start": 1617.71,
+      "duration": 8.559999999999945
+    },
+    {
+      "text": "the previous conversation about the valuations of chip stocks and memory stocks. Because this chart",
+      "start": 1626.27,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "says that computers using software is now good enough that the hardware becomes less and less",
+      "start": 1631.95,
+      "duration": 7.119999999999891
+    },
+    {
+      "text": "important. We can debate whether that's true or not, but I think that's the threshold question.",
+      "start": 1639.07,
+      "duration": 4.080000000000155
+    },
+    {
+      "text": "And this is also why the government wants to get their hands on this. Because you're now in a",
+      "start": 1644.11,
+      "duration": 7.520000000000209
+    },
+    {
+      "text": "matter of a few months and definitely within a year going to be able to replicate a month's",
+      "start": 1651.63,
+      "duration": 6.479999999999791
+    },
+    {
+      "text": "worth of work in a few minutes. And so you can imagine the totality and the scale of what's",
+      "start": 1658.11,
+      "duration": 5.600000000000136
+    },
+    {
+      "text": "possible. So it is a moment of intervention at the governmental level. The reason they want it is",
+      "start": 1663.71,
+      "duration": 9.920000000000073
+    },
+    {
+      "text": "obvious. It's this chart where the bars are going to zero. You can do infinite work in a",
+      "start": 1673.63,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "nanosecond. That's effectively where we're going. And when you can do all the work you want,",
+      "start": 1679.39,
+      "duration": 5.439999999999827
+    },
+    {
+      "text": "you'll be able to do it in a cheaper and cheaper way. This is why everybody now is",
+      "start": 1684.83,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "glomming on to try to figure out who should control it and who should allocate it. For what",
+      "start": 1688.67,
+      "duration": 4.399999999999864
+    },
+    {
+      "text": "it's worth, my perspective is this chart benefits everybody, not just anthropic, and it's already",
+      "start": 1693.07,
+      "duration": 10.160000000000082
+    },
+    {
+      "text": "happened and it's too late. What do I mean by that? I don't think there's any effort",
+      "start": 1703.23,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "that anybody could do to open source that will change this impact. All that will change and",
+      "start": 1709.31,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "allocate is where you can absorb the benefits from. That's all it's going to change.",
+      "start": 1715.07,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "That's right. So this is going to exist everywhere. And for everybody, it's done.",
+      "start": 1721.47,
+      "duration": 6.879999999999882
+    },
+    {
+      "text": "It's a fait accompli. It's over. You're right. Chamath is 100% correct. Now you can decide",
+      "start": 1728.35,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "whether you would like it inside the United States or you want us to go through the bullsh**",
+      "start": 1734.19,
+      "duration": 4.399999999999864
+    },
+    {
+      "text": "rig of morale of getting on a plane and flying to some other country that's not the United States",
+      "start": 1738.59,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "to take advantage of it. Whether it's a cancer vaccine for a sick relative or whether it's an",
+      "start": 1743.23,
+      "duration": 7.119999999999891
+    },
+    {
+      "text": "improvement to your business or whether it's a way to get a great idea built in a way that you",
+      "start": 1750.35,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "couldn't do before that dramatically cheaper cost. And the only decision that's left is,",
+      "start": 1756.19,
+      "duration": 5.919999999999845
+    },
+    {
+      "text": "are you going to gate keep it within a physical border? And can you gate keep it? To what extent",
+      "start": 1762.11,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "can you gate keep it? Let's just say you can. Okay. All you're going to have to do is get on",
+      "start": 1768.43,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "a plane, fly somewhere else. It's very funny. Do you guys remember, this is like a very stupid",
+      "start": 1772.59,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "and dumb example that explains this. There was a moment where online poker was a huge thing",
+      "start": 1777.07,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "inside of the United States. And there was a thing called Black Friday or Black Monday,",
+      "start": 1781.87,
+      "duration": 4.0
+    },
+    {
+      "text": "April 15th of like 2011 or something. Yeah, they shut it down. And they shut it down.",
+      "start": 1785.87,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "And you know what the poker players did? They went to Montreal. They went to Vancouver. They",
+      "start": 1790.75,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "went to Toronto. They went to Mexico. And they were like, I'm just going to partake",
+      "start": 1795.39,
+      "duration": 3.9199999999998454
+    },
+    {
+      "text": "and get the advantages of what I had in America outside of the United States.",
+      "start": 1799.31,
+      "duration": 3.6800000000000637
+    },
+    {
+      "text": "That is the only decision that's left. Let me just double down on what Chamath",
+      "start": 1802.99,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "is saying. I agree completely. The rocket has left. We've kind of reached escape velocity.",
+      "start": 1806.59,
+      "duration": 5.120000000000118
+    },
+    {
+      "text": "And the rocket has left. It has escaped the gravity well. That is what has happened with",
+      "start": 1811.71,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "the software layer in AI. It is an incredible miracle. It is probably the greatest miracle",
+      "start": 1815.47,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "of humankind that we have created a system that can do computation, meaning it can take",
+      "start": 1821.07,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "information about the world and the universe that has been gathered by us and by machines.",
+      "start": 1826.99,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "And it can compute what that means about the future and give us the ability to redraft and",
+      "start": 1831.63,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "redirect our future as a species. It is powerful. It is visionary. It is incredible.",
+      "start": 1836.91,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "I think the momentousness of this moment is being completely overshadowed by this fear hysteria",
+      "start": 1842.27,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "that's being drummed up by people that want to grab it and put it back in the cage and control",
+      "start": 1848.19,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "it and make it theirs and give themselves the authority to decide who gets to benefit when and",
+      "start": 1852.67,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "how. At the end of the day, this technology, to Chamath's point, lets any individual sitting",
+      "start": 1857.63,
+      "duration": 4.959999999999809
+    },
+    {
+      "text": "in a basement build anything that they want. That gives everyone the capacity to progress",
+      "start": 1862.59,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "their lives, to move forward, to accelerate. I think that's what's so powerful about this moment.",
+      "start": 1868.51,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "And this hysteria that's being drummed up in Congress, this insanity, it's a fool's errand.",
+      "start": 1874.59,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "Because at the end of the day, even if they drum up the hysteria and they get the legislation",
+      "start": 1879.79,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "passed, the moment is here. We have reached this new pinnacle. It's really interesting",
+      "start": 1884.27,
+      "duration": 5.120000000000118
+    },
+    {
+      "text": "that you use the term fool's errand because that's exactly what Gina Romondo, who was the",
+      "start": 1889.39,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "Secretary of Commerce under Biden, said in the last interview she gave as Secretary of Commerce.",
+      "start": 1894.19,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "This was with the Wall Street Journal in I think it was December of 2024. She said it was a fool's",
+      "start": 1899.39,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "errand to try and stop China with the chip export controls because ultimately that would",
+      "start": 1903.55,
+      "duration": 5.600000000000136
+    },
+    {
+      "text": "just be a speed bump for them. Now Democrats are trying to rewrite that history. They're trying to",
+      "start": 1909.15,
+      "duration": 4.959999999999809
+    },
+    {
+      "text": "whitewash all these very inconvenient statements that were made in the Biden administration",
+      "start": 1914.11,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "because they're trying to portray the Trump administration as being soft on China.",
+      "start": 1918.91,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "That's not true. But look, let me disagree with you slightly on the export controls.",
+      "start": 1922.75,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "You basically said they don't matter and I do think they do matter. But the way I would",
+      "start": 1926.83,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "nuance it is to say there's a short-term versus long-term effect. So in the short term,",
+      "start": 1931.47,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "I think it matters and it might matter quite a bit to make sure that we have the best chips",
+      "start": 1937.55,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "and that we have a lot more compute than they do. But the question is in the long term,",
+      "start": 1942.11,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "how much is this going to matter and when exactly does the short term become the long term?",
+      "start": 1946.91,
+      "duration": 4.319999999999936
+    },
+    {
+      "text": "And on that point, I would point you to there was a report done by a fellow at the American",
+      "start": 1951.23,
+      "duration": 7.839999999999918
+    },
+    {
+      "text": "Enterprise Institute named Ryan Fidesiuk. I hope I'm pronouncing his name right,",
+      "start": 1959.07,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "who is very pro export control. So he's like an export control hawk. But even he says",
+      "start": 1962.99,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "that the real advantage here is the short term is two to three years. And he says that by 2030,",
+      "start": 1968.99,
+      "duration": 7.440000000000055
+    },
+    {
+      "text": "Huawei and China will have full self-sufficiency on chip manufacturing.",
+      "start": 1977.15,
+      "duration": 4.319999999999936
+    },
+    {
+      "text": "Yep, 100%.",
+      "start": 1981.47,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "So this is really like a two to three year advantage.",
+      "start": 1982.59,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "Now he's I would bet the under I think humans are terrible at exponentials and they're terrible at",
+      "start": 1985.31,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "compounding. Again, anthropic is telling you they can do a month's worth of work in under",
+      "start": 1989.71,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "four hours. In a few months, it's going to be under four minutes.",
+      "start": 1994.27,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "It's not going to be worth even recording how much time it took.",
+      "start": 1997.31,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "They can use this new advanced x-ray scanner scan any NVIDIA chip and have the AI build the",
+      "start": 2000.27,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "chip design model that can then be run in a fab that they can then build with AI.",
+      "start": 2005.39,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "And they'll say just make it at, you know, seven nanometers of something simple where",
+      "start": 2008.91,
+      "duration": 4.0
+    },
+    {
+      "text": "totally right.",
+      "start": 2012.91,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "Everything is de-risked.",
+      "start": 2013.47,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Totally right.",
+      "start": 2014.43,
+      "duration": 0.6399999999998727
+    },
+    {
+      "text": "Well, here's what I would say is look, you guys are right that China keeps surprising us",
+      "start": 2015.07,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "with how innovative they are and how good they are at overcoming these obstacles that we set",
+      "start": 2020.67,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "on their way. For example, remember the deep seek moment. I remember at the very beginning",
+      "start": 2027.63,
+      "duration": 3.3599999999999
+    },
+    {
+      "text": "of the Trump administration, all the you know, the safety advocates, the doomers said we don't",
+      "start": 2030.99,
+      "duration": 3.6800000000000637
+    },
+    {
+      "text": "have to worry about China because we're two or three years ahead of them. Then deep seek comes",
+      "start": 2034.75,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "out all of a sudden it's like, no, it's more like six months. So we've constantly underestimated",
+      "start": 2037.95,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "how good they are at catching up. So I think, you know, you guys may be right to take",
+      "start": 2043.07,
+      "duration": 4.0
+    },
+    {
+      "text": "the under on it. What I would say is, look, I think that there is a two to three year",
+      "start": 2047.07,
+      "duration": 4.480000000000246
+    },
+    {
+      "text": "window of advantage in having export controls. Okay. So I'm not against them, but I think it's",
+      "start": 2052.19,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "wrong to view them as a silver bullet. And I think there's too many people who want to say,",
+      "start": 2058.35,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "well, if we just have these export controls, then you know, it doesn't matter. Then we win.",
+      "start": 2061.95,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "Yeah, that's a good point. We're still in a competition. Either party can win.",
+      "start": 2066.51,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "A speed bump as described in the previous administration. So if it is in fact,",
+      "start": 2072.03,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "a speed bump, okay, it's a short term advantage. Yes. What we need to do is then",
+      "start": 2076.51,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "the logical thing to do, Sacks would be to look at what are the things where we're behind",
+      "start": 2080.35,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "and what energy and energy and the person's infrastructure and rare earth. And what just",
+      "start": 2085.39,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "happened in the midterms, 40 out of 41 data center projects got canceled and the public",
+      "start": 2091.95,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "So here we are close. Fight the real enemy.",
+      "start": 2096.67,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "So there's no, there's no infrastructure being built out. This is the point I've made many",
+      "start": 2098.75,
+      "duration": 2.7199999999998
+    },
+    {
+      "text": "times is like, look, if you want to maximize the balance of compute between the US and China,",
+      "start": 2101.47,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "the most important thing we can do is build out the most compute in the United States.",
+      "start": 2106.35,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "So I don't really believe these politicians who in one breath are trying to shut down",
+      "start": 2110.67,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "all the data center construction and the other breath are saying they don't want China.",
+      "start": 2115.31,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "Either you're committed to winning Sacks or you're not committed to winning.",
+      "start": 2118.19,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "And committing to winning means you can say on one hand, we're not sending the latest chips there,",
+      "start": 2121.47,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "but then you have to use those chips here. Yes, of course, have it both ways.",
+      "start": 2126.27,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "Yes. And actually, let me just make one last point on this, which is if you listen carefully",
+      "start": 2130.99,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "to what Elizabeth Warren says, and other people who are in favor of the chip export controls",
+      "start": 2135.79,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "from the Biden administration, what they say is the purpose of building this lead is to spend",
+      "start": 2140.59,
+      "duration": 5.7599999999997635
+    },
+    {
+      "text": "it on AI safety, to spend it on slowing down or pacing. This is what Warren just said at a speech",
+      "start": 2146.35,
+      "duration": 7.440000000000055
+    },
+    {
+      "text": "of the Council of Foreign Relations, is that we want to basically take the lead we build up",
+      "start": 2153.79,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "and then slow down. I don't think she knows what she means because she's technically incompetent.",
+      "start": 2159.47,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "Let me just say two things maybe to wrap this up. The first is tactical, the second is strategic.",
+      "start": 2164.27,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "The tactical one, I'll talk about recursive self-improvement and 80-90 as an example.",
+      "start": 2168.67,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Jason, there's one metric that I think is the North Star metric of whether you are",
+      "start": 2173.71,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "on the right curve with respect to RSI. You know what that metric is?",
+      "start": 2180.03,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "Tell us, Linus.",
+      "start": 2183.87,
+      "duration": 1.2800000000002
+    },
+    {
+      "text": "The number of people that have to support every million dollar of revenue.",
+      "start": 2185.15,
+      "duration": 5.839999999999691
+    },
+    {
+      "text": "Yeah, revenue per employee. Yes, we've talked about this, yeah.",
+      "start": 2190.99,
+      "duration": 3.200000000000273
+    },
+    {
+      "text": "We see it falling dramatically and being well under one person per million dollars",
+      "start": 2194.19,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "in very short order. So, high as just a normal business person can deliver a service now",
+      "start": 2200.11,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "that's very valuable to people. And I can do it at cheaper and cheaper prices, which means that",
+      "start": 2206.67,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "we can take a lot of that and reduce the prices for our customers, which should allow us to grow.",
+      "start": 2210.75,
+      "duration": 4.0
+    },
+    {
+      "text": "If you hamstrung me in doing that, I'd be forced to basically take that business outside",
+      "start": 2214.75,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "the United States and build it there. And I just don't see the point of doing that.",
+      "start": 2218.67,
+      "duration": 3.119999999999891
+    },
+    {
+      "text": "Why not pay the people here a really good salary and help all of these companies thrive",
+      "start": 2221.79,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "thrive versus going outside? The second thing I'll say is history will show that at the end of the",
+      "start": 2228.83,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "day, the Trump administration and Sacks in that one year, in that critical year,",
+      "start": 2235.07,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "by not allowing anything insane to happen around any of this legislation, essentially democratize",
+      "start": 2239.39,
+      "duration": 7.2800000000002
+    },
+    {
+      "text": "the AI for the world. And I think that's what it'll show because, again, right now,",
+      "start": 2246.67,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "it's all theater. And if you just look at these numbers, it's over. And so, thank God,",
+      "start": 2251.95,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "if this legislation happened a year ago, we would be in a very different conversation.",
+      "start": 2257.07,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "Now these curves exist for the benefit of everybody and that cannot be undone.",
+      "start": 2262.67,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "Yes, that's right.",
+      "start": 2267.07,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "Yeah, look, I think it's clearly better to do no legislation than manifestly harmful legislation.",
+      "start": 2268.11,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "And so much of what is being talked about would be harmful and would cause us to lose to China.",
+      "start": 2273.15,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "And there's a lot of like willing self-delusion going on. I think some of the",
+      "start": 2278.43,
+      "duration": 4.0
+    },
+    {
+      "text": "people who want to slow us down the most are leaning into this chip scandal the hardest,",
+      "start": 2282.43,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "because they're trying to convince the public and maybe themselves that if we just restrict",
+      "start": 2287.95,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "chip exports, then we win the AI race against China so we can do whatever we want on regulation,",
+      "start": 2292.35,
+      "duration": 4.0
+    },
+    {
+      "text": "and it won't matter. And I guess, again, this is what I'm saying is that export controls will",
+      "start": 2296.35,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "help, but they don't win us this AI race. China's going to figure out ways around it.",
+      "start": 2302.27,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "They're going to be completely semiconductor independent by 2030. This is according to AEI,",
+      "start": 2307.31,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "which is product for controls. And by the way, they're not accepting the chips they actually have.",
+      "start": 2311.55,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "They're going to do whatever they want in terms of rules. All right, Chamath, your revenue per",
+      "start": 2316.59,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "employee is the perfect segue here, because yes, companies are able to make much more money",
+      "start": 2319.87,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "per employee and they're able to pay people per million dollars a row.",
+      "start": 2325.15,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "Yeah. And another way to say that is revenue per person. If you look at a company like",
+      "start": 2328.51,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Microsoft, they're at 400,000 or 500,000 per employee, and they're on their road to",
+      "start": 2331.55,
+      "duration": 3.919999999999618
+    },
+    {
+      "text": "2 million per employee. Isn't that productivity? I mean, isn't that a measure of productivity?",
+      "start": 2335.47,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "It's like the revenue that each person can generate. That's incredible. That's great for",
+      "start": 2338.91,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "the whole economy. It's going to be incredible. You're going to have static team size. You don't",
+      "start": 2343.39,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "need to grow your head count. And it doesn't mean that it has to be inside of a company.",
+      "start": 2346.75,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "Just to be really clear, it means an individual person outside of a company can be productive.",
+      "start": 2351.47,
+      "duration": 5.600000000000364
+    },
+    {
+      "text": "They can make income. They can make a million dollars.",
+      "start": 2357.07,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "I think that's really important for people to understand. The tools being in the hands of the",
+      "start": 2360.51,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "individuals means that the individuals don't need to be part of a company or a system to earn money,",
+      "start": 2364.75,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "to make money. It really democratizes income generating capability for everyone.",
+      "start": 2370.43,
+      "duration": 5.200000000000273
+    },
+    {
+      "text": "That's what's so important about the technology. And by the way, Freiburg, we've seen this already.",
+      "start": 2375.63,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "If you look at podcasting, if you look at YouTubers, Instagram, etc.",
+      "start": 2379.31,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "Only fans, only fans.",
+      "start": 2383.63,
+      "duration": 1.8399999999996908
+    },
+    {
+      "text": "Well, yeah, so Chamath, your speciality. Thank you for producing that economy. But",
+      "start": 2385.47,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "that was all enabled by digital technology and the internet. It's going to be more and more",
+      "start": 2390.27,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "independent. It's a million more now. Orders of magnitude.",
+      "start": 2395.95,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Of course, this is like intelligence, not just bandwidth and distribution.",
+      "start": 2398.43,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "And unemployment is still at near historic lows of 4.1, 4.2%.",
+      "start": 2402.35,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "It's a 60-year record low for our lifetime. 60-year low for new unemployment claims.",
+      "start": 2406.75,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "Right. So we're at full employment, basically. And the revenue per employee just keeps going up.",
+      "start": 2413.07,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "That's what you want in the economy. That's called winning, folks. Let's just keep winning.",
+      "start": 2417.71,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "That represents not just rising revenue per employee, but rising incomes and rising standards",
+      "start": 2421.47,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "of revenue for everyone. We do have a fundamental wage growth and inflation",
+      "start": 2426.03,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "challenge where people can't afford stuff and they're not earning enough to pay for stuff.",
+      "start": 2430.27,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "And that's what we're going to get to in this next story. Just now, New York City passed the",
+      "start": 2433.55,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "Delivery Protection Act today as we're taping. And they've become the first American city to",
+      "start": 2437.31,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "regulate Amazon's controversial delivery operations. This was backed by Mayor Mondami,",
+      "start": 2442.43,
+      "duration": 7.760000000000218
+    },
+    {
+      "text": "the Teamsters Union, and of course, the DSA. Obviously, Amazon is opposed to this and making",
+      "start": 2450.19,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "all kinds of threats to leave the city. The bill tightens how Amazon is allowed to use what's",
+      "start": 2456.35,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "called DSPs. Those are delivery service partners. They're subcontractors that deliver Amazon packages.",
+      "start": 2462.59,
+      "duration": 6.7199999999998
+    },
+    {
+      "text": "There's about 40 of them in New York. There's 4,500 across the country, according to some",
+      "start": 2469.31,
+      "duration": 4.0
+    },
+    {
+      "text": "reports I've read. And Amazon started this program in 2018. They say they did it to meet",
+      "start": 2473.31,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "surging demand. It's pretty obvious. There are other advantages to using this program,",
+      "start": 2479.55,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "like they are no longer responsible or it shields them from accidents that happen.",
+      "start": 2485.07,
+      "duration": 5.7599999999997635
+    },
+    {
+      "text": "It also curtails unions. We'll get into that as well. New York City lawmakers believe Amazon's",
+      "start": 2491.39,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "current model, the DSP model, allows it to control and exploit these DSPs without assuming",
+      "start": 2496.51,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "liability for safety or legal issues. So the new bill would require that DSPs have genuine",
+      "start": 2501.23,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "independence from Amazon. The DSPs would face new licensing and safety requirements. They've",
+      "start": 2507.63,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "got a terrible track record of these DSPs in terms of safety when compared to other services",
+      "start": 2513.07,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "and they have to be certified annually. Amazon can no longer set their routes. Right now,",
+      "start": 2518.35,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "Amazon sets the routes and they won't be able to monitor individual drivers, which is a key part to",
+      "start": 2522.27,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "the DSP network. They get to pick the routes. They get to put them in their uniforms. They",
+      "start": 2528.03,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "have to drive their trucks, all of that. Amazon says if the bill passes, they will stop",
+      "start": 2531.71,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "operating within New York City, which means $5 more per delivery, slower delivery times,",
+      "start": 2536.75,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "5,000 blue collar delivery jobs at risk. Jason, what is this issue about?",
+      "start": 2542.99,
+      "duration": 4.080000000000382
+    },
+    {
+      "text": "Oh, what is this about? Well, the person that's listening or watching this, why should I care?",
+      "start": 2547.07,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "Um, yeah, so, well, Friedberg, you just interviewed Andy Jassy, an interview I would have loved to have",
+      "start": 2552.91,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "been invited to, but I think that my take is a little too spicy for Andy Jassy to handle my",
+      "start": 2559.07,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "questions. But Friedberg, you asked him a couple of great softball questions. What are your take?",
+      "start": 2563.71,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "Yeah, once you learn to be a good interviewer, you'll start to get invited to more interviews.",
+      "start": 2569.31,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "So, you know, I'll coach you, bro. Like, we'll do some coaching sessions.",
+      "start": 2572.91,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "Absolutely. Absolutely. But when you gave him this softball question about this,",
+      "start": 2576.43,
+      "duration": 3.600000000000364
+    },
+    {
+      "text": "describe his reaction. You mean when I asked him? Yeah. Like, rather than insult him? Yeah.",
+      "start": 2580.59,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "It went great. I mean, he did a good job sharing his view.",
+      "start": 2584.11,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "Andy Jassy, no.",
+      "start": 2590.59,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "But guys, can somebody explain to me because I don't use Amazon.",
+      "start": 2593.15,
+      "duration": 2.799999999999727
+    },
+    {
+      "text": "Let Friedberg do it, then I'll give you my take.",
+      "start": 2595.95,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "Why is this important? Why should we care? What is this a microcosm of?",
+      "start": 2598.75,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "Well, so it's going to make things more expensive for consumers because it's the",
+      "start": 2602.43,
+      "duration": 3.1200000000003456
+    },
+    {
+      "text": "government saying this kind of free system where people sort of like Uber drivers,",
+      "start": 2605.55,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "door dash drivers, they get to choose the hours they want to work. They get to choose",
+      "start": 2608.99,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "the routes they want to take. They get to choose the deliveries they want to do.",
+      "start": 2612.67,
+      "duration": 3.119999999999891
+    },
+    {
+      "text": "It creates an off-on schedule for them. It gives them a lot more freedom and flexibility.",
+      "start": 2615.79,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "So this idea kind of has its... Okay, so you're saying...",
+      "start": 2620.03,
+      "duration": 1.599999999999909
+    },
+    {
+      "text": "Wait, sorry. Hold on. Let me just... You're saying Mayor Mamdani and the",
+      "start": 2621.63,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "left-leaning folks that are elected, the defenders of the poor,",
+      "start": 2627.87,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "are actually going to hurt the poor with this law?",
+      "start": 2631.87,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Delivery costs are going to go up.",
+      "start": 2635.07,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "Well, then they should pass the law and you should measure it.",
+      "start": 2636.35,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "Shouldn't... I guess what I'm saying is...",
+      "start": 2639.71,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "That's what's going to happen. It's a f*** around find out moment.",
+      "start": 2641.15,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "No, no. Let me explain to you what's actually happening here.",
+      "start": 2644.43,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "In this case, Amazon is explicitly using this loophole, DSPs, in order to not be responsible",
+      "start": 2646.91,
+      "duration": 10.960000000000036
+    },
+    {
+      "text": "for the number of accidents and injuries which these individuals are having. They have a bunch",
+      "start": 2657.87,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "of on-the-job injuries. In fact, the injuries for people who are DSP drivers is two and a half times",
+      "start": 2663.63,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "what the industry averages. Additionally, these are incredibly dangerous, these drivers, because",
+      "start": 2670.83,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "they are put under significant pressure by these small businesses. So the reason Amazon created",
+      "start": 2676.99,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "this program is not to support entrepreneurship. It's to shield themselves from the liability",
+      "start": 2681.95,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "when these drivers get in accidents. And this isn't a new phenomenon. Back in 2013, Joy Covey,",
+      "start": 2687.23,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "she was Amazon's first ever CFO. And she was taken out, she was out on a bike ride in San",
+      "start": 2693.55,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "Francisco. If you guys remember this...",
+      "start": 2698.51,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "I remember knowing it with Woodside. She died in Woodside.",
+      "start": 2699.79,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "And a delivery van, an Amazon, a contractor working for Amazon killed her. She was 50 years",
+      "start": 2701.55,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "old. That was the start of this strategy of, hey, we're going to have a delivery network",
+      "start": 2707.79,
+      "duration": 6.639999999999873
+    },
+    {
+      "text": "and we're going to have low cost contractors.",
+      "start": 2714.43,
+      "duration": 2.0
+    },
+    {
+      "text": "This is the first time I heard this. Joy was actually killed by an Amazon truck.",
+      "start": 2716.43,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "It was a contractor working for Amazon. And this is even before they formalized it with the DSP.",
+      "start": 2720.67,
+      "duration": 5.7599999999997635
+    },
+    {
+      "text": "Yes, it's quite ironic and tragic.",
+      "start": 2726.43,
+      "duration": 2.0
+    },
+    {
+      "text": "And what do you think would be different? So you're saying if Amazon",
+      "start": 2728.43,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "employed the delivery driver, they would be responsible for the accident?",
+      "start": 2731.95,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "So what they're trying to do, Amazon, by having this, according to ProPublica and a bunch of",
+      "start": 2736.35,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "research that's been done on this by Harvard and a bunch of studies, they're trying to save",
+      "start": 2743.23,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "15 cents to $2 per order of deliveries for us. Now, what the survey found is that these drivers",
+      "start": 2746.99,
+      "duration": 8.720000000000255
+    },
+    {
+      "text": "are full time for Amazon. They wear Amazon uniforms, but they don't get the benefit of",
+      "start": 2756.99,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "being an Amazon worker and they're shielded from this liability Amazon is. So if these are,",
+      "start": 2763.31,
+      "duration": 8.480000000000018
+    },
+    {
+      "text": "in fact, independent businesses, then the people who are working for them wouldn't have to wear",
+      "start": 2771.87,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "the uniforms. They would pick their routes and they would be able to pick who they work for.",
+      "start": 2777.39,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "So they like to bring up the Uber door dash analogy. Those people can pick what hours they",
+      "start": 2780.67,
+      "duration": 7.440000000000055
+    },
+    {
+      "text": "work. They don't have to wear a uniform. I remember seeing this up close and personal",
+      "start": 2788.11,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "10 years ago when Travis was running Uber. And I was like, hey, why don't they wear",
+      "start": 2792.19,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "Uber shirts? He said, well, because they don't work for us. They're independent contractors.",
+      "start": 2795.15,
+      "duration": 4.0
+    },
+    {
+      "text": "And the reason why this is all important isn't just safety, Chamath, because you're saying,",
+      "start": 2799.87,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "why should I care? These drivers are dangerous. They're put under ungodly expectations. And",
+      "start": 2805.79,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "this is all so they can save a dollar, a package. This is what Amazon's goal is. Amazon is the",
+      "start": 2811.55,
+      "duration": 6.319999999999709
+    },
+    {
+      "text": "reason that Mondami is going to win this argument. He's the reason the Democrats are going to win",
+      "start": 2817.87,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "because they are inspiring people to hate capitalism. This is crony capitalism. In addition",
+      "start": 2822.19,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "to making it more dangerous, they're taking the Amazon experience where we love Amazon.",
+      "start": 2828.11,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "I'm a shareholder of Amazon. I've been day one with Amazon since the beginning.",
+      "start": 2833.55,
+      "duration": 3.919999999999618
+    },
+    {
+      "text": "These people should be able to move up in the organization. They should be Amazon employees.",
+      "start": 2838.35,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "They should get all those benefits. But instead, they take these employees and they make them",
+      "start": 2842.67,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "into just commodities to be abused. And that's what's truly unfair about this. These people",
+      "start": 2849.55,
+      "duration": 6.0
+    },
+    {
+      "text": "should get to have Amazon stock. They should get to have Amazon benefits. And who cares if it",
+      "start": 2855.55,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "costs a dollar more per package? It's already the cheapest solution there. Amazon is the reason",
+      "start": 2860.03,
+      "duration": 6.0
+    },
+    {
+      "text": "people are turning to socialism. Andy Jassy is creating socialism, not Mondami.",
+      "start": 2866.03,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "Let me just give the mathematical defense of Amazon. I suspect that they see that the costs",
+      "start": 2872.19,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "are correlated to churn for Amazon Prime and for deliveries, which probably has a bigger net",
+      "start": 2877.55,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "negative economic effect if there's less people buying in general. That's probably why they're",
+      "start": 2883.71,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "doing this. Is that why? They want to shield themselves from safety, from the liability.",
+      "start": 2888.03,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "Oh, but you're saying that in the most negatively possible. I guess what I'm just saying is I don't",
+      "start": 2892.75,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "understand this issue well. I don't have a point of view except to say, if governments want",
+      "start": 2896.35,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "to pass rules, they should. But we should be able to also measure what happened before and",
+      "start": 2900.43,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "what happens after and hold people accountable for bad decisions. Yeah. I mean, at this point,",
+      "start": 2905.23,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "they should. This is such a missed opportunity too, for Amazon. I love this company. Those",
+      "start": 2910.67,
+      "duration": 6.0
+    },
+    {
+      "text": "employees who bring your package to you, that should be employees of Amazon. This would be",
+      "start": 2916.67,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "like Starbucks making the releases and outsource. No, you already got yourself out of the thing.",
+      "start": 2921.15,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "So shut the fuck up for a bit. Are you going to rant a second time or third time?",
+      "start": 2925.23,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Yeah, I want to. You're going to do 18 minutes of just you ranting on Amazon because",
+      "start": 2928.27,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "you weren't invited to a fucking interview because no one wants to have you on.",
+      "start": 2931.95,
+      "duration": 2.6400000000003274
+    },
+    {
+      "text": "No, this is my position. This is why I wasn't invited to freeberg.",
+      "start": 2934.59,
+      "duration": 2.799999999999727
+    },
+    {
+      "text": "And all you do is attack the people you're interviewing. This is why I wasn't invited.",
+      "start": 2937.39,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "MSDNC bullsh-t. This is why I wasn't invited. Go ahead. Rant on your socialist Tommy bullsh-t.",
+      "start": 2940.83,
+      "duration": 7.920000000000073
+    },
+    {
+      "text": "Go ahead. Not social communism.",
+      "start": 2948.75,
+      "duration": 1.6799999999998363
+    },
+    {
+      "text": "Tommy one day and I'm a capitalist. Next day, whatever suits the ratings.",
+      "start": 2950.43,
+      "duration": 3.1200000000003456
+    },
+    {
+      "text": "It's crony capitalism. He's just calling balls and strikes. He's being a model.",
+      "start": 2953.55,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "Exactly. Thank you, Sacks. Balls and strikes. Keep this in.",
+      "start": 2957.39,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "You weren't invited on the fucking interview and now you got your butt hurt about it.",
+      "start": 2960.99,
+      "duration": 3.1200000000003456
+    },
+    {
+      "text": "And so suddenly you're a communist. Oh, you left the show.",
+      "start": 2964.11,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "Communist Calacanis because he wasn't invited on because he doesn't shut the fuck up when he",
+      "start": 2968.03,
+      "duration": 3.919999999999618
+    },
+    {
+      "text": "does interviews and all he does is insult the interviewee. No, asking a hard question.",
+      "start": 2971.95,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "No one wants to come to the Calacanis interview where they just get",
+      "start": 2976.99,
+      "duration": 3.1200000000003456
+    },
+    {
+      "text": "insulted for half an hour. It's not fun for anyone.",
+      "start": 2980.11,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "I would have asked him a hard question and he's a big boy.",
+      "start": 2982.59,
+      "duration": 2.399999999999636
+    },
+    {
+      "text": "I stopped listening to this when you got on your soapbox. You stopped being a moderator and",
+      "start": 2984.99,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "you started doing the crazy person in the town square who's up on the soapbox.",
+      "start": 2988.83,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "I can give my opinion on the show. I can moderate. I can do both.",
+      "start": 2992.51,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "Warren Buffett's will was made public and people are having strong reactions to it. Here's the",
+      "start": 2995.71,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "breakdown in descending order. 99.9% of his $160 billion fortune will be dispersed",
+      "start": 3000.67,
+      "duration": 6.799999999999727
+    },
+    {
+      "text": "by his kids to various charities and NGOs over the next decade.",
+      "start": 3007.47,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "As for the other 0.1%, his wife gets $100 million of his $160 billion fortune. She doesn't even",
+      "start": 3011.63,
+      "duration": 11.759999999999764
+    },
+    {
+      "text": "get a billion, not a billion six, not 1%. She gets 0.1%. Wow. His three kids get a whopping",
+      "start": 3023.39,
+      "duration": 6.800000000000182
+    },
+    {
+      "text": "$20 million each. His long-term assistant gets a whopping $3 million. Long time CFO gets",
+      "start": 3030.19,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "$2 million. His nine grandchildren get $500k each. I think that pays for half of their college.",
+      "start": 3037.15,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "All Berkshire employees who have worked there for six months or more get at least $100k. More senior",
+      "start": 3043.15,
+      "duration": 5.839999999999691
+    },
+    {
+      "text": "people obviously get more. All the cash to his family, friends, and coworkers adds up to just",
+      "start": 3048.99,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "0.14% of his wealth. This seems shockingly low and bizarre. Yeah, Chamath Sacks, help me out here.",
+      "start": 3054.11,
+      "duration": 10.239999999999782
+    },
+    {
+      "text": "What are your thoughts here? Well, I started to intimate that I thought something was a little",
+      "start": 3064.35,
+      "duration": 6.800000000000182
+    },
+    {
+      "text": "bit off when we first discussed it in the sense that Buffett made all these left-wing contributions",
+      "start": 3071.15,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "and he cared enormously about his portrayal in the mainstream media or the left-wing media.",
+      "start": 3076.75,
+      "duration": 6.0
+    },
+    {
+      "text": "It seems like he was giving a lot of these donations so that either they would leave him",
+      "start": 3084.03,
+      "duration": 4.0
+    },
+    {
+      "text": "alone during his life or that he would again get all this favorable coverage. This is the final",
+      "start": 3088.03,
+      "duration": 8.159999999999854
+    },
+    {
+      "text": "version of this where he leaks his will. Apparently, you don't have to disclose your will. It was",
+      "start": 3096.19,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "leaked. I guess he thought this would make him look good, but I think to a lot of people",
+      "start": 3100.99,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "looking at it, they're like, this is just weird that 500k for each grandchild when you're worth",
+      "start": 3106.35,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "160 billion. Okay, like 20 million to a kid, I guess they can buy a nice beach house,",
+      "start": 3113.79,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "but they don't have the money to upkeep it. It's a little weird. Then you give all this money to",
+      "start": 3119.63,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "NGOs. All these foundations are run by people with super left-wing views.",
+      "start": 3126.35,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "I don't know. Just to me, this is the debasement of the Andrew Carnegie model. I don't know if",
+      "start": 3134.11,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "you guys remember, but during the late 1800s, you had Andrew Carnegie, who was a great captain",
+      "start": 3138.99,
+      "duration": 4.640000000000327
+    },
+    {
+      "text": "of industry, created the whole steel industry. He created the template in America for someone",
+      "start": 3143.63,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "who would accumulate a great deal of wealth, have a very productive life, and then give it away",
+      "start": 3149.55,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "to charities. It is a great model. What did Carnegie invest in? Libraries and parks and",
+      "start": 3153.39,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "public works, things that benefit the public. Now, like 100 years, 120 years later,",
+      "start": 3159.79,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "I feel like that model is so debased where now you just give it to these left-wing NGOs",
+      "start": 3165.95,
+      "duration": 4.160000000000309
+    },
+    {
+      "text": "who are paying for abortions and funding a bunch of things that only very woke people,",
+      "start": 3170.67,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "I think, could ever really agree with. It doesn't really benefit the average person.",
+      "start": 3175.47,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "Why not give all the shares away through Invest America? The Trump accounts just give",
+      "start": 3179.47,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "every American kid for the next 100 years or 50 years a share.",
+      "start": 3184.03,
+      "duration": 4.0
+    },
+    {
+      "text": "That'd be so much better.",
+      "start": 3188.03,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "You're saying that you think the world's greatest capitalist should have endowed every",
+      "start": 3189.15,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "American child with a share of Berkshire so that they saw the benefits of capitalism?",
+      "start": 3193.95,
+      "duration": 4.0
+    },
+    {
+      "text": "I'm spitballing here, but yeah.",
+      "start": 3197.95,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "Obviously, that would have been amazing, but I'll tell you the reason you didn't do it is because",
+      "start": 3202.35,
+      "duration": 3.200000000000273
+    },
+    {
+      "text": "that doesn't get you a better obituary in the New York Times.",
+      "start": 3205.55,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "Really? I don't know, man.",
+      "start": 3208.67,
+      "duration": 1.6799999999998363
+    },
+    {
+      "text": "You think that was the motivation, huh?",
+      "start": 3210.35,
+      "duration": 1.3600000000001273
+    },
+    {
+      "text": "Of course, dude. He was obituary-maxing. He cared way too much about what the New York Times thought.",
+      "start": 3212.59,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "He's tombstone-maxing. It's ridiculous. It makes no sense, Friedberg. What are your",
+      "start": 3217.23,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "thoughts here? Do you think about your own will and what you want to do with the incredible",
+      "start": 3223.47,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "O'Hollow shares that will become worth a trillion dollars?",
+      "start": 3229.15,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "If you were in this situation...",
+      "start": 3232.35,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "That's a couple centuries from now, we're going to live forever.",
+      "start": 3233.39,
+      "duration": 2.3200000000001637
+    },
+    {
+      "text": "Let me walk you through a little history of tax-exempt status in the United States.",
+      "start": 3235.71,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "I have a view that I've come to at this point, which is I believe that tax-exempt",
+      "start": 3240.83,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "status should be revoked for all organizations in the United States.",
+      "start": 3246.75,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "And if you go back on the history of this, it was 1913 when we passed the 16th Amendment that allowed",
+      "start": 3250.67,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Congress to pass an income tax. And that was also when the original tax-exempt status was determined.",
+      "start": 3256.35,
+      "duration": 6.720000000000255
+    },
+    {
+      "text": "And the basis of it was private organizations providing public benefits should be exempt from",
+      "start": 3263.71,
+      "duration": 7.7599999999997635
+    },
+    {
+      "text": "taxation because they relieve the government of expenses it would otherwise incur. That's why",
+      "start": 3271.47,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "it was determined that you could have this concept of a nonprofit. And a nonprofit,",
+      "start": 3277.23,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "including a school or a university, an NGO, a church, these organizations fundamentally",
+      "start": 3282.03,
+      "duration": 6.639999999999873
+    },
+    {
+      "text": "would be doing public benefits, public services, and that the government would otherwise not do.",
+      "start": 3288.67,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "To Sacks's point, the use of tax-exempt status in organizations is so far afield from that",
+      "start": 3293.47,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "original set of intentions, I don't think that they apply anymore. Harvard University has a $68",
+      "start": 3299.87,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "billion endowment. They are tax-exempt, so they get to invest that endowment, earn returns on that",
+      "start": 3305.79,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "endowment, compound those returns tax-free year after year, and grow their balance sheet.",
+      "start": 3311.87,
+      "duration": 6.0
+    },
+    {
+      "text": "While keeping the same number of students, by the way, it's not like they're...",
+      "start": 3317.87,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "That's my point.",
+      "start": 3320.83,
+      "duration": 0.7200000000002547
+    },
+    {
+      "text": "Yeah, they're not going 10x on the number of Harvard students.",
+      "start": 3321.55,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "So in a sense, they are not substituting for government spending. They are not doing things",
+      "start": 3323.63,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "that are necessarily in the public interest. They are not in promotion of public welfare.",
+      "start": 3326.91,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "Fundamentally, they operate a private institution for the education of wealthy people in a controlled",
+      "start": 3332.59,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "and contained way. There's some research that gets published, but they do a ton of private",
+      "start": 3338.19,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "research that doesn't go public, that gets used to start companies, that get used to benefit",
+      "start": 3342.75,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "wealthy people who invest in those companies and who then get wealthier.",
+      "start": 3347.87,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "The NGOs, there are some that are very good, feeding people that are in need of food and so",
+      "start": 3351.39,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "on. Sure, that makes sense. But there's a lot of NGOs that have a kind of social view.",
+      "start": 3356.27,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "They want to recast and redirect our social policies. And they can't do it through",
+      "start": 3362.43,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "government, so they do it through private capital. At the end of the day,",
+      "start": 3367.15,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "tax-exempt organizations are being used as a place for ultra-wealthy people",
+      "start": 3370.59,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "to shield their capital and increase the wealth inequality problems in the United States.",
+      "start": 3375.39,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "Capital is contributed by wealthy people so that they don't have to pay taxes",
+      "start": 3380.51,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "when they sell assets and use those assets to go spend money and whatnot. They get to offset",
+      "start": 3385.87,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "their tax base. Someone like Warren Buffett can spend his entire career building $160 billion",
+      "start": 3390.67,
+      "duration": 6.0
+    },
+    {
+      "text": "asset-based tax-free, and then the government doesn't see any of that capital.",
+      "start": 3397.71,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "None of that goes to the government to provide the public services that the public is asking for",
+      "start": 3402.19,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "when these tax-exempt organizations are compounding capital. And the individuals",
+      "start": 3406.99,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "like Warren Buffett are compounding their capital. And no one is paying taxes on any of it.",
+      "start": 3410.75,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "It fundamentally creates that wealth inequality gap because the individuals that are living off",
+      "start": 3415.63,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "of earned income every year pay taxes every single year on their income. So this idea that you can",
+      "start": 3419.95,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "keep compounding without paying taxes and then transfer it all to another place that doesn't",
+      "start": 3425.07,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "pay taxes is very wrong. It's loophole-maxing. And if we look at the history of open AI,",
+      "start": 3429.31,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "they also store it as a nonprofit and acquired all this wealth.",
+      "start": 3435.39,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "And I think you can preserve charitable action. There's no reason that you should have these",
+      "start": 3440.27,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "shields that allow people to accumulate all this wealth and then never pay tax on it.",
+      "start": 3443.55,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "Chamath, you tweeted, I think, last week or the week before, hey, never meet your heroes.",
+      "start": 3446.99,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "And the great irony here, I think the people working at the NGOs will make more money than",
+      "start": 3453.23,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "the children and grandchildren of Warren based on what we're seeing here with these donations.",
+      "start": 3460.03,
+      "duration": 6.959999999999582
+    },
+    {
+      "text": "It feels incredibly, I don't know, it felt off. I think everybody's reaction was like,",
+      "start": 3466.99,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "this is so weird. Yeah. Why does everybody feel this is so off?",
+      "start": 3472.67,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "I can't speak for everybody, but I think this is so sad and tragic and so broken and wrong.",
+      "start": 3476.99,
+      "duration": 10.480000000000018
+    },
+    {
+      "text": "At the very end of it, the idea that you would endow so much money to people you don't know,",
+      "start": 3487.47,
+      "duration": 12.640000000000327
+    },
+    {
+      "text": "to do things you have no idea about, whose effectiveness is not very good,",
+      "start": 3500.19,
+      "duration": 7.279999999999745
+    },
+    {
+      "text": "from the person who more than anybody understood return on invested capital,",
+      "start": 3507.47,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "is just so contorted and wrong. The idea that I would look at my children and my",
+      "start": 3512.43,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "grandchildren in the eyes and say, not you, them. And them is some random, nameless, faceless",
+      "start": 3517.95,
+      "duration": 7.600000000000364
+    },
+    {
+      "text": "organization and group of people. They'll now get compensated, they'll feed off of that money.",
+      "start": 3526.51,
+      "duration": 6.7199999999998
+    },
+    {
+      "text": "They won't solve any of the problems. I actually have no idea what the charities will do,",
+      "start": 3533.23,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "but I can tell you is nothing will get better. Remember when they said that Elon was responsible",
+      "start": 3537.79,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "for world hunger because he hadn't personally donated the money to solve it? Well,",
+      "start": 3543.31,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "Buffett just donated a much greater amount of money to these supposed NGOs.",
+      "start": 3547.79,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "Why is world hunger still around? It'll still be around next year and in five years.",
+      "start": 3551.71,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "I mean, obviously it's not just a money problem. If you're in a position to be blessed with success",
+      "start": 3555.63,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "near the end of your life, what do I feel my responsibility is, Jason? I think my",
+      "start": 3561.79,
+      "duration": 6.0
+    },
+    {
+      "text": "responsibility is to get my affairs in order. It's to make sure that I have taught my children,",
+      "start": 3567.79,
+      "duration": 8.88000000000011
+    },
+    {
+      "text": "and hopefully if I can live long enough, my children's children, the moral clarity of how",
+      "start": 3576.67,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "to act properly in society. Then if I'm going to give anybody money to go and solve problems,",
+      "start": 3581.87,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "it's going to be them. At the point where I'm like, no, not you, it's just an incredible",
+      "start": 3586.19,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "testament to my failure as a father. That's how I would look at it. Then the other thing is,",
+      "start": 3591.39,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "it is so simple to be generous. It is an incredible way to live and then to be remembered",
+      "start": 3599.31,
+      "duration": 8.960000000000036
+    },
+    {
+      "text": "to say, wow, look at that great experience I had because of this person. Why not do some",
+      "start": 3608.27,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "of that for all these people? I'm sorry, but I'm not trying to be a jerk, but what is that",
+      "start": 3613.31,
+      "duration": 6.720000000000255
+    },
+    {
+      "text": "person actually going to do with 100K, pay for less than one year after they pay taxes",
+      "start": 3620.03,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "of their kid to go to college? One of their kid for one year?",
+      "start": 3625.63,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "500K for a grandkid. That's not enough to make a down payment on a house in the cities we live in.",
+      "start": 3630.51,
+      "duration": 6.0
+    },
+    {
+      "text": "Why wasn't there a fund that says, for all the employees, I'm going to pay for all your kids to",
+      "start": 3636.51,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "go to college? For all the employees, I'm going to pay for every single medical expense forever.",
+      "start": 3640.75,
+      "duration": 6.0
+    },
+    {
+      "text": "Why not that? You'd still have $159 billion to give away.",
+      "start": 3647.63,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "Did you guys see how this is actually going to be administered? His kids are going to run the",
+      "start": 3651.39,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "foundation that will make the charitable contributions each year. His children, the",
+      "start": 3655.79,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "three of them, have to all unanimously agree to any contribution. He didn't define any specific",
+      "start": 3661.95,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "organizations. I think one thing to take note of is he's giving his children the capacity to be",
+      "start": 3667.23,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "charitable. They have to give it away by 2034. They have to give it away and they have to act",
+      "start": 3672.83,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "charitably. They're going to have now this responsibility, but this opportunity to spend",
+      "start": 3678.35,
+      "duration": 5.200000000000273
+    },
+    {
+      "text": "their lives being charitable. I think that's fine. You could argue, Chamath, that that's a blessing",
+      "start": 3683.55,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "that he's given them. Do that with take a billion and take care of all the people around you.",
+      "start": 3687.15,
+      "duration": 6.7199999999998
+    },
+    {
+      "text": "They will not know the difference between getting $159 billion and $158 billion to give away to",
+      "start": 3694.75,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "charity. Correct. Yes.",
+      "start": 3699.79,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "I am not talking about them. I am talking about a complete lack of generosity. I think that is sad.",
+      "start": 3701.71,
+      "duration": 8.0
+    },
+    {
+      "text": "He blindly ignored the thing that he lived by, which is the best understanding of return on",
+      "start": 3709.71,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "invested capital more than anybody else in the world. Here's the sad thing about it is-",
+      "start": 3714.91,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Don't meet your heroes. Be your own f-ing idol.",
+      "start": 3719.95,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "I mean, I think the sad thing about it is he spent his whole life accumulating this vast wealth",
+      "start": 3724.03,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "and then showed a strange indifference to where it would actually go. I mean, who actually will",
+      "start": 3729.71,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "define his legacy? Is it the fact that he was this great stock trader and accumulated all these",
+      "start": 3734.67,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "stocks? Or is it the fact that that claim check on the resource society will now be given away",
+      "start": 3739.87,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "by all these people who run these NGOs who have all these crazy values?",
+      "start": 3746.03,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "That's the thing that's so weird is, I mean, look, I'll give Bill Gates some credit here",
+      "start": 3750.75,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "in the sense that- Yeah, he went to work at the Gates Foundation every day.",
+      "start": 3754.51,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "He's putting in the time. He's putting in the work. Now, I don't know why he also needs so",
+      "start": 3757.95,
+      "duration": 4.160000000000309
+    },
+    {
+      "text": "much money from the government to do that. He has enough money himself. He claims it's not,",
+      "start": 3762.11,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "but obviously he had some sort of weird alliance with USAID. Okay, putting that aside, putting",
+      "start": 3767.47,
+      "duration": 5.040000000000418
+    },
+    {
+      "text": "aside the fact that I don't necessarily agree with all of his causes, I still respect the fact",
+      "start": 3772.51,
+      "duration": 3.919999999999618
+    },
+    {
+      "text": "that he reached a point in his career where he said, look, I've done enough in business,",
+      "start": 3777.15,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "now I'm going to do philanthropy. And he personally oversees where the money goes, right?",
+      "start": 3780.91,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "That was smart.",
+      "start": 3785.71,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "That at least is putting in the time, putting in the work. With Buffett, it's like the exact",
+      "start": 3786.83,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "opposite. It's like- This is the argument that he's giving his children that opportunity,",
+      "start": 3790.35,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "where he's giving them the gift of being able to run a charity now and spend their lives giving",
+      "start": 3794.03,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "the money away. They're on this weird shot clock. That also seems weird to me. Give them",
+      "start": 3799.07,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "30 years or whatever to run the foundation. You got to give Gates credit.",
+      "start": 3803.87,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "How can you give away that much money effectively in eight years?",
+      "start": 3807.71,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "20 billion a year? How?",
+      "start": 3811.31,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "It's insane.",
+      "start": 3813.47,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Do you think it's going to be wisely spent? Do you think it's going to solve world hunger?",
+      "start": 3814.43,
+      "duration": 2.7200000000002547
+    },
+    {
+      "text": "No. Of course not. He should have actually thought about this before he died. He lived to 90,",
+      "start": 3817.15,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "something. He had 30 years to give this a lot of thought. This doesn't seem like a very thoughtful decision.",
+      "start": 3823.71,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "Yeah, exactly. That's what I'm saying.",
+      "start": 3829.31,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "He thought about it. This was his decision. He was of sound mind and body.",
+      "start": 3830.35,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "He underwrote and re-underwrote this umpteen times, guys.",
+      "start": 3834.59,
+      "duration": 3.3599999999996726
+    },
+    {
+      "text": "All right, Sacks, tell us what your will looks like. What are you doing?",
+      "start": 3837.95,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "First of all, I don't have the kind of wealth that Buffett has, right?",
+      "start": 3840.43,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "Okay, but you're doing okay. You're doing all right.",
+      "start": 3842.83,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "But look, the first thing you got to do is take care of your family, obviously.",
+      "start": 3844.59,
+      "duration": 4.0
+    },
+    {
+      "text": "That's the first priority. And then, if you're fortunate enough to be where Buffett is,",
+      "start": 3848.59,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "then yes, you do a lot to charity. But you don't forget the first thing, the first priority,",
+      "start": 3853.31,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "to make sure your loved ones don't have to worry about money in their lives.",
+      "start": 3858.19,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "Sacks, I encourage you to not define your family as including any progeny of your siblings.",
+      "start": 3861.79,
+      "duration": 6.0
+    },
+    {
+      "text": "You know what I mean?",
+      "start": 3870.11,
+      "duration": 0.6399999999998727
+    },
+    {
+      "text": "Dude, he barely included his great kids.",
+      "start": 3870.75,
+      "duration": 1.3600000000001273
+    },
+    {
+      "text": "You mean your nephew said your niece is 500-minute or couple of months.",
+      "start": 3872.11,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "Sorry, sorry, SOL.",
+      "start": 3875.39,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "Listen, I got to read the comment of producer Nick in our chat group. This is like an all-timer.",
+      "start": 3877.47,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "I got to give him some credit. He said, I read this, he says, this is Nick Calacanis,",
+      "start": 3882.91,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "Jason's nephew, who works for us. But it's not nepotism. He's actually really good.",
+      "start": 3888.51,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "He's actually qualified.",
+      "start": 3892.67,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Yeah, he's actually good.",
+      "start": 3893.63,
+      "duration": 0.7199999999997999
+    },
+    {
+      "text": "Oh, and like Jason.",
+      "start": 3894.91,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "It's nepotism the other way.",
+      "start": 3895.71,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "I knew that was coming.",
+      "start": 3896.91,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "He's reverse nepotism.",
+      "start": 3897.95,
+      "duration": 1.2800000000002
+    },
+    {
+      "text": "I should have stayed in credit for it and just redlined myself. I'm going to give Nick credit.",
+      "start": 3900.91,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "Anyway, he said, it really does feel like the defining boomer move. You hoard vast wealth",
+      "start": 3904.19,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "and shortchange your grandkids in favor of handing out a million needles to drug addicts",
+      "start": 3909.31,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "so the New York Times writes nice things about you.",
+      "start": 3913.95,
+      "duration": 2.1600000000003092
+    },
+    {
+      "text": "Can I take my name off that one? I don't think I want that smoke.",
+      "start": 3916.11,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "It was by producer Blackpink. Producer.",
+      "start": 3920.51,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "Sacks, you can take that one.",
+      "start": 3923.71,
+      "duration": 1.599999999999909
+    },
+    {
+      "text": "Oh, you know what? It's brilliant.",
+      "start": 3925.31,
+      "duration": 1.2000000000002728
+    },
+    {
+      "text": "Oh, great.",
+      "start": 3926.51,
+      "duration": 0.7999999999997272
+    },
+    {
+      "text": "It's so brilliant.",
+      "start": 3927.31,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "It's great.",
+      "start": 3928.11,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "It's based.",
+      "start": 3928.67,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "Look, it's like I said, it's New York Times obit maxing.",
+      "start": 3929.55,
+      "duration": 2.799999999999727
+    },
+    {
+      "text": "But I think he jumped the shark on this one because so many people are reacting the way that we're",
+      "start": 3933.07,
+      "duration": 4.0
+    },
+    {
+      "text": "talking.",
+      "start": 3937.07,
+      "duration": 0.7999999999997272
+    },
+    {
+      "text": "He's virtue-mocking.",
+      "start": 3937.87,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "Well, it's like some sort of virtue signaling for sure.",
+      "start": 3939.63,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "I mean, okay, but just-",
+      "start": 3942.51,
+      "duration": 0.9599999999995816
+    },
+    {
+      "text": "What a shame.",
+      "start": 3943.47,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Because he didn't have to put on the show.",
+      "start": 3943.95,
+      "duration": 1.6000000000003638
+    },
+    {
+      "text": "If you had a hundred bill-",
+      "start": 3945.55,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "He didn't have to release the will.",
+      "start": 3946.75,
+      "duration": 0.07999999999992724
+    },
+    {
+      "text": "Okay, just if you could think of something off the top of your head that you could do",
+      "start": 3946.83,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "with $100 billion, I mean, the obvious one I said was just give it to Invest America.",
+      "start": 3950.27,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "That means every child born year after year gets $1,000",
+      "start": 3956.11,
+      "duration": 2.799999999999727
+    },
+    {
+      "text": "sustainably, even if the money just makes 5% a year, you could just literally give $1,000",
+      "start": 3960.59,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "forever because you could just live off the interest payments.",
+      "start": 3965.87,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "But what do you guys got?",
+      "start": 3968.43,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "What do you got, Friedberg?",
+      "start": 3969.47,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "If you could give away $100 billion-",
+      "start": 3970.35,
+      "duration": 1.680000000000291
+    },
+    {
+      "text": "I'd like to make-",
+      "start": 3972.03,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Move to the next topic.",
+      "start": 3972.51,
+      "duration": 0.7199999999997999
+    },
+    {
+      "text": "You'd move to the next topic.",
+      "start": 3974.03,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "Okay.",
+      "start": 3975.23,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "What about you, Sacks?",
+      "start": 3975.71,
+      "duration": 0.7199999999997999
+    },
+    {
+      "text": "What about you, Chamath?",
+      "start": 3976.43,
+      "duration": 0.7200000000002547
+    },
+    {
+      "text": "If you could give away $100 billion, like you have a-",
+      "start": 3977.15,
+      "duration": 1.8399999999996908
+    },
+    {
+      "text": "A $5.60 billion?",
+      "start": 3978.99,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "Yeah, I think giving a share of Berkshire to every kid in America is a brilliant idea.",
+      "start": 3980.43,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "Brilliant idea.",
+      "start": 3984.99,
+      "duration": 1.0400000000004184
+    },
+    {
+      "text": "Let's go.",
+      "start": 3986.03,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Maybe that's what his kids could do.",
+      "start": 3987.07,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "Hey, kids.",
+      "start": 3988.27,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "The beauty of that approach is there's no skimming off the top by all these NGOs and",
+      "start": 3989.15,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "this whole parasitic class.",
+      "start": 3993.87,
+      "duration": 1.8400000000001455
+    },
+    {
+      "text": "Absolutely.",
+      "start": 3996.59,
+      "duration": 0.6399999999998727
+    },
+    {
+      "text": "All right.",
+      "start": 3997.23,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Let's see if you guys want to do one more-",
+      "start": 3997.71,
+      "duration": 1.5199999999999818
+    },
+    {
+      "text": "And by the way, I mean, speaking of parasitic behavior, look, it was-",
+      "start": 3999.95,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "Here we go.",
+      "start": 4006.91,
+      "duration": 0.6400000000003274
+    },
+    {
+      "text": "Don't say Biden.",
+      "start": 4008.19,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "You got your Biden in already.",
+      "start": 4009.07,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "You got one Biden left.",
+      "start": 4010.27,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "There's another reminder that there was this clip of like Munger, Charlie Munger,",
+      "start": 4011.07,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "talking about how he had like a lunch with Elon and Elon was telling him all",
+      "start": 4016.67,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "the difficulties with Tesla or whatever.",
+      "start": 4021.23,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "And he gets out of the lunch and doubles his position in BYD.",
+      "start": 4023.47,
+      "duration": 3.1200000000003456
+    },
+    {
+      "text": "And okay, whatever.",
+      "start": 4027.23,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "He turned out to be right about that trade.",
+      "start": 4028.27,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "But you know, Buffett and Munger, they never said good things about Elon",
+      "start": 4030.51,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "because they never invested in anything that was truly risky or innovative or disruptive.",
+      "start": 4034.83,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "They invested in the things that they thought were indestructible.",
+      "start": 4040.43,
+      "duration": 2.7200000000002547
+    },
+    {
+      "text": "They basically were short innovation their entire careers.",
+      "start": 4043.15,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "And they did brilliantly with that strategy.",
+      "start": 4046.91,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "But is that really noble?",
+      "start": 4048.83,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "Or is that, does them figure out a way to skim a vig off all these assets of society",
+      "start": 4050.99,
+      "duration": 5.520000000000437
+    },
+    {
+      "text": "that just kind of are permanent but don't actually make anything better?",
+      "start": 4056.51,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "Like there's no improvement there, right?",
+      "start": 4061.15,
+      "duration": 1.6799999999998363
+    },
+    {
+      "text": "Because there's no innovation.",
+      "start": 4062.83,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "I mean, seized candy is pretty-",
+      "start": 4063.71,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "I know, I get it.",
+      "start": 4066.67,
+      "duration": 0.7999999999997272
+    },
+    {
+      "text": "Pretty mid.",
+      "start": 4067.47,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Yeah.",
+      "start": 4068.43,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "I mean-",
+      "start": 4068.99,
+      "duration": 0.5600000000004002
+    },
+    {
+      "text": "Mid candy, I don't know.",
+      "start": 4069.55,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "But do you see what I'm saying?",
+      "start": 4070.83,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "Yes, it did feel like they just were in durable businesses.",
+      "start": 4071.95,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "So they got their share.",
+      "start": 4075.71,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "They got their share.",
+      "start": 4076.19,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "Good for them.",
+      "start": 4077.23,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "And then they give it away to a bunch of left wing NGOs.",
+      "start": 4077.79,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "Like whatever.",
+      "start": 4081.31,
+      "duration": 0.7200000000002547
+    },
+    {
+      "text": "I don't think it's a great legacy.",
+      "start": 4082.03,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "I think the irony is that he spent his whole career espousing the virtues of capitalism.",
+      "start": 4083.23,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "And then at the end of his life, he hands all the capital that he accumulates over to",
+      "start": 4087.95,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "organizations that to some extent may end up espousing the damage that capitalism causes.",
+      "start": 4092.51,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "I mean, the whole snakey snake story here is unbelievable.",
+      "start": 4098.59,
+      "duration": 3.3599999999996726
+    },
+    {
+      "text": "Well, Lenin said that the capitalists will saw the rope with which to hang themselves.",
+      "start": 4101.95,
+      "duration": 4.0
+    },
+    {
+      "text": "In his case, he gave the rope away for free.",
+      "start": 4105.95,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "He didn't even saw it.",
+      "start": 4108.03,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "He just gave it away to these groups.",
+      "start": 4109.79,
+      "duration": 2.319999999999709
+    },
+    {
+      "text": "Gave him a bushel of a lot of uses.",
+      "start": 4112.11,
+      "duration": 3.280000000000655
+    },
+    {
+      "text": "But that's the problem is that all the centers of respectability in our society are controlled",
+      "start": 4115.39,
+      "duration": 5.599999999999454
+    },
+    {
+      "text": "by all these left wingers.",
+      "start": 4120.99,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "And so all the capitalists who want to play that game and get the favorable news coverage,",
+      "start": 4122.91,
+      "duration": 6.0
+    },
+    {
+      "text": "they all end up funding them.",
+      "start": 4128.91,
+      "duration": 1.360000000000582
+    },
+    {
+      "text": "On the opposite end of the spectrum, I came across this today.",
+      "start": 4130.27,
+      "duration": 3.759999999999309
+    },
+    {
+      "text": "But Nick, you can find it.",
+      "start": 4134.91,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "Benioff, Mark and his wife, Lynn, have been doing something incredible.",
+      "start": 4136.83,
+      "duration": 3.4400000000005093
+    },
+    {
+      "text": "They've been going to Hawaii for a bunch of years.",
+      "start": 4141.15,
+      "duration": 2.0
+    },
+    {
+      "text": "What were they doing?",
+      "start": 4144.59,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "They were going up and buying homes and then contributing them to land trusts that",
+      "start": 4146.99,
+      "duration": 5.360000000000582
+    },
+    {
+      "text": "essentially go to all of the teachers, policemen, firefighters that work in their area in Hawaii.",
+      "start": 4152.35,
+      "duration": 6.319999999999709
+    },
+    {
+      "text": "And Waimea, right?",
+      "start": 4160.03,
+      "duration": 1.2800000000006548
+    },
+    {
+      "text": "Waimea.",
+      "start": 4161.31,
+      "duration": 0.6399999999994179
+    },
+    {
+      "text": "So here's an example of you can do things that are super, super, super impactful.",
+      "start": 4162.91,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "Mark's always had this incredible view.",
+      "start": 4169.55,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "I went to a dinner with Mark Benioff 15 years ago, 2011.",
+      "start": 4171.63,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "And at the dinner, he invited a bunch of startup CEOs together.",
+      "start": 4175.39,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "And he said, start being charitable now, because the time to be charitable is when",
+      "start": 4178.43,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "you can actually enjoy being charitable.",
+      "start": 4182.67,
+      "duration": 2.399999999999636
+    },
+    {
+      "text": "And he tried to make the case to everyone around the table,",
+      "start": 4185.07,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "like if you're going to give money away, if you're going to be charitable,",
+      "start": 4187.23,
+      "duration": 3.040000000000873
+    },
+    {
+      "text": "do it while you can enjoy it.",
+      "start": 4190.27,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "Do it while you can be a part of it.",
+      "start": 4191.63,
+      "duration": 1.5999999999994543
+    },
+    {
+      "text": "And he's obviously a big donor in his life to UCSF.",
+      "start": 4193.23,
+      "duration": 3.360000000000582
+    },
+    {
+      "text": "But he also made Salesforce this kind of 1% profit organization where all the percent of",
+      "start": 4196.59,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "the profits go into charity.",
+      "start": 4201.95,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "The 1% of pledge is what you're referring to.",
+      "start": 4202.91,
+      "duration": 1.6000000000003638
+    },
+    {
+      "text": "1% of equity, 1% of time.",
+      "start": 4204.51,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "But I think he's got the opposite view of Buffett, which is like,",
+      "start": 4205.79,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "when's the best time to be charitable while you're alive, while you're able to be charitable,",
+      "start": 4209.63,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "while you're able to do the work, while you can be active and participate.",
+      "start": 4212.91,
+      "duration": 3.119999999999891
+    },
+    {
+      "text": "And he does it the hard way to Chamath's point, buying the buildings,",
+      "start": 4216.03,
+      "duration": 3.280000000000655
+    },
+    {
+      "text": "giving them a way to trust, to support educators and firemen and whatnot.",
+      "start": 4219.31,
+      "duration": 4.719999999999345
+    },
+    {
+      "text": "That's a lot different than just writing a billion dollar check into an NGO run by a $5",
+      "start": 4224.03,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "million a year salary president, who's going to go build a balance sheet and endowment and go run",
+      "start": 4229.87,
+      "duration": 5.440000000000509
+    },
+    {
+      "text": "capital.",
+      "start": 4235.31,
+      "duration": 0.8799999999991996
+    },
+    {
+      "text": "We talked about this like two years ago.",
+      "start": 4236.19,
+      "duration": 1.8400000000001455
+    },
+    {
+      "text": "And I think we're kind of entering this golden age of philanthropy now, where you have Elon giving",
+      "start": 4238.03,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "away and Gwen giving away a massive amount of SpaceX stock.",
+      "start": 4242.83,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "You have Michael Dow and Susan Dow giving away a massive amount of their wealth.",
+      "start": 4247.15,
+      "duration": 4.160000000000764
+    },
+    {
+      "text": "Benioff, obviously here, you got just so many examples of-",
+      "start": 4252.19,
+      "duration": 3.280000000000655
+    },
+    {
+      "text": "That's not so many.",
+      "start": 4255.47,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "It's three.",
+      "start": 4256.35,
+      "duration": 0.8799999999991996
+    },
+    {
+      "text": "It's the opposite, Jason.",
+      "start": 4257.23,
+      "duration": 1.5200000000004366
+    },
+    {
+      "text": "You have three people-",
+      "start": 4258.75,
+      "duration": 0.6400000000003274
+    },
+    {
+      "text": "I'm talking about-",
+      "start": 4259.39,
+      "duration": 0.7199999999993452
+    },
+    {
+      "text": "You have three people that are actually doing the right thing.",
+      "start": 4260.11,
+      "duration": 2.0799999999999272
+    },
+    {
+      "text": "Hold on.",
+      "start": 4262.19,
+      "duration": 0.48000000000047294
+    },
+    {
+      "text": "A short period of time, a large amount of wealth, and I have a feeling that we'll do",
+      "start": 4262.67,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "a preference cascade.",
+      "start": 4266.35,
+      "duration": 1.4399999999995998
+    },
+    {
+      "text": "I think you're going to start to see it go right down the line to people behind it.",
+      "start": 4267.79,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "Yeah.",
+      "start": 4271.87,
+      "duration": 0.4000000000005457
+    },
+    {
+      "text": "I think the objective should be a world where you don't need to do charity.",
+      "start": 4272.35,
+      "duration": 4.8799999999992
+    },
+    {
+      "text": "If we create a world of abundance, a world where resources are available broadly and everyone",
+      "start": 4277.87,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "knows and is participating in a system where they're progressing themselves every year and",
+      "start": 4283.63,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "everyone has access to everything they need, that abundant world, to me, is the opposite.",
+      "start": 4287.71,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "Because if you have a world with more charity, it's a fairly dystopian, fairly negative view of",
+      "start": 4292.99,
+      "duration": 4.3200000000006185
+    },
+    {
+      "text": "the future, which is we have to do stuff to save people.",
+      "start": 4297.31,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "Yeah, there's failure.",
+      "start": 4300.51,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "It's riddled with failure.",
+      "start": 4301.39,
+      "duration": 1.3599999999996726
+    },
+    {
+      "text": "What if we build a world that's so resourced and everyone is so successful and everyone has",
+      "start": 4302.75,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "access to progression that we don't need the charitable ability, that we don't need to go feed",
+      "start": 4306.67,
+      "duration": 4.479999999999563
+    },
+    {
+      "text": "a billion people a year, which is what we have to do right now.",
+      "start": 4311.15,
+      "duration": 2.240000000000691
+    },
+    {
+      "text": "There's over a billion people a year that live on less than 1200 calories a day.",
+      "start": 4313.39,
+      "duration": 3.519999999999527
+    },
+    {
+      "text": "Yeah, raise them for lunch.",
+      "start": 4316.91,
+      "duration": 0.5600000000004002
+    },
+    {
+      "text": "What if we had a world where everyone had access to the calories they need, they had access to",
+      "start": 4317.47,
+      "duration": 3.519999999999527
+    },
+    {
+      "text": "places where they could earn income, they could develop themselves, they could advance themselves.",
+      "start": 4321.71,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "That's a world that I think we should be looking forward to.",
+      "start": 4325.79,
+      "duration": 2.5600000000004
+    },
+    {
+      "text": "I think it's a fairly dystopian view of the future if we have to continue to think like we",
+      "start": 4328.35,
+      "duration": 4.0
+    },
+    {
+      "text": "need more charity to make everyone successful in the world.",
+      "start": 4332.35,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Yeah, and on the other topic, I think there's three people, like Jason, you mentioned,",
+      "start": 4335.39,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "the Dells, Elon, Mark, that are doing incredible examples of philanthropy while they're living.",
+      "start": 4339.63,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "But I think most people, most of the time, sadly, are presented charity as a form of",
+      "start": 4347.15,
+      "duration": 7.760000000000218
+    },
+    {
+      "text": "tax arbitrage.",
+      "start": 4354.91,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "Totally.",
+      "start": 4355.79,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "And we all have people that will sell these things to us every which way to Sunday, and it's gross.",
+      "start": 4357.31,
+      "duration": 4.639999999999418
+    },
+    {
+      "text": "And you view it more as a way to minimize tax. And this is why the entire industrial complex of",
+      "start": 4362.67,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "nonprofit charities exist, because it's a tax arbitrage for the wealthy.",
+      "start": 4369.63,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "Yeah, well, I mean, Friedberg, I hope we get to the world you're describing,",
+      "start": 4374.67,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "but I'm not convinced that's going to solve all of our problems.",
+      "start": 4378.51,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "Right.",
+      "start": 4381.31,
+      "duration": 0.7999999999992724
+    },
+    {
+      "text": "It's not going to solve like, you know, the...",
+      "start": 4382.11,
+      "duration": 4.0
+    },
+    {
+      "text": "Envy.",
+      "start": 4386.11,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "Envy and the security competition between nations or the status games that people play. I mean,",
+      "start": 4387.15,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "look, who cares the most about these stupid status games like rich people?",
+      "start": 4393.07,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "So you solve all these different types of competitions that have nothing to do with",
+      "start": 4397.31,
+      "duration": 4.559999999999491
+    },
+    {
+      "text": "material deprivation. Now, I think it's good to solve that deprivation because when someone",
+      "start": 4401.87,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "can't, you know, get access to enough calories, obviously, that's all they're going to think",
+      "start": 4406.59,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "about. So we should solve that problem. But I think that the world you're describing",
+      "start": 4410.03,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "made us get us to the first version of the matrix. Remember that where the machines try",
+      "start": 4415.15,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "to give us a perfect world and humans reject it.",
+      "start": 4419.87,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "And then we went crazy. Yeah, totally. Totally.",
+      "start": 4421.79,
+      "duration": 2.480000000000473
+    },
+    {
+      "text": "I think there might be something, you know, in... Well, certainly the matrix is saying",
+      "start": 4424.27,
+      "duration": 4.399999999999636
+    },
+    {
+      "text": "that there's something in the human psyche that doesn't want to live in that utopian world.",
+      "start": 4428.67,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "But we're definitely programmed not for absolute conditions. The human brain is programmed for the",
+      "start": 4432.83,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "change in one's condition. And that change factor is what motivates us. I always want to have a",
+      "start": 4437.95,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "better day tomorrow than I had today. I always want to have more stuff next year than I have",
+      "start": 4442.75,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "this year. I want to make more money. I want to be able to eat more, live in a better house,",
+      "start": 4446.91,
+      "duration": 3.360000000000582
+    },
+    {
+      "text": "have a bigger car, have a nicer watch, whatever it is.",
+      "start": 4450.27,
+      "duration": 3.3599999999996726
+    },
+    {
+      "text": "Yeah. Can that make us testify tomorrow?",
+      "start": 4453.63,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "Can that testify on Friday and Monday too?",
+      "start": 4456.43,
+      "duration": 2.7999999999992724
+    },
+    {
+      "text": "We need to testify for the next seven days straight.",
+      "start": 4459.23,
+      "duration": 2.3200000000006185
+    },
+    {
+      "text": "That core programming of humans is what basically gave birth to innovation and engineering. It's",
+      "start": 4462.91,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "what gave birth to our concept of finding leverage in our environment that we could then use",
+      "start": 4467.47,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "to get more from what we have. But I also think there's an irony and a sadness to the fact that the",
+      "start": 4471.71,
+      "duration": 4.5600000000004
+    },
+    {
+      "text": "motivation for a charitable organization can be to maintain the charitable organization,",
+      "start": 4476.27,
+      "duration": 6.319999999999709
+    },
+    {
+      "text": "which is to not actually solve a problem. It's like...",
+      "start": 4483.15,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Absolutely. Well, if you...",
+      "start": 4486.19,
+      "duration": 0.7200000000002547
+    },
+    {
+      "text": "This is what a lot of people have said about the homeless industrial complex, that the more",
+      "start": 4486.91,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "homeless charities there are, the more homelessness there is.",
+      "start": 4490.59,
+      "duration": 2.639999999999418
+    },
+    {
+      "text": "If they solve the homeless problem, they shut the NGO down, right? It's like,",
+      "start": 4493.23,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "it's the irony there.",
+      "start": 4498.03,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "And I don't think it's a deliberate, nefarious view of the leadership. I think it's just a fact of...",
+      "start": 4499.15,
+      "duration": 5.520000000000437
+    },
+    {
+      "text": "Well, I think it is. I think those people are specifically trying to get another",
+      "start": 4504.67,
+      "duration": 5.519999999999527
+    },
+    {
+      "text": "25K per homeless person, and I don't think they have any interest in ending the homeless",
+      "start": 4510.19,
+      "duration": 4.160000000000764
+    },
+    {
+      "text": "problem. I think they're making massive profits on it. Sorry. There are solutions to homelessness.",
+      "start": 4514.35,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "You build more homes, and you give people the homes. Sorry, I don't buy it.",
+      "start": 4519.47,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "You know what Buffett could have done? He could have created a fund to build",
+      "start": 4524.75,
+      "duration": 3.119999999999891
+    },
+    {
+      "text": "a million single family homes. That's true.",
+      "start": 4527.87,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "Actually, that would only be... Yeah, actually, that math works out. A million",
+      "start": 4531.63,
+      "duration": 4.479999999999563
+    },
+    {
+      "text": "single families works out perfectly. Yeah. $160,000 each cost. Yeah. Sure, why not?",
+      "start": 4536.11,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "Or he could just build them every year off of the...",
+      "start": 4541.23,
+      "duration": 2.0
+    },
+    {
+      "text": "7% he's earning on it or whatever.",
+      "start": 4544.67,
+      "duration": 2.0
+    },
+    {
+      "text": "Or you could give a couple used $1 bills to your grandkids.",
+      "start": 4546.67,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "You could give them a brown bag of nickels.",
+      "start": 4551.63,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "A couple $5 bills, couple nickels.",
+      "start": 4554.59,
+      "duration": 2.5599999999994907
+    },
+    {
+      "text": "And a couple rolls of quarters. Go play some video games too.",
+      "start": 4557.23,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "Can you imagine being a Buffett grandchild?",
+      "start": 4560.03,
+      "duration": 2.3200000000006185
+    },
+    {
+      "text": "How about being a nephew?",
+      "start": 4562.35,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "You get $500K.",
+      "start": 4563.55,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "What about the niece or the nephew?",
+      "start": 4565.47,
+      "duration": 1.5999999999994543
+    },
+    {
+      "text": "Oh my gosh.",
+      "start": 4567.07,
+      "duration": 0.6400000000003274
+    },
+    {
+      "text": "Just on the outside looking in.",
+      "start": 4567.71,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "And isn't he old enough to have great grandkids?",
+      "start": 4570.59,
+      "duration": 1.5999999999994543
+    },
+    {
+      "text": "Can I get an apple bug, Grifcard?",
+      "start": 4572.19,
+      "duration": 1.360000000000582
+    },
+    {
+      "text": "Because he's 96, so he must have great grandkids. They got to be saying,",
+      "start": 4573.55,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "what are we, chocolate liver? I mean...",
+      "start": 4576.59,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "I got an idea for the three grandkids. I'm sorry, for his three kids.",
+      "start": 4578.91,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "Give every single niece and nephew their own NGO.",
+      "start": 4584.03,
+      "duration": 11.039999999999964
+    },
+    {
+      "text": "Alright everybody, another amazing episode of The All-In Podcast.",
+      "start": 4595.07,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "We'll see you all next time. Bye bye.",
+      "start": 4597.87,
+      "duration": 1.8400000000001455
+    },
+    {
+      "text": "Love you guys.",
+      "start": 4599.71,
+      "duration": 0.5600000000004002
+    }
+  ]
+}
