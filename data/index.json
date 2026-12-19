@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:29:11Z",
+  "updated_at": "2026-12-19T17:05:54Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -893,6 +893,13 @@
       "duration_seconds": 54,
       "reason": "duration_54s_below_2700s_floor",
       "seen_at": "2026-12-17T22:06:11Z"
+    },
+    "9IgoKn2Joto": {
+      "video_id": "9IgoKn2Joto",
+      "title": "David Friedberg: Congress Is Using Fear of China to Seize Control of AI",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-19T17:05:54Z"
     }
   }
 }
