@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:05:54Z",
+  "updated_at": "2026-12-19T21:19:07Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -900,6 +900,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-19T17:05:54Z"
+    },
+    "QPk9k1xeJcs": {
+      "video_id": "QPk9k1xeJcs",
+      "title": "“It’s Too Late”: Chamath Explains Why Nobody Can Stop AI",
+      "duration_seconds": 92,
+      "reason": "duration_92s_below_2700s_floor",
+      "seen_at": "2026-12-19T21:19:07Z"
     }
   }
 }
