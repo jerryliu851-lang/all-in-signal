@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:19:07Z",
+  "updated_at": "2026-12-20T17:25:07Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -907,6 +907,13 @@
       "duration_seconds": 92,
       "reason": "duration_92s_below_2700s_floor",
       "seen_at": "2026-12-19T21:19:07Z"
+    },
+    "jvAgmpuIq24": {
+      "video_id": "jvAgmpuIq24",
+      "title": "Jason Calacanis: Amazon’s crony capitalism is the reason people are turning to socialism",
+      "duration_seconds": 77,
+      "reason": "duration_77s_below_2700s_floor",
+      "seen_at": "2026-12-20T17:25:07Z"
     }
   }
 }
