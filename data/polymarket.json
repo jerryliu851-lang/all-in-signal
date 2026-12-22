@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:00:40Z",
+  "updated_at": "2026-12-22T23:07:29Z",
   "matches": [
     {
       "prediction_id": "p1Dy4e4ff0s-p28",
@@ -121,20 +121,20 @@
       "active": true,
       "end_date": "2028-11-08T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.2885,
-        "No": 0.7115
+        "Yes": 0.292,
+        "No": 0.708
       },
       "hosts_answer": "no",
       "polarity": "same",
       "implied_probability": 0.35,
-      "market_yes_probability": 0.2885,
-      "divergence_points": 6.15,
+      "market_yes_probability": 0.292,
+      "divergence_points": 5.8,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "high",
       "match_rationale": "The candidate question is whether Vance will be the 2028 GOP presidential nominee, and that is exactly what market 561974 asks. The nomination decides both, so the market's November 2028 end date fits the 2028 nomination-cycle deadline.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "6czo-C3FU7I-p11",
@@ -161,7 +161,7 @@
       "match_confidence": "high",
       "match_rationale": "The market asks the same question, whether France declares a state of emergency by December 31, 2026, and it ends at that deadline. A Yes on the market means the hosts' question comes true.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "6czo-C3FU7I-p12",
@@ -242,7 +242,7 @@
       "match_confidence": "high",
       "match_rationale": "Market 4662700 asks whether CoreWeave will announce bankruptcy by December 31, 2028, which is the same event and deadline as the candidate question. Its Yes means the candidate question comes true.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "_b3LfMflIGs-p05",
@@ -269,7 +269,7 @@
       "match_confidence": "high",
       "match_rationale": "Market 4662699 asks the same question as the hosts: whether CoreWeave goes bankrupt by December 31, 2027, with the same deadline. A Yes on the market means CoreWeave went bankrupt, so polarity is \"same\" (the hosts predicted no).",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "_b3LfMflIGs-p15",
@@ -337,20 +337,20 @@
       "active": true,
       "end_date": "2027-04-19T03:59:00Z",
       "outcome_prices": {
-        "Yes": 0.4775,
-        "No": 0.5225
+        "Yes": 0.4695,
+        "No": 0.5305
       },
       "hosts_answer": "yes",
       "polarity": "same",
       "implied_probability": 0.43,
-      "market_yes_probability": 0.4775,
-      "divergence_points": 4.75,
+      "market_yes_probability": 0.4695,
+      "divergence_points": 3.95,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "high",
       "match_rationale": "Market 679018 asks the same question, whether Marine Le Pen wins the 2027 French presidential election, and its end date lines up with the April 2027 timeframe. Its price of 0.453 is close to the 43% the hosts cited.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "TBLHdXABwAg-p20",
@@ -499,20 +499,20 @@
       "active": true,
       "end_date": "2028-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.2225,
-        "No": 0.7775
+        "Yes": 0.2,
+        "No": 0.8
       },
       "hosts_answer": "yes",
       "polarity": "inverse",
       "implied_probability": null,
-      "market_yes_probability": 0.7775,
+      "market_yes_probability": 0.8,
       "divergence_points": null,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "Market 1345235 asks whether OpenAI will NOT IPO by Dec 31, 2027, which is the negation of the hosts' 2027 IPO prediction. The only gap is an IPO before 2027, which the market prices at about 1.7%.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "cvP_1jmnkmM-p19",
@@ -526,20 +526,20 @@
       "active": true,
       "end_date": "2027-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.0135,
-        "No": 0.9865
+        "Yes": 0.005,
+        "No": 0.995
       },
       "hosts_answer": "yes",
       "polarity": "same",
       "implied_probability": 0.35,
-      "market_yes_probability": 0.0135,
-      "divergence_points": 33.65,
+      "market_yes_probability": 0.005,
+      "divergence_points": 34.5,
       "flagged_divergence": true,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "Market 6 asks whether the next Gemini Pro model, Google's frontier line, is released by Dec 31, 2026, the same deadline as the hosts' question. It's medium confidence because 'frontier model' is broader than Gemini Pro and the market doesn't cover the agent-product part of the claim.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "cvP_1jmnkmM-p25",
@@ -580,20 +580,20 @@
       "active": true,
       "end_date": "2028-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.2225,
-        "No": 0.7775
+        "Yes": 0.2,
+        "No": 0.8
       },
       "hosts_answer": "yes",
       "polarity": "inverse",
       "implied_probability": 0.6,
-      "market_yes_probability": 0.7775,
-      "divergence_points": 17.75,
+      "market_yes_probability": 0.8,
+      "divergence_points": 20.0,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "The candidate question asks whether OpenAI will IPO by the end of 2027, and the market asks whether OpenAI will not IPO by Dec 31, 2027, so it is the exact negation with the same deadline. The prediction's 2027-09-04 date is close to that horizon.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "DvFe9bR2eHA-p15",
@@ -620,7 +620,7 @@
       "match_confidence": "high",
       "match_rationale": "Market 676842 asks whether the U.S. enacts an AI safety bill before 2027, which is the same question as a federal AI safety bill being signed into law by Dec 31, 2026. Its Yes price of 0.105 is in line with the 11% the hosts cited.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "DvFe9bR2eHA-p05",
@@ -634,20 +634,20 @@
       "active": true,
       "end_date": "2027-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.7385,
-        "No": 0.2615
+        "Yes": 0.7275,
+        "No": 0.2725
       },
       "hosts_answer": "no",
       "polarity": "same",
       "implied_probability": 0.2,
-      "market_yes_probability": 0.7385,
-      "divergence_points": 53.85,
+      "market_yes_probability": 0.7275,
+      "divergence_points": 52.75,
       "flagged_divergence": true,
       "resolution_outcome": null,
       "match_confidence": "high",
       "match_rationale": "This market is the OpenAI outcome in the 'Which company has best AI model end of 2026?' event, and it ends 2026-12-31. That matches the prediction's subject, the resolution source it cites, and its deadline.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "1u5dMAKl_ks-p02",
@@ -661,20 +661,20 @@
       "active": true,
       "end_date": "2027-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.0095,
-        "No": 0.9905
+        "Yes": 0.0115,
+        "No": 0.9885
       },
       "hosts_answer": "yes",
       "polarity": "same",
       "implied_probability": 0.79,
-      "market_yes_probability": 0.0095,
-      "divergence_points": 78.05,
+      "market_yes_probability": 0.0115,
+      "divergence_points": 77.85,
       "flagged_divergence": true,
       "resolution_outcome": null,
       "match_confidence": "high",
       "match_rationale": "Market 676739 asks whether NVIDIA will be the world's largest company by market cap on December 31, 2026. That is the same subject, metric and year-end deadline as the prediction. The 79% the hosts cited doesn't match the market's current 15.5% Yes price, but that gap doesn't change which question it is.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "1u5dMAKl_ks-p20",
@@ -688,20 +688,20 @@
       "active": true,
       "end_date": "2027-01-01T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.036,
-        "No": 0.964
+        "Yes": 0.057,
+        "No": 0.943
       },
       "hosts_answer": "no",
       "polarity": "same",
       "implied_probability": 0.21,
-      "market_yes_probability": 0.036,
-      "divergence_points": 17.4,
+      "market_yes_probability": 0.057,
+      "divergence_points": 15.3,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "Market 2264328 asks the same question, whether Russia and Ukraine reach a ceasefire by December 31, 2026, and it ends on that date. Confidence is only medium because the candidate list conflicts: a similar market (567687) is listed as already resolved Yes, and the agreement-only variant (2243897) is also open.",
       "matched_at": "2026-11-10T19:38:31Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "Uv2w4VTU-iQ-p14",
@@ -769,20 +769,20 @@
       "active": true,
       "end_date": "2028-11-08T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.275,
-        "No": 0.725
+        "Yes": 0.255,
+        "No": 0.745
       },
       "hosts_answer": "yes",
       "polarity": "inverse",
       "implied_probability": 0.8,
-      "market_yes_probability": 0.725,
-      "divergence_points": 7.5,
+      "market_yes_probability": 0.745,
+      "divergence_points": 5.5,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "This market asks whether Vance will NOT announce a run for the 2028 Republican nomination. That is the opposite of the hosts' claim that he will declare. It ends on 2028-11-08, which matches the hosts' deadline, though the phrase \"before 2028\" in the wording adds slight uncertainty.",
       "matched_at": "2026-11-17T20:56:16Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "G5w7EyF-aFQ-p10",
@@ -836,7 +836,7 @@
       "match_confidence": "medium",
       "match_rationale": "Both ask whether Bitcoin's cryptography will be publicly broken by the end of 2027, and the deadlines line up. Confidence is medium because the market counts only a quantum break, while the hosts' wording is broader and also covers network hacks.",
       "matched_at": "2026-12-05T08:04:17Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "2v8b062QzTI-p05",
@@ -863,7 +863,7 @@
       "match_confidence": "medium",
       "match_rationale": "The hosts expect the Fed to cut rates by about November 2027. The market \"no Fed rate cuts in 2027\" is the closest match, though it runs to the end of 2027 instead of November, so the hosts' yes corresponds to the market's No.",
       "matched_at": "2026-12-11T15:07:04Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "6wnC6cTiHW0-p16",
@@ -890,7 +890,7 @@
       "match_confidence": "medium",
       "match_rationale": "Market 3407418 asks whether the US enters a recession by the end of 2027, the same deadline as the prediction. The market's \"by end of 2027\" wording could also count a recession that starts before 2027, which is a small difference from \"in 2027\".",
       "matched_at": "2026-12-12T09:49:48Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "6wnC6cTiHW0-p24",
@@ -904,20 +904,20 @@
       "active": true,
       "end_date": "2027-01-11T04:59:00Z",
       "outcome_prices": {
-        "Yes": 0.885,
-        "No": 0.115
+        "Yes": 0.575,
+        "No": 0.425
       },
       "hosts_answer": "yes",
       "polarity": "inverse",
       "implied_probability": 0.35,
-      "market_yes_probability": 0.11499999999999999,
-      "divergence_points": 23.5,
+      "market_yes_probability": 0.42500000000000004,
+      "divergence_points": 7.5,
       "flagged_divergence": false,
       "resolution_outcome": null,
       "match_confidence": "medium",
       "match_rationale": "The market asks whether China will again delay its rare earth export controls by January 10, 2027, which is the date the Busan deferral expires. If China does not delay, the restrictions come back, which is what the hosts predicted, so their Yes maps to the market's No.",
       "matched_at": "2026-12-19T12:08:18Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     },
     {
       "prediction_id": "6wnC6cTiHW0-p18",
@@ -944,7 +944,7 @@
       "match_confidence": "medium",
       "match_rationale": "This market asks whether the Fed's upper bound will reach 5.0% or higher during 2027, which matches the hosts' 5% threshold and end-2027 deadline. Confidence is medium for two reasons: the market uses the target upper bound, while the resolution criteria name the effective rate, which sits a little lower. The market also does not cover the hosts' mortgage-rate condition.",
       "matched_at": "2026-12-19T12:08:18Z",
-      "last_checked_at": "2026-12-22T14:00:40Z"
+      "last_checked_at": "2026-12-22T23:07:29Z"
     }
   ],
   "unmatched": [
@@ -1855,8 +1855,8 @@
       "question": "Will Congress send a federal AI regulation bill to President Trump before June 21, 2027?",
       "hosts_answer": "yes",
       "implied_probability": 0.65,
-      "attempts": 1,
-      "last_attempt_at": "2026-12-12T09:49:48Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-22T23:07:29Z",
       "seen_market_ids": [
         "544106",
         "6703818",
@@ -1869,14 +1869,24 @@
         "559023",
         "559024",
         "559025",
-        "559026"
+        "559026",
+        "7987134",
+        "7987138",
+        "7987141",
+        "7987144",
+        "7987148",
+        "4660278",
+        "2160164",
+        "2698575",
+        "670370",
+        "1012689"
       ],
       "search_keywords": [
         "federal AI legislation",
         "AI regulation bill Congress",
         "Trump sign AI bill"
       ],
-      "last_judge_rationale": "None of the markets asks whether Congress will send a federal AI regulation bill to the president by June 2027. The Senate-only AI release bill market and the general Trump bill-signing markets ask different questions."
+      "last_judge_rationale": "None of the markets asks whether Congress will send an AI regulation bill to the president by June 2027. The comprehensive-framework market needs the bill to become law and has a different horizon. The Senate model-block market covers only one chamber and a narrower bill, and the chip export markets are about a different bill."
     },
     {
       "prediction_id": "6wnC6cTiHW0-p06",
