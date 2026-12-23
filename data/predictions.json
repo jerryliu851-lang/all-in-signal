@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "updated_at": "2026-12-22T23:08:07Z",
+  "updated_at": "2026-12-23T06:01:30Z",
   "count": 355,
   "predictions": [
     {
@@ -1220,8 +1220,8 @@
       "episode_published_at": "2026-12-12",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=6wnC6cTiHW0&t=4092s",
       "polymarket_question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
-      "polymarket_yes_probability": 0.255,
-      "polymarket_divergence_points": 39.5,
+      "polymarket_yes_probability": 0.25,
+      "polymarket_divergence_points": 40.0,
       "timeframe_passed": false
     },
     {
@@ -1442,8 +1442,8 @@
       "episode_published_at": "2026-12-12",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=6wnC6cTiHW0&t=4776s",
       "polymarket_question": "Will China delay rare earth export controls by January 10?",
-      "polymarket_yes_probability": 0.42500000000000004,
-      "polymarket_divergence_points": 7.5,
+      "polymarket_yes_probability": 0.29500000000000004,
+      "polymarket_divergence_points": 5.5,
       "timeframe_passed": false
     },
     {
@@ -3699,7 +3699,7 @@
       "episode_published_at": "2026-11-07",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=2v8b062QzTI&t=1690s",
       "polymarket_question": "Will no Fed rate cuts happen in 2027?",
-      "polymarket_yes_probability": 0.43500000000000005,
+      "polymarket_yes_probability": 0.44499999999999995,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -5919,8 +5919,8 @@
       "episode_published_at": "2026-10-30",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=p1Dy4e4ff0s&t=4905s",
       "polymarket_question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "polymarket_yes_probability": 0.292,
-      "polymarket_divergence_points": 5.8,
+      "polymarket_yes_probability": 0.2915,
+      "polymarket_divergence_points": 5.85,
       "timeframe_passed": false
     },
     {
@@ -7140,8 +7140,8 @@
       "episode_published_at": "2026-10-17",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=_b3LfMflIGs&t=1099s",
       "polymarket_question": "Will CoreWeave announce bankruptcy by December 31, 2028?",
-      "polymarket_yes_probability": 0.29,
-      "polymarket_divergence_points": 19.0,
+      "polymarket_yes_probability": 0.285,
+      "polymarket_divergence_points": 18.5,
       "timeframe_passed": false
     },
     {
@@ -8213,8 +8213,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=3811s",
       "polymarket_question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "polymarket_yes_probability": 0.4695,
-      "polymarket_divergence_points": 3.95,
+      "polymarket_yes_probability": 0.4705,
+      "polymarket_divergence_points": 4.05,
       "timeframe_passed": false
     },
     {
@@ -8287,8 +8287,8 @@
       "episode_published_at": "2026-10-10",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=TBLHdXABwAg&t=4140s",
       "polymarket_question": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
-      "polymarket_yes_probability": 0.745,
-      "polymarket_divergence_points": 5.5,
+      "polymarket_yes_probability": 0.725,
+      "polymarket_divergence_points": 7.5,
       "timeframe_passed": false
     },
     {
@@ -9915,7 +9915,7 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=1754s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.8,
+      "polymarket_yes_probability": 0.8009999999999999,
       "polymarket_divergence_points": null,
       "timeframe_passed": false
     },
@@ -10396,8 +10396,8 @@
       "episode_published_at": "2026-09-26",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=cvP_1jmnkmM&t=4244s",
       "polymarket_question": "Will the next Google Gemini Pro model be released by December 31, 2026?",
-      "polymarket_yes_probability": 0.005,
-      "polymarket_divergence_points": 34.5,
+      "polymarket_yes_probability": 0.0035,
+      "polymarket_divergence_points": 34.65,
       "timeframe_passed": false
     },
     {
@@ -11358,8 +11358,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=417s",
       "polymarket_question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "polymarket_yes_probability": 0.7275,
-      "polymarket_divergence_points": 52.75,
+      "polymarket_yes_probability": 0.7065,
+      "polymarket_divergence_points": 50.65,
       "timeframe_passed": false
     },
     {
@@ -11543,8 +11543,8 @@
       "episode_published_at": "2026-09-04",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=DvFe9bR2eHA&t=959s",
       "polymarket_question": "Will OpenAI not IPO by December 31, 2027?",
-      "polymarket_yes_probability": 0.8,
-      "polymarket_divergence_points": 20.0,
+      "polymarket_yes_probability": 0.8009999999999999,
+      "polymarket_divergence_points": 20.1,
       "timeframe_passed": false
     },
     {
@@ -12320,8 +12320,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=634s",
       "polymarket_question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "polymarket_yes_probability": 0.0115,
-      "polymarket_divergence_points": 77.85,
+      "polymarket_yes_probability": 0.0075,
+      "polymarket_divergence_points": 78.25,
       "timeframe_passed": false
     },
     {
@@ -12986,8 +12986,8 @@
       "episode_published_at": "2026-08-29",
       "youtube_timestamp_url": "https://www.youtube.com/watch?v=1u5dMAKl_ks&t=4509s",
       "polymarket_question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "polymarket_yes_probability": 0.057,
-      "polymarket_divergence_points": 15.3,
+      "polymarket_yes_probability": 0.0435,
+      "polymarket_divergence_points": 16.65,
       "timeframe_passed": false
     },
     {
