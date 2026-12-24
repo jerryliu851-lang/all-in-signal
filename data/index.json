@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:56:41Z",
+  "updated_at": "2026-12-24T06:05:19Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -921,6 +921,13 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-23T22:56:41Z"
+    },
+    "22RCfIWi4-Y": {
+      "video_id": "22RCfIWi4-Y",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-24T06:05:19Z"
     }
   }
 }
