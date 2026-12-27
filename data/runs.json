@@ -962,5 +962,26 @@
       "matched:0",
       "unmatched:1"
     ]
+  },
+  {
+    "started_at": "2026-12-27T13:17:46Z",
+    "finished_at": "2026-12-27T13:18:35Z",
+    "command": "match",
+    "new_episodes": [],
+    "analyzed": [],
+    "usage": {
+      "input_tokens": 2,
+      "output_tokens": 403,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2879,
+      "thinking_tokens": 146,
+      "cost_usd_equivalent": 0.0311,
+      "duration_ms": 3730,
+      "calls": 1
+    },
+    "notes": [
+      "matched:1",
+      "unmatched:0"
+    ]
   }
 ]
