@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:05:19Z",
+  "updated_at": "2026-12-29T19:58:12Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -928,6 +928,20 @@
       "duration_seconds": null,
       "reason": "duration_unknown",
       "seen_at": "2026-12-24T06:05:19Z"
+    },
+    "9YXjJXn0hYs": {
+      "video_id": "9YXjJXn0hYs",
+      "title": "Hugging Face CEO: AI Companies Are Not Being Honest About Cyberattacks",
+      "duration_seconds": 95,
+      "reason": "duration_95s_below_2700s_floor",
+      "seen_at": "2026-12-29T19:58:08Z"
+    },
+    "OIAnJF1IrNU": {
+      "video_id": "OIAnJF1IrNU",
+      "title": "Hugging Face CEO: AI Companies Are Virtue Signaling About AI Safety",
+      "duration_seconds": 71,
+      "reason": "duration_71s_below_2700s_floor",
+      "seen_at": "2026-12-29T19:58:12Z"
     }
   }
 }

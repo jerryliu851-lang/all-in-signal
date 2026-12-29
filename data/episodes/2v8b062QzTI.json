@@ -652,11 +652,11 @@
       "attribution_evidence_verified": "verified",
       "id": "2v8b062QzTI-p15",
       "episode_id": "2v8b062QzTI",
-      "status": "pending",
-      "resolution_source": null,
-      "resolution_note": null,
-      "resolved_at": null,
-      "polymarket_market_id": null,
+      "status": "resolved_correct",
+      "resolution_source": "polymarket",
+      "resolution_note": "Polymarket 'Anthropic IPO before 2027?' resolved Yes",
+      "resolved_at": "2026-12-29T19:58:12Z",
+      "polymarket_market_id": "676792",
       "quote_verified": "verified"
     },
     {
