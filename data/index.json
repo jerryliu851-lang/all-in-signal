@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:38:35Z",
+  "updated_at": "2026-12-31T19:51:34Z",
   "episodes": {
     "2v8b062QzTI": {
       "video_id": "2v8b062QzTI",
@@ -958,6 +958,20 @@
       "duration_seconds": 71,
       "reason": "duration_71s_below_2700s_floor",
       "seen_at": "2026-12-29T19:58:12Z"
+    },
+    "PhKNNTECHdI": {
+      "video_id": "PhKNNTECHdI",
+      "title": "Chamath: AI Just Put a Shot Clock on Every Line of Software Ever Written",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-31T19:51:33Z"
+    },
+    "4YrpqKQndqY": {
+      "video_id": "4YrpqKQndqY",
+      "title": "David Friedberg: AI Is Uncovering Widespread Fraud in Science and Academia",
+      "duration_seconds": null,
+      "reason": "duration_unknown",
+      "seen_at": "2026-12-31T19:51:34Z"
     }
   }
 }
