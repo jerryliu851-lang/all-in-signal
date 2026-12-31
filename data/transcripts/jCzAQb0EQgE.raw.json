@@ -1,0 +1,4711 @@
+{
+  "video_id": "jCzAQb0EQgE",
+  "source": "podcast-whisper:small.en",
+  "snippets": [
+    {
+      "text": "The awards thing is over. It was funny the first two years we did it. COVID, ha ha, look how cute we are.",
+      "start": 0.0,
+      "duration": 5.52
+    },
+    {
+      "text": "Now it's become f***ing ridiculous. And you can bleep that out. It's f***ing ridiculous.",
+      "start": 5.52,
+      "duration": 3.92
+    },
+    {
+      "text": "We should not be doing awards. We should not do this s*** anymore. There's nothing to award this year",
+      "start": 9.44,
+      "duration": 4.4
+    },
+    {
+      "text": "anyway. It was all a s*** show. And at the end of the day, everyone's going to give the same f***ing",
+      "start": 13.84,
+      "duration": 4.16
+    },
+    {
+      "text": "awards to the same people. You know, number one CEO, Dario Jensen, uh, yeah, yeah. It's the same",
+      "start": 18.0,
+      "duration": 5.359999999999999
+    },
+    {
+      "text": "s*** that every other podcast is spewing, except lower quality with less preparation and more hosts",
+      "start": 23.36,
+      "duration": 5.199999999999999
+    },
+    {
+      "text": "that actually don't give a f*** about being here. So go ahead, take this. This is your f***ing award.",
+      "start": 28.56,
+      "duration": 4.879999999999999
+    },
+    {
+      "text": "The award is to the three besties for putting on the worst episode of the year. Gentlemen, enjoy it.",
+      "start": 33.44,
+      "duration": 5.920000000000002
+    },
+    {
+      "text": "I'm f***ing out. How much money did you win last week? F*** up tomorrow. Oh, now we know what this",
+      "start": 39.36,
+      "duration": 7.439999999999998
+    },
+    {
+      "text": "is about. Sacks, remember how we used to call it Diego? How much was it Diego? It was like 230.",
+      "start": 46.8,
+      "duration": 5.68
+    },
+    {
+      "text": "I think it was 230. We now have a Friedberg. Friedberg is a smooth 100k. Smooth. You don't",
+      "start": 52.48,
+      "duration": 8.160000000000004
+    },
+    {
+      "text": "want to lose a Friedberg and a half. There are wild coyotes where we were. He's like, f*** it.",
+      "start": 60.64,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "I don't care. He just marched out at 1230. He walked in a blizzard. He refused to take a ride.",
+      "start": 65.76,
+      "duration": 6.799999999999997
+    },
+    {
+      "text": "He was ready to wrestle a coyote. I'm not going in any of your cars. He rage quit into a blizzard",
+      "start": 72.56,
+      "duration": 7.1200000000000045
+    },
+    {
+      "text": "with coyotes. Packs of wild coyotes. He walked out the door. He's like, no, Friedberg,",
+      "start": 79.68,
+      "duration": 5.679999999999993
+    },
+    {
+      "text": "it's dangerous out there. Fast fight and getting bit by a coyote would be better than hanging out",
+      "start": 85.36,
+      "duration": 3.3599999999999994
+    },
+    {
+      "text": "with you. All right, everybody. Welcome back. It's the holiday. And everybody, everybody on",
+      "start": 88.72,
+      "duration": 24.769999999999996
+    },
+    {
+      "text": "the crew, especially Friedberg, was so excited for the seventh annual Bestie Awards. That's",
+      "start": 113.49,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "right. Today, we will do the seventh annual Bestie Awards. We'll also talk about the situation in",
+      "start": 118.61,
+      "duration": 6.480000000000004
+    },
+    {
+      "text": "Cuba with me again. Of course, Chamath Palihapitiya, David Sacks, and David Friedberg,",
+      "start": 125.09,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "your core four are with you. Sacks is really in the holiday spirit here.",
+      "start": 130.29,
+      "duration": 4.400000000000006
+    },
+    {
+      "text": "Right. Just flipping through backgrounds.",
+      "start": 135.25,
+      "duration": 1.5200000000000102
+    },
+    {
+      "text": "There we go. I got to get the right one. Right now, I count four maple syrups.",
+      "start": 136.77,
+      "duration": 4.319999999999993
+    },
+    {
+      "text": "You know what? I didn't even do anything to create it. It's just a default in Zoom.",
+      "start": 141.65,
+      "duration": 4.960000000000008
+    },
+    {
+      "text": "Oh, this is a default AI slop in Zoom? Congrats to the AI team over at the end.",
+      "start": 146.61,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "It's a lot of maple syrup.",
+      "start": 150.37,
+      "duration": 1.8400000000000034
+    },
+    {
+      "text": "It's a lot of maple's Etch-a-scatch. What's going on in here?",
+      "start": 152.45,
+      "duration": 3.200000000000017
+    },
+    {
+      "text": "We're happy to be here. And we've been having a great time on our holiday break. We hope you're",
+      "start": 156.69,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "all having a great holiday break. And I guess we'll start with the little news. The US has",
+      "start": 161.81,
+      "duration": 7.039999999999992
+    },
+    {
+      "text": "done a strike on Cuba. As predicted, on Monday, the US hit four warehouses at a Havana shipyard",
+      "start": 168.85,
+      "duration": 7.1200000000000045
+    },
+    {
+      "text": "using F-35s, according to CBS News. No deaths reported so far. One person injured. Trump said",
+      "start": 175.97,
+      "duration": 6.960000000000008
+    },
+    {
+      "text": "the site was building attack drones and was a, quote, direct threat to our homeland since Cuba",
+      "start": 182.93,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "is only 250 miles from Miami. He said this was phase one. We're not finished. He also threatened",
+      "start": 188.37,
+      "duration": 6.47999999999999
+    },
+    {
+      "text": "an overwhelming attack if Cuba retaliates. I don't know if they have any weapons in Cuba",
+      "start": 194.85,
+      "duration": 5.680000000000007
+    },
+    {
+      "text": "at this point. Anonymous government officials have called it a warning shot. Cuba's president",
+      "start": 200.53,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "denied every building or acquiring attack drones, cuba-cut diplomatic ties and ordered the US",
+      "start": 205.09,
+      "duration": 6.8799999999999955
+    },
+    {
+      "text": "diplomats to leave. No word on how that affects Gitmo or base in Cuba. Trump mentioned the Monroe",
+      "start": 211.97,
+      "duration": 8.319999999999993
+    },
+    {
+      "text": "document by name in his address. People have started calling Trump's version the Don Roe",
+      "start": 220.29,
+      "duration": 6.560000000000002
+    },
+    {
+      "text": "doctrine. Main goal, shore up dominance over the Western Hemisphere, block out adversaries",
+      "start": 226.85,
+      "duration": 5.039999999999992
+    },
+    {
+      "text": "like China and Russia from having any influence in our hemisphere. Obviously, Venezuela was part",
+      "start": 231.97,
+      "duration": 5.280000000000001
+    },
+    {
+      "text": "of this Don Roe doctrine. He's pressuring Denmark for a Greenland deal. Obviously, we talked about",
+      "start": 237.25,
+      "duration": 8.560000000000002
+    },
+    {
+      "text": "that in previous episodes and the strikes on Cuba. I guess before we get to the awards,",
+      "start": 245.81,
+      "duration": 6.0
+    },
+    {
+      "text": "Sacks, any thoughts here on our military action in Cuba?",
+      "start": 251.81,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "I mean, you've just about covered it with your 15 minute intro. I mean, what's left to comment on?",
+      "start": 257.25,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "I mean, we don't have much information.",
+      "start": 262.45,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "You really picked over every detail there.",
+      "start": 266.93,
+      "duration": 2.6399999999999864
+    },
+    {
+      "text": "I guess the carcass of the duck. Here's the carcass.",
+      "start": 269.57,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "Here's the bone from the bone in rib.",
+      "start": 278.93,
+      "duration": 1.599999999999966
+    },
+    {
+      "text": "If you all didn't go to Yahoo News today, keep bringing your job to new levels. It's unbelievable.",
+      "start": 280.53,
+      "duration": 4.880000000000052
+    },
+    {
+      "text": "Absolutely. Hey, that's how we became the number one podcast in the world. But in all seriousness,",
+      "start": 285.41,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "Sacks is a necessary, are they a threat? Or does this have something to do with the",
+      "start": 290.61,
+      "duration": 5.199999999999989
+    },
+    {
+      "text": "conspiracy corner, Rubio? I don't know. Tell me what you think.",
+      "start": 295.81,
+      "duration": 4.319999999999993
+    },
+    {
+      "text": "I don't think we know enough yet. I mean, this just happened. So, I mean, we don't know",
+      "start": 300.13,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "if it's an opening salvo and something larger. We don't know if it's a negotiating tactic.",
+      "start": 305.01,
+      "duration": 6.079999999999984
+    },
+    {
+      "text": "We don't know if it's a one and done. We don't know yet. We'll see.",
+      "start": 311.81,
+      "duration": 3.2799999999999727
+    },
+    {
+      "text": "We'll see. Okay. Friedberg, of course, I'm sure you were deep investigating this and using all",
+      "start": 315.09,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "your sources on the ground in Havana. What do you got for us? I know you have a deep knowledge",
+      "start": 321.33,
+      "duration": 7.1200000000000045
+    },
+    {
+      "text": "of this from the Godfather. I also read Yahoo News and I got the news as well. So,",
+      "start": 328.45,
+      "duration": 4.079999999999984
+    },
+    {
+      "text": "I appreciate you recapping it for me. Absolutely. Here we go, folks. Chamath,",
+      "start": 332.53,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "your thoughts on Trump's, I don't know, Third or Fourth War?",
+      "start": 336.21,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "You've already said it. You've said it now two times.",
+      "start": 340.69,
+      "duration": 2.480000000000018
+    },
+    {
+      "text": "And there's no room for an opinion. So, let's go to the next topic.",
+      "start": 344.93,
+      "duration": 3.2799999999999727
+    },
+    {
+      "text": "Hey, everybody. There you have it. Welcome to the",
+      "start": 349.17,
+      "duration": 2.4799999999999613
+    },
+    {
+      "text": "True Holiday episode of the All In Podcast. We'll see you next time. Bye-bye.",
+      "start": 351.65,
+      "duration": 4.080000000000041
+    },
+    {
+      "text": "All right. Well, let's go on to the best of wars.",
+      "start": 356.61,
+      "duration": 1.0399999999999636
+    },
+    {
+      "text": "Jason, what motivates you to say Trump's Third or Fourth War? Because you don't know what was",
+      "start": 357.65,
+      "duration": 5.439999999999998
+    },
+    {
+      "text": "really going on here, right? What military action, I guess. Yeah, I agree. We're in pure speculation",
+      "start": 363.09,
+      "duration": 7.600000000000023
+    },
+    {
+      "text": "mode. It's a breaking news story, obviously, here at the time of our recording. Nobody has",
+      "start": 370.69,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "any opinion on it. So, I guess we will move on and go right to our bestie.",
+      "start": 375.57,
+      "duration": 6.079999999999984
+    },
+    {
+      "text": "Here's a statistic for you, J-Cal. When Obama was president, he ordered strikes on seven",
+      "start": 382.21,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "different countries. Trump has ordered strikes on eight countries at this point. So, you can...",
+      "start": 387.17,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "Yeah. Not the UC being the world's police. Yeah.",
+      "start": 392.93,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "And the data book. Yeah. Okay. They have folks.",
+      "start": 395.81,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "All right. We're at the dock. Great film. Business winner. Let's get you.",
+      "start": 398.93,
+      "duration": 5.0400000000000205
+    },
+    {
+      "text": "If you have a comment, make your phone call. I don't have any comment. What am I saying?",
+      "start": 405.73,
+      "duration": 3.1999999999999886
+    },
+    {
+      "text": "It's a great film. It's a great film. So, J-Cal, let me just understand. Your communist",
+      "start": 408.93,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "media is saying, let me just make sure I get it, that Trump is...",
+      "start": 414.13,
+      "duration": 3.680000000000007
+    },
+    {
+      "text": "My communist media? Yeah, Trump... Well, I mean, you're part of it. So, Trump is dodging.",
+      "start": 417.81,
+      "duration": 4.0
+    },
+    {
+      "text": "Well, what part of the media? Let me just make sure I get it.",
+      "start": 421.81,
+      "duration": 2.240000000000009
+    },
+    {
+      "text": "Trump is dodging... I've been fighting with the New York Times the whole way.",
+      "start": 424.05,
+      "duration": 2.319999999999993
+    },
+    {
+      "text": "Trump is dodging Epstein file release information by starting a war.",
+      "start": 426.37,
+      "duration": 3.920000000000016
+    },
+    {
+      "text": "You said that. You said that. I've been...",
+      "start": 430.29,
+      "duration": 2.079999999999984
+    },
+    {
+      "text": "You implied it. That's why I'm trying to get clarification from you.",
+      "start": 432.37,
+      "duration": 1.6800000000000068
+    },
+    {
+      "text": "I'm not implying anything. I imply anything. You.",
+      "start": 434.05,
+      "duration": 3.1200000000000045
+    },
+    {
+      "text": "Okay. You had their idea.",
+      "start": 437.17,
+      "duration": 0.9599999999999795
+    },
+    {
+      "text": "I'm not defending anyone either. I just want to actually understand what your statement is.",
+      "start": 438.13,
+      "duration": 2.8000000000000114
+    },
+    {
+      "text": "I don't really... No, I mean, the only inside I have on this is,",
+      "start": 440.93,
+      "duration": 2.8799999999999955
+    },
+    {
+      "text": "I wonder why now and why are we not doing some crazy diplomacy? I think we could flip Cuba at",
+      "start": 445.57,
+      "duration": 6.0
+    },
+    {
+      "text": "this point. Trump's got a great relationship with Xi Jinping. We just had a big state dinner with",
+      "start": 451.57,
+      "duration": 5.840000000000032
+    },
+    {
+      "text": "him. He made a visit to China. So, he's got a great relationship there. He was the first person",
+      "start": 457.41,
+      "duration": 4.560000000000002
+    },
+    {
+      "text": "to go into the DMZ in North Korea. Great relationship with Kim Jong-un. He went to Alaska",
+      "start": 461.97,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "and went to Russia. Wait, he didn't go to Russia. He went to Alaska and just met with the trilateral",
+      "start": 467.01,
+      "duration": 6.0
+    },
+    {
+      "text": "with Putin. Like, why are we not hanging with the... He should have the cachros over. Do a",
+      "start": 473.01,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "state dinner for the cachros. Let's get some cigars. They got great coffee. We should be",
+      "start": 477.97,
+      "duration": 4.9599999999999795
+    },
+    {
+      "text": "putting a Trump Hotel in Havana. There's a lot of opportunity here. That's a lot of coastline.",
+      "start": 482.93,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "He loves coastline. I think we should do a deal. He's the art of the deal. Let's do",
+      "start": 487.81,
+      "duration": 4.71999999999997
+    },
+    {
+      "text": "a deal with the cachros. That's it. That's what I think. You asked me. I think we should do a deal.",
+      "start": 492.53,
+      "duration": 5.760000000000048
+    },
+    {
+      "text": "So, let's go around the horn here to give an award for the biggest winner in business in",
+      "start": 498.29,
+      "duration": 4.239999999999952
+    },
+    {
+      "text": "2026. Who would it be? Sacks, who do you got? I'm curious who's your biggest winner.",
+      "start": 502.53,
+      "duration": 5.28000000000003
+    },
+    {
+      "text": "I got a couple of ideas here, but I wonder who your biggest winner is in business.",
+      "start": 507.81,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "The biggest winner in business, I'm saying God Emperor Dario.",
+      "start": 511.33,
+      "duration": 4.160000000000025
+    },
+    {
+      "text": "God Emperor Dario.",
+      "start": 515.49,
+      "duration": 1.5199999999999818
+    },
+    {
+      "text": "His regulatory capture strategy has been executed to perfection. He's run",
+      "start": 517.01,
+      "duration": 4.560000000000059
+    },
+    {
+      "text": "PsyOps to scare everyone. He's sown FUD through a compliant and often paid for media.",
+      "start": 521.57,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "And he's basically bought all the politicians in Washington to do his bidding.",
+      "start": 527.09,
+      "duration": 5.67999999999995
+    },
+    {
+      "text": "He's played the whole AI safety movement for fools, as a lot of them have started to wake up.",
+      "start": 532.77,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "But beyond all of that, actually, the company has executed very well, had a massive IPO,",
+      "start": 538.13,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "the biggest ever. You can't take away anything from their business execution,",
+      "start": 542.53,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "which has been legitimately great. I predicted seven months ago that they're on their way to",
+      "start": 546.45,
+      "duration": 6.0
+    },
+    {
+      "text": "creating the most powerful monopoly of all time, Frontier Intelligence Monopoly. And they do seem",
+      "start": 552.45,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "to be on that track, which is why I think ultimately the government needs to push back",
+      "start": 557.49,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "on them, not be so compliant. But that's the story for next year. You got to say that for",
+      "start": 562.29,
+      "duration": 4.639999999999986
+    },
+    {
+      "text": "2026, Dario and anthropic had a huge year. Yeah, I also went Dario and anthropic David",
+      "start": 566.93,
+      "duration": 8.160000000000082
+    },
+    {
+      "text": "Friedberg and just incredible revenue run rate, $80 billion run rate as of October 31st,",
+      "start": 575.09,
+      "duration": 6.8799999999999955
+    },
+    {
+      "text": "$200 billion in cash. Company's only five years old. This is one of the most amazing businesses",
+      "start": 582.53,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "ever built. And we'll see if it's durable and sustainable. Friedberg, who did you have as your",
+      "start": 589.49,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "best business? Oh, let me think. Oh, biggest winner in business. Yes, Friedberg.",
+      "start": 595.01,
+      "duration": 6.080000000000041
+    },
+    {
+      "text": "Business ever in history, fastest growth ever, greatest revenue acceleration ever,",
+      "start": 601.09,
+      "duration": 3.67999999999995
+    },
+    {
+      "text": "biggest IP over. I wonder, I wonder who it would be. I also went with anthropic. All right.",
+      "start": 604.77,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "So pissed off, man. I'll give you a non-anthropic answer. Oh, good. Okay. Oh, here we go.",
+      "start": 611.57,
+      "duration": 4.959999999999923
+    },
+    {
+      "text": "Okay, I think the biggest winner in business was the emergent memory chip oligopoly. So SK Hyenix,",
+      "start": 617.65,
+      "duration": 7.600000000000023
+    },
+    {
+      "text": "Samsung, and Micron. That's pretty good. Okay, pretty good. When you look at absolute",
+      "start": 625.25,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "shareholder returns, they're outrageous. They exceed the total market cap creation of",
+      "start": 630.21,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "anthropic. So there's one. It turns out that they win when anybody uses AI because it just requires",
+      "start": 636.77,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "gobs and gobs of memory. So I think the biggest winner was the memory chip oligopoly.",
+      "start": 643.81,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "Well, and clearly, memory is something that people are increasing on their local desktops as well.",
+      "start": 650.05,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "Let's go to losers. Friedberg, speaking of losers, what do you got? Who's your biggest loser,",
+      "start": 656.77,
+      "duration": 6.159999999999968
+    },
+    {
+      "text": "Friedberg? The guy that got dragged before Congress and his sex life was put on display",
+      "start": 662.93,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "in front of the world. I'm going to go with Nvidia got absolutely put through the wringer",
+      "start": 667.65,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "this year. Look ups and downs. But if you're a shareholder and you believe long term,",
+      "start": 672.37,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "you know, maybe you could argue it's a good buy right now at the multiple it's trading at. But",
+      "start": 678.21,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "they got pretty beat up this year. I mean, losers, go gain CEO, etc.",
+      "start": 683.01,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "Who do you got sex? So my choice here is open AI, which maybe it feels a little bit like an",
+      "start": 687.41,
+      "duration": 6.399999999999977
+    },
+    {
+      "text": "exaggeration, because I don't think they're a loser. They're definitely sort of top two",
+      "start": 693.81,
+      "duration": 3.5200000000000955
+    },
+    {
+      "text": "of the frontier labs. But if you compare their position now at the end of the year,",
+      "start": 698.13,
+      "duration": 3.840000000000032
+    },
+    {
+      "text": "compared to where they were at the beginning of the year, they really came into 2026.",
+      "start": 701.97,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "As being the dominant AI company, it really seemed like they're running away with this,",
+      "start": 706.53,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "that they were going to IPO this year, they then seemed to lose a tempo to anthropic,",
+      "start": 711.97,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "which then got off the door first got his IPO done. Open AI is IPO has been postponed",
+      "start": 716.53,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "until next year. And it seems like their latest fundraising rounds been more difficult than",
+      "start": 722.77,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "anticipated. By the way, I don't want them to lose I think we want to have as many vibrant",
+      "start": 727.65,
+      "duration": 4.560000000000059
+    },
+    {
+      "text": "competitors as possible in the frontier model space. So I hope that they do better next year.",
+      "start": 732.21,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "But I think you just have to say that relative to anthropic, it was not a great year for them.",
+      "start": 738.29,
+      "duration": 4.560000000000059
+    },
+    {
+      "text": "Chabath, who do you got for your biggest loser?",
+      "start": 742.85,
+      "duration": 1.6000000000000227
+    },
+    {
+      "text": "I'm going to just try to find new ways of covering new ground this year. So I will pick",
+      "start": 745.01,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "the entire private credit complex that lent to software companies. So that's pretty good.",
+      "start": 750.53,
+      "duration": 7.360000000000014
+    },
+    {
+      "text": "Private equity sponsors you borrow money against. And this is the key, the perceived durability of",
+      "start": 757.89,
+      "duration": 6.0
+    },
+    {
+      "text": "recurring software revenue that used to be a thing in our business. Sacks, myself,",
+      "start": 763.89,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "we all made gobs of money, focusing on building and investing in these businesses that levered.",
+      "start": 768.37,
+      "duration": 6.639999999999986
+    },
+    {
+      "text": "This idea that there's perceived revenue, it recurs ad infinitum, there's very low churn,",
+      "start": 775.89,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "yada, yada, yada. And I think AI has now called a bunch of that durability into question.",
+      "start": 781.41,
+      "duration": 5.040000000000077
+    },
+    {
+      "text": "There's like a Morgan Stanley report where they did a sample of these private software loans and 14%",
+      "start": 786.45,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "of the loans had already been marked down by at least 20% as of Q2. This is like a multi-hundred",
+      "start": 791.97,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "billion dollar complex. And so the equity investors for a long time had just a field day with this.",
+      "start": 797.49,
+      "duration": 5.439999999999941
+    },
+    {
+      "text": "And people just thought it was safe. And so I think the worst place to be here is in private",
+      "start": 804.37,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "credit in many ways, because you're at the beginning of this massive technical revolution,",
+      "start": 808.61,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "and you have no idea what it's going to mean for the incumbent. They could survive.",
+      "start": 813.65,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "So it's the guys who-",
+      "start": 817.17,
+      "duration": 2.080000000000041
+    },
+    {
+      "text": "They could also get run over.",
+      "start": 819.25,
+      "duration": 1.3600000000000136
+    },
+    {
+      "text": "It's the guys who are the lender side of the SaaS-pocalypse.",
+      "start": 821.17,
+      "duration": 3.0400000000000773
+    },
+    {
+      "text": "Correct.",
+      "start": 824.85,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Yes.",
+      "start": 825.33,
+      "duration": 0.15999999999996817
+    },
+    {
+      "text": "Because 2026 was definitely the year of the SaaS-pocalypse.",
+      "start": 825.49,
+      "duration": 2.3999999999999773
+    },
+    {
+      "text": "I had on my list for the biggest loser, I was debating OpenAI, but then I started using",
+      "start": 828.45,
+      "duration": 5.439999999999941
+    },
+    {
+      "text": "Skydive and I realized they're really good at making product over at OpenAI. I think they'll",
+      "start": 833.89,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "have a comeback. Obviously they didn't get their IPO done. I considered SaaS companies as well,",
+      "start": 838.37,
+      "duration": 5.360000000000014
+    },
+    {
+      "text": "young white collar workers, I debated Apple, but they got their new CEO in place. So I don't think",
+      "start": 843.73,
+      "duration": 5.1200000000000045
+    },
+    {
+      "text": "that they're the biggest losers. I think Bitcoin's the biggest loser this year. And the reason is,",
+      "start": 848.85,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "I think the game of Bitcoin, the speculators, the red laser eyes, the cult of it, the have",
+      "start": 854.61,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "fun staying poor, all that's gone because there's other more interesting things to bet on.",
+      "start": 861.65,
+      "duration": 4.800000000000068
+    },
+    {
+      "text": "If you are a speculator, so I'm going to go with Bitcoin being my biggest loser of the year.",
+      "start": 867.17,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "I don't think it'll ever hit an all-time high again.",
+      "start": 872.05,
+      "duration": 2.32000000000005
+    },
+    {
+      "text": "I think there'll be no ATH.",
+      "start": 875.17,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "Well, you're not mentioning also that the fears that encryption will be cracked by AI, right?",
+      "start": 876.61,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "So I will disagree with you to one degree, which is if Bitcoin and the Bitcoin community can show",
+      "start": 884.37,
+      "duration": 6.639999999999986
+    },
+    {
+      "text": "that Shaw 256 or whatever they upgrade to is sort of AI proof, it can't be cracked,",
+      "start": 891.73,
+      "duration": 6.159999999999968
+    },
+    {
+      "text": "then I think it will come back.",
+      "start": 897.89,
+      "duration": 1.1200000000000045
+    },
+    {
+      "text": "Do you think it'll ever hit an ATH again?",
+      "start": 900.85,
+      "duration": 1.919999999999959
+    },
+    {
+      "text": "Yeah, I think assuming its encryption is beyond reproach, but we're still figuring that out, right?",
+      "start": 904.13,
+      "duration": 8.399999999999977
+    },
+    {
+      "text": "Yeah. I think also Michael Saller trying to quarter the market on it,",
+      "start": 912.53,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "kind of broke it a little bit. Jason, you're seeing something that I think is more nuanced",
+      "start": 916.45,
+      "duration": 3.3599999999999
+    },
+    {
+      "text": "and more accurate. The biggest loser may be not necessarily Bitcoin, but for sure Bitcoin",
+      "start": 919.89,
+      "duration": 4.399999999999977
+    },
+    {
+      "text": "Treasury companies, because that's the financial engineering that you were calling out for a while.",
+      "start": 924.29,
+      "duration": 4.0
+    },
+    {
+      "text": "Yes.",
+      "start": 928.29,
+      "duration": 0.08000000000004093
+    },
+    {
+      "text": "And I think the volatility there just ran that trade over.",
+      "start": 928.37,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "Yeah. All right, let's keep moving here. We didn't do this one last year, but we're",
+      "start": 932.77,
+      "duration": 4.159999999999968
+    },
+    {
+      "text": "bringing this one back by our producers, Lisa and Nick brought back the biggest surprise in business,",
+      "start": 936.93,
+      "duration": 6.32000000000005
+    },
+    {
+      "text": "the biggest surprise in business. What was it, Chamath? What was our biggest surprise in 2026?",
+      "start": 943.25,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "We forget this because so much is happening on such a condensed timescale, but I think the",
+      "start": 948.85,
+      "duration": 4.959999999999923
+    },
+    {
+      "text": "biggest surprise was anthropic overtaking open AI. That did not happen until 2026.",
+      "start": 953.81,
+      "duration": 4.800000000000068
+    },
+    {
+      "text": "Yes, great one. I would say great one.",
+      "start": 958.61,
+      "duration": 2.080000000000041
+    },
+    {
+      "text": "The conventional wisdom was that open AI had this enormously overwhelming consumer distribution",
+      "start": 960.69,
+      "duration": 6.7999999999999545
+    },
+    {
+      "text": "advantage and that they would be able to launch all kinds of products through that channel.",
+      "start": 967.49,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Mm-hmm.",
+      "start": 973.89,
+      "duration": 0.6399999999999864
+    },
+    {
+      "text": "And that distribution advantage was going to be essentially impossible to overcome. And",
+      "start": 974.53,
+      "duration": 6.160000000000082
+    },
+    {
+      "text": "instead, anthropic demonstrated how enterprises value this form of very narrow monetization,",
+      "start": 981.25,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "which is enabling their developer and be more technologically productive. So",
+      "start": 987.49,
+      "duration": 4.8799999999999955
+    },
+    {
+      "text": "open AI acquired users, anthropic acquired budgets, the curves crossed.",
+      "start": 992.37,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "That all happened in 2026.",
+      "start": 996.85,
+      "duration": 1.8400000000000318
+    },
+    {
+      "text": "Yeah, I mean, it's a great pick because they did say it was the verb. You Google something,",
+      "start": 998.69,
+      "duration": 3.919999999999959
+    },
+    {
+      "text": "chat, GPT, something, Uber, something, and they didn't maintain that position. Sacks,",
+      "start": 1002.69,
+      "duration": 6.399999999999977
+    },
+    {
+      "text": "your thoughts on the biggest surprise in business?",
+      "start": 1009.09,
+      "duration": 2.7199999999999136
+    },
+    {
+      "text": "Yeah, I thought the biggest surprise in business was Jensen's ouster, CEO of NVIDIA, and then",
+      "start": 1012.85,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "coming back after 11 days, getting the CEO job back, I guess you call it the reverse Scaramucci.",
+      "start": 1019.33,
+      "duration": 5.67999999999995
+    },
+    {
+      "text": "He did pull a reverse Scaramucci.",
+      "start": 1025.57,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "He got his job back after 11 days.",
+      "start": 1027.97,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "He got his job back as opposed to losing his job, right? Absolutely. And what do you got,",
+      "start": 1029.41,
+      "duration": 6.399999999999864
+    },
+    {
+      "text": "Friedberg as your biggest surprise? I know you love this format. Go ahead, biggest surprise.",
+      "start": 1035.81,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "My biggest surprise was Jensen getting ousted as CEO of NVIDIA.",
+      "start": 1041.33,
+      "duration": 3.6800000000000637
+    },
+    {
+      "text": "Jack.",
+      "start": 1046.93,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "It writes itself this year. I really do think the AI has just one-shouted all of us, and we're",
+      "start": 1049.41,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "all just programmed to say and do the same s*** right now. Yes, I think that was the biggest",
+      "start": 1053.89,
+      "duration": 4.0
+    },
+    {
+      "text": "surprise. NVIDIA going into the year was like a blue chip of blue chip companies. It was one of",
+      "start": 1057.97,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "the most spectacularly successful company. I think we all gave Jensen CEO of the year last year",
+      "start": 1062.69,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "and to roll into this turbulence this year with intrigue and the politics about it,",
+      "start": 1068.69,
+      "duration": 6.399999999999864
+    },
+    {
+      "text": "it was just really unexpected at the start of the year.",
+      "start": 1075.09,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "I'll give you another one. Can I give you my number too?",
+      "start": 1078.93,
+      "duration": 1.9199999999998454
+    },
+    {
+      "text": "Okay, yeah, sure.",
+      "start": 1081.33,
+      "duration": 1.2799999999999727
+    },
+    {
+      "text": "The other biggest surprise I think is the entire auto industry in the US,",
+      "start": 1082.61,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "ex-Tesla has turned over and I think is in tremendous, tremendous difficulty. And on the",
+      "start": 1087.33,
+      "duration": 6.080000000000155
+    },
+    {
+      "text": "other side, China's automotive industry is cranking. Despite all the issues, you know how",
+      "start": 1093.41,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "many cars China exported in 2016? 10 million cars. That's 10 million robotic sensors out in the",
+      "start": 1099.01,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "world. Next year, they'll do another 12, then the next year, they'll do 15. China will have",
+      "start": 1105.89,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "hundreds of millions of sensors to absorb their AI when it's ready in every single part of the",
+      "start": 1110.45,
+      "duration": 5.839999999999918
+    },
+    {
+      "text": "world except the United States. And I think that was a really big surprise.",
+      "start": 1116.29,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "That may extend beyond cars, Chamath. I mean, that might be the way this goes if",
+      "start": 1121.09,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "things continue to go out the way they are politically.",
+      "start": 1125.49,
+      "duration": 2.7200000000000273
+    },
+    {
+      "text": "Yeah.",
+      "start": 1128.21,
+      "duration": 0.7999999999999545
+    },
+    {
+      "text": "I picked NVIDIA because that's obvious and you have no choice but to pick it as the",
+      "start": 1129.01,
+      "duration": 3.839999999999918
+    },
+    {
+      "text": "biggest surprise. I do think since we're talking about the cars, Sacks,",
+      "start": 1132.85,
+      "duration": 2.560000000000173
+    },
+    {
+      "text": "there's obviously price dumping going on with these EVs. And there is a national security",
+      "start": 1136.69,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "risk if they have full self-driving on them, they become 4,000 pound autonomous tanks or",
+      "start": 1141.97,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "bombs in your country controlled by the CCP. So your thoughts on should countries,",
+      "start": 1148.45,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "and the United States has put a moratorium on importing these EVs, there's 100%,",
+      "start": 1155.17,
+      "duration": 4.0
+    },
+    {
+      "text": "125% tariff on them. I believe that Waymo is paying for some of theirs coming in that",
+      "start": 1159.25,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "were built there. What do you think? Should America and other countries put these tariffs",
+      "start": 1164.37,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "on it because of the price dumping, which is very illegal, obviously, in the United States,",
+      "start": 1169.81,
+      "duration": 6.0
+    },
+    {
+      "text": "price dumping is one of the top antitrust issues.",
+      "start": 1175.81,
+      "duration": 2.6400000000001
+    },
+    {
+      "text": "Yeah. My understanding is that we have a ban on Chinese connected vehicles. And that goes back",
+      "start": 1178.45,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "for this administration. I don't think that's a tariff issue. I just think it's a strategic",
+      "start": 1183.17,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "issue, a national security issue. I just think the automotive industry is so important now,",
+      "start": 1188.29,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "it's becoming robotics and sensors like Chamath is saying, you can't just concede that to China.",
+      "start": 1193.17,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "I don't understand what Europe is doing. Europe and specifically Germany, they're importing",
+      "start": 1199.33,
+      "duration": 4.560000000000173
+    },
+    {
+      "text": "tons of these Chinese EVs, millions, they're putting their own automotive sector out of",
+      "start": 1204.61,
+      "duration": 4.560000000000173
+    },
+    {
+      "text": "business. That just seems nuts to me. Well, and they are admittedly supporting that industry,",
+      "start": 1209.17,
+      "duration": 6.879999999999882
+    },
+    {
+      "text": "which means they're price dumping them. And if they price dump them, kill the German car",
+      "start": 1216.05,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "companies or hobble them, ankle them, then they can raise the prices later. It feels incredibly",
+      "start": 1220.77,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "anti-competitive. I think you should tariff them. And obviously, you shouldn't have connected cars.",
+      "start": 1226.21,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "Let's do biggest winner in politics, Sacks. Who's your biggest winner in politics for 2026?",
+      "start": 1230.93,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "This might surprise you, but I went with Abdul El-Sai, the new senator from Michigan.",
+      "start": 1237.17,
+      "duration": 5.919999999999845
+    },
+    {
+      "text": "He's sort of now, I think the leading progressive voice in the Democrat party, especially with AOC",
+      "start": 1243.57,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "saying she's going to pursue a Senate seat instead of running for president. The progressive",
+      "start": 1249.89,
+      "duration": 4.240000000000009
+    },
+    {
+      "text": "lane has really opened for him for the 2028 election. I think there's a lot of people",
+      "start": 1254.13,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "in the Democrat party, certainly everyone on the left in that party is very excited about him.",
+      "start": 1259.09,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "And the establishment Democrats may not be excited about him, but I think the energy",
+      "start": 1265.25,
+      "duration": 4.160000000000082
+    },
+    {
+      "text": "is with the progressives right now. And it's pretty much him and Bernie, I guess,",
+      "start": 1270.05,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "when you compare those two, him to Bernie, I think it's pretty clear who is more energetic and who's",
+      "start": 1275.25,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "more charismatic. So I think that Abdul could pull an Obama here. And within two years of",
+      "start": 1280.61,
+      "duration": 7.040000000000191
+    },
+    {
+      "text": "being in the Senate, he could be running for president. Okay, Friedberg, who's your biggest",
+      "start": 1287.65,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "political winner for 2026? Dario and anthropic. Okay. Great. Okay. There's five words, I think.",
+      "start": 1292.69,
+      "duration": 11.11999999999989
+    },
+    {
+      "text": "Chamath, what do you got? Well, you know, it's the politics category, right?",
+      "start": 1303.81,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "Let me just say they did a pretty good job with politics.",
+      "start": 1308.53,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "So two of the big winning categories for you and profit. Shout out to our guy Dario and his horse.",
+      "start": 1313.09,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "Caulipso.",
+      "start": 1317.81,
+      "duration": 2.0
+    },
+    {
+      "text": "They work for Cauligula. Dario's horse is my big",
+      "start": 1324.21,
+      "duration": 4.399999999999864
+    },
+    {
+      "text": "Is that your pick? Dario's horse, biggest winner in politics?",
+      "start": 1329.81,
+      "duration": 3.2000000000000455
+    },
+    {
+      "text": "Have you ever had horse carpaccio? I've asked you this before, but",
+      "start": 1336.37,
+      "duration": 3.040000000000191
+    },
+    {
+      "text": "horse tartare is delicious. Unbelievable.",
+      "start": 1339.41,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "Dario's horse. What is that? Who's in my doorway? Oh my god, somebody just came into my hotel.",
+      "start": 1342.45,
+      "duration": 11.440000000000055
+    },
+    {
+      "text": "That is terrifying. Sacks, you got El Said, Friedberg, you got Ant, Chamath, who do you got?",
+      "start": 1355.97,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "I have county commissioners. Okay, explain. I think we're in the midst of the most",
+      "start": 1362.93,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "consequential infrastructure investment cycle since World War II. I think there was like 56 local",
+      "start": 1369.17,
+      "duration": 8.559999999999945
+    },
+    {
+      "text": "data center ballot measures that were on the ballot and 53 of them imposed restrictions.",
+      "start": 1377.73,
+      "duration": 7.759999999999991
+    },
+    {
+      "text": "And so you have this weird asymmetry where on one side you have trillion dollar companies,",
+      "start": 1385.49,
+      "duration": 4.0
+    },
+    {
+      "text": "you have 200 to 300 basis points of GDP, you have the entire fate of",
+      "start": 1389.49,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "economics and national security, and on the other side you have five commissioners,",
+      "start": 1394.13,
+      "duration": 4.879999999999882
+    },
+    {
+      "text": "five county commissioners. And so I think you have this really crazy setup where it's just",
+      "start": 1399.57,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "so asymmetric that these five people, this planning commission, they're in charge of everything.",
+      "start": 1404.05,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "And so I think what they should be doing is they should be demanding more things.",
+      "start": 1409.25,
+      "duration": 4.319999999999936
+    },
+    {
+      "text": "I think that's completely reasonable when you look at the payoff periods for AI.",
+      "start": 1413.57,
+      "duration": 4.0
+    },
+    {
+      "text": "It's just an incredibly lucrative business. And I think that the more sophisticated these",
+      "start": 1418.29,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "planning commissioners get, the more the trade can stay as it is, even if you lose",
+      "start": 1425.17,
+      "duration": 5.839999999999918
+    },
+    {
+      "text": "5, 10, 15, 20% for the folks that are running the foundational models or running the hyperscalers.",
+      "start": 1431.89,
+      "duration": 7.119999999999891
+    },
+    {
+      "text": "But I think they have enormous power going into 2027. Absolutely enormous.",
+      "start": 1439.65,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "Yeah, I'm going to go with the Democrats, the DSA, Fuentes and the Hassan Piker Horshu.",
+      "start": 1444.29,
+      "duration": 5.600000000000136
+    },
+    {
+      "text": "This is the America First movement for the non-equity holders and the working class. They feel",
+      "start": 1450.77,
+      "duration": 6.0
+    },
+    {
+      "text": "like they got forgotten over the last two years. They were promised they would be front and center",
+      "start": 1456.77,
+      "duration": 7.2000000000000455
+    },
+    {
+      "text": "as part of the MAGA movement, and they are upset. And they showed it at the voting booth.",
+      "start": 1463.97,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "So I'm going to go with the Fuentes-Hassan-Piker DSA Horshu. Okay, biggest loser in politics,",
+      "start": 1470.53,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "Sacks, who's the biggest loser in politics this year? 2026, as we wrap up the year.",
+      "start": 1477.89,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Well, the Republican Congress didn't exactly cover itself in glory with the midterms, but",
+      "start": 1484.13,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "I'm going to say that Prop 40, the billionaire tax in California was the biggest loser.",
+      "start": 1489.97,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "There's two facets to it. One is obviously a loss, so it did lose, but also it drove out roughly $540",
+      "start": 1495.41,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "billion in combined wealth out of the state, nearly 30% of the state's billionaire wealth",
+      "start": 1502.61,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "tax base. So it's a double loss because it's actually going to result in California losing",
+      "start": 1508.29,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "a bunch of tax revenue. Friedberg, who's the biggest political loser of 2026?",
+      "start": 1514.05,
+      "duration": 4.080000000000155
+    },
+    {
+      "text": "I went with the climate change movement. I think that climate change got supplanted by AI",
+      "start": 1518.69,
+      "duration": 5.3599999999999
+    },
+    {
+      "text": "safetyism this year. And a lot of the people that were pounding the climate change drums",
+      "start": 1524.05,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "kind of changed their melody to talk about AI as the thing that's now going to destroy humanity,",
+      "start": 1530.05,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "and we need to stop it. And so I think all of the capital, the interests, the non-profits,",
+      "start": 1534.77,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "the legislative efforts, all of that stuff's kind of being ground down a bit because climate",
+      "start": 1540.69,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "change is no longer front and center as the major threat to humanity AI has supplanted it.",
+      "start": 1546.37,
+      "duration": 4.0
+    },
+    {
+      "text": "That's a really good one. Just a data point on this that we forget because it seems like so",
+      "start": 1550.37,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "long ago, but remember at the beginning of the year, Bill Gates came out and said that climate",
+      "start": 1553.73,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "change was manageable. Remember that? And everyone's like, oh, so it's not a big deal after all. I mean,",
+      "start": 1558.45,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "he was basically one of these climate- Starting the growth pivot. Yeah.",
+      "start": 1561.89,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "Yeah. And so there was this giant pivot and Jacob Coxon is the new Greta Thunberg.",
+      "start": 1565.57,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "Well, they tried to make it, but it doesn't seem to have stuck. He doesn't seem to have stuck.",
+      "start": 1572.29,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "Oh, Greta Thunberg.",
+      "start": 1575.81,
+      "duration": 1.3600000000001273
+    },
+    {
+      "text": "Oh, come on the pot. I didn't tell her new causes is PDoom.",
+      "start": 1577.89,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "It is. Yeah, absolutely.",
+      "start": 1583.49,
+      "duration": 1.2000000000000455
+    },
+    {
+      "text": "Is it already?",
+      "start": 1584.69,
+      "duration": 0.7999999999999545
+    },
+    {
+      "text": "Have you seen her? Yeah.",
+      "start": 1585.49,
+      "duration": 0.7200000000000273
+    },
+    {
+      "text": "Yeah. Yeah.",
+      "start": 1586.21,
+      "duration": 1.6800000000000637
+    },
+    {
+      "text": "How dare you stop the data centers and blah, blah, blah.",
+      "start": 1587.89,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "Chamath, who is your biggest political loser?",
+      "start": 1591.09,
+      "duration": 2.0
+    },
+    {
+      "text": "I have two. I couldn't decide. So I'm going to pick them both political mega donors and gerrymandering.",
+      "start": 1593.89,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "Okay.",
+      "start": 1601.09,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "People used to get so up in arms about money and politics and mega donors and the influence",
+      "start": 1601.89,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "of money. That was one. And then the second is people also used to get up in arms about",
+      "start": 1606.93,
+      "duration": 6.059999999999945
+    },
+    {
+      "text": "state houses, whether they were Republican or Democrat, constantly redrawing the maps,",
+      "start": 1613.95,
+      "duration": 4.319999999999936
+    },
+    {
+      "text": "going into midterms and going into presidential elections. And neither of them worked. In fact,",
+      "start": 1618.27,
+      "duration": 6.720000000000027
+    },
+    {
+      "text": "it was almost the opposite where if all you did was fade everything that was gerrymandered and",
+      "start": 1625.95,
+      "duration": 5.2000000000000455
+    },
+    {
+      "text": "faded every dollar that was put into politics, you would have won every single bet you made",
+      "start": 1631.15,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "going into the midterms. And so I think that these structural advantages that we think come",
+      "start": 1636.91,
+      "duration": 5.919999999999845
+    },
+    {
+      "text": "with money or gerrymandering eventually fail if the underlying product becomes sufficiently unpopular.",
+      "start": 1642.83,
+      "duration": 6.240000000000009
+    },
+    {
+      "text": "Yeah, it's obviously MAGA is the biggest loser this time around in 2026. They got obviously",
+      "start": 1649.07,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "shellacked. It wasn't a spritz. It was a tsunami for the Democrats. They just crushed",
+      "start": 1654.75,
+      "duration": 7.279999999999973
+    },
+    {
+      "text": "Republicans. And so I think by extension, it's the end of MAGA. And I think JD and",
+      "start": 1662.51,
+      "duration": 5.839999999999918
+    },
+    {
+      "text": "Rubio will be the ones who get tagged with the Around War. And I don't think they're going to",
+      "start": 1669.07,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "have a chance in 2028. I think they will be taken off the table. So I'll put them as my",
+      "start": 1673.55,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "biggest political losers of 2026. Biggest surprise in politics. We didn't do this",
+      "start": 1679.95,
+      "duration": 7.519999999999982
+    },
+    {
+      "text": "last year. You got a big surprise for us, Sacks. Was there a big surprise for you? Was it the",
+      "start": 1687.47,
+      "duration": 4.160000000000082
+    },
+    {
+      "text": "tsunami? Well, the size of the Blue Wave definitely was a surprise. But my biggest",
+      "start": 1692.59,
+      "duration": 3.6800000000000637
+    },
+    {
+      "text": "surprise in politics was that Gotti Eizenkot was able to form a government in Israel.",
+      "start": 1696.27,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "Most people thought that Netanyahu was forever as Israel's prime minister. And so the fact that",
+      "start": 1701.95,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "someone else was able to form a government, I think certainly if it had gone back to the beginning",
+      "start": 1708.99,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "of the year, that would have been a huge surprise. You got a surprise for us, Friedberg?",
+      "start": 1712.43,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "What was our big surprise here? Well, mine was the about face on the tech oligarchy suddenly",
+      "start": 1716.11,
+      "duration": 5.600000000000136
+    },
+    {
+      "text": "becoming the anointed partners to those who were denouncing the tech oligarchy, the effort to",
+      "start": 1721.71,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "destroy open source AI and aggregate or solidify power in the hands of a few by basically limiting",
+      "start": 1728.67,
+      "duration": 8.799999999999955
+    },
+    {
+      "text": "AI's reach and anointing a few winners, I think was a very strange about face politically.",
+      "start": 1737.47,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "You can obviously chart how we got here. But at the start of the year, everything was all about",
+      "start": 1742.91,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "get rid of the concentration of technology power. And by the end of the year, it's like we got to",
+      "start": 1748.43,
+      "duration": 4.7999999999999545
+    },
+    {
+      "text": "get the technology in the hands of just a few and give them all the power. So it was a very",
+      "start": 1753.23,
+      "duration": 3.759999999999991
+    },
+    {
+      "text": "strange year in that sense. You got a surprise for us, Chamath? In 2026.",
+      "start": 1756.99,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "I think it's the ascendance of Gen Z and Gen Alpha. I think the consensus view on how",
+      "start": 1762.51,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "politics breaks is that older people show up to vote and they care. And younger people bring up",
+      "start": 1769.55,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "the back of the train and you need something very polarizing to get young people out to vote.",
+      "start": 1775.87,
+      "duration": 8.240000000000009
+    },
+    {
+      "text": "And I think that that's changing. I think that that wave is what brought Mamdani",
+      "start": 1784.11,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "to power in New York. What brought Abdul El-Sayed to power in Michigan. It's happened in Colorado.",
+      "start": 1789.79,
+      "duration": 10.6400000000001
+    },
+    {
+      "text": "It's also happened outside of the United States. I don't know if you guys know this, but there was",
+      "start": 1801.63,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "a rapper in Nepal who was a structural engineer who then became mayor of Kathmandu, who then",
+      "start": 1807.87,
+      "duration": 6.6400000000001
+    },
+    {
+      "text": "became prime minister, a young dude. Peter Magyar in Hungary kicked out Viktor Orban after 16 years.",
+      "start": 1814.51,
+      "duration": 8.079999999999927
+    },
+    {
+      "text": "So there's something happening here where I think, again, the conditions are sufficiently",
+      "start": 1822.59,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "not good enough that young people all around the world now have a bone to pick",
+      "start": 1828.59,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "at every election cycle. And I think that that's an important thing to notice,",
+      "start": 1836.11,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "especially if you're getting ready to run in 28.",
+      "start": 1841.63,
+      "duration": 2.6399999999998727
+    },
+    {
+      "text": "My biggest surprise was Trump starting the Iran war. Didn't see that coming. He told us he would",
+      "start": 1844.27,
+      "duration": 8.069999999999936
+    },
+    {
+      "text": "stop the two existing wars and he would never start a war and that was the reason to vote for",
+      "start": 1852.34,
+      "duration": 4.080000000000155
+    },
+    {
+      "text": "him. And he started a war in the Middle East, which absolutely nobody in America wanted.",
+      "start": 1856.42,
+      "duration": 7.3599999999999
+    },
+    {
+      "text": "So that would be my biggest political surprise. And I think probably most of the listeners,",
+      "start": 1864.42,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "listeners, biggest breakthrough.",
+      "start": 1870.26,
+      "duration": 1.8399999999999181
+    },
+    {
+      "text": "Hey, J-Cal, what were the two existing wars? There's Ukraine, but what's the other one?",
+      "start": 1872.1,
+      "duration": 3.1200000000001182
+    },
+    {
+      "text": "The war in Gaza that he was going to stop.",
+      "start": 1877.54,
+      "duration": 4.6400000000001
+    },
+    {
+      "text": "Venezuela? Were you talking about Venezuela?",
+      "start": 1883.22,
+      "duration": 2.160000000000082
+    },
+    {
+      "text": "No, I was talking about Venezuela, that he was going to stop those. But",
+      "start": 1885.38,
+      "duration": 2.479999999999791
+    },
+    {
+      "text": "Venezuela is more of a military action, kind of like Cuba. It didn't turn into a war.",
+      "start": 1887.86,
+      "duration": 4.720000000000027
+    },
+    {
+      "text": "So I think he was going to stop those two wars and then not start any new wars.",
+      "start": 1892.58,
+      "duration": 4.560000000000173
+    },
+    {
+      "text": "We didn't all three of those wars continue on. So I think that's the, and that dovetails with",
+      "start": 1897.14,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "you know, MAGA losing. All right, Friedberg, your turn to shine, biggest breakthrough,",
+      "start": 1903.46,
+      "duration": 4.879999999999882
+    },
+    {
+      "text": "science, math, etc. What's your biggest breakthrough?",
+      "start": 1908.34,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "Well, I think the aggregate of the AI breakthrough is towards understandings in computational",
+      "start": 1912.26,
+      "duration": 7.519999999999982
+    },
+    {
+      "text": "complexity theory. It's easy to skip past the hundreds of papers that are getting published every",
+      "start": 1919.78,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "week, these math proofs that are coming out of both open AI and anthropic. But when you look at",
+      "start": 1924.18,
+      "duration": 4.879999999999882
+    },
+    {
+      "text": "them together, the proof of VP not equal to VNP, the matrix multiplication bound being 2.25,",
+      "start": 1929.06,
+      "duration": 6.7999999999999545
+    },
+    {
+      "text": "the Riemann hypothesis, there was so much that was accomplished this year,",
+      "start": 1936.98,
+      "duration": 6.319999999999936
+    },
+    {
+      "text": "that starts to chart a path towards humans ability to use computers to solve any problem.",
+      "start": 1944.34,
+      "duration": 8.88000000000011
+    },
+    {
+      "text": "That's really what complexity theory is all about, is how do we use computers to compute",
+      "start": 1953.22,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "solutions to problems, there's always been these theories about problems that are too complex",
+      "start": 1958.26,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "for us to be able to use computers to compute a solution. And the set of things that are being",
+      "start": 1964.1,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "done right now, the breakthroughs that are happening, are starting to chart all of these different",
+      "start": 1969.94,
+      "duration": 4.879999999999882
+    },
+    {
+      "text": "paths that lead to a space or a place where humans can actually solve any problem. And that's,",
+      "start": 1974.82,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "I think, really profound for our species, and a really beautiful kind of reflection on what AI is",
+      "start": 1980.58,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "delivering to us. It's not just about chatbots, but it's about creating a path for the future for",
+      "start": 1987.94,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "us to literally let our imagination run loose and solve anything we want to solve. And I think that's",
+      "start": 1994.02,
+      "duration": 5.759999999999991
+    },
+    {
+      "text": "really powerful. So the whole aggregate of these things is incredible. Hey, juxtapose that with what",
+      "start": 1999.78,
+      "duration": 5.279999999999973
+    },
+    {
+      "text": "we're hearing about all the fake statistics that are coming out because of the random number",
+      "start": 2005.06,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "generators in previous scientific breakthroughs. So this week, there have been a number of published",
+      "start": 2009.94,
+      "duration": 6.399999999999864
+    },
+    {
+      "text": "reports showcasing how published peer reviewed papers that have been published in journals",
+      "start": 2016.34,
+      "duration": 5.680000000000064
+    },
+    {
+      "text": "were actually fraudulent, the data was fraudulent, the analysis was flawed. And there were many other",
+      "start": 2022.74,
+      "duration": 7.2000000000000455
+    },
+    {
+      "text": "papers that cited or referenced certain original papers. So there are entire branches of research",
+      "start": 2029.94,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "that have been done, that may actually all be completely false based on some humans fraudulent",
+      "start": 2036.42,
+      "duration": 5.919999999999845
+    },
+    {
+      "text": "activity or misses or what have you, we don't know the motivations. But I think there's going",
+      "start": 2042.34,
+      "duration": 3.2799999999999727
+    },
+    {
+      "text": "to be deep investigation into this. And I think that there's a lot of this. And the reason,",
+      "start": 2045.62,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "by the way, for all of this, in order to get funding in order to have a job in order to have",
+      "start": 2049.06,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "a salary, income as a scientist as a researcher, you have to prove yourself by publishing papers.",
+      "start": 2054.02,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "So there's an incredible amount of pressure to get your next grant. And your next grant is premised",
+      "start": 2059.78,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "on the last paper you published. And so there's this like hierarchical kind of publishing world",
+      "start": 2064.9,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "where the paper and the citations you get really matter for your ability to scale your career. And",
+      "start": 2070.34,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "I think that's been a motivation that probably led people down dark paths to make bad decisions.",
+      "start": 2075.62,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "But what I think is fantastic and great and what everyone should take joy in is that AI is",
+      "start": 2079.94,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "finding truth in things factually, it is not about AI misinterpreting falsehoods and telling us this",
+      "start": 2085.22,
+      "duration": 7.360000000000127
+    },
+    {
+      "text": "is the fact even though it's not true, AI is showing us what is true and what is not true.",
+      "start": 2092.58,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "And I think that that is beautiful. And I think that's very important for everyone to note",
+      "start": 2098.42,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "that AI isn't just this deep dark threat, but it's actually uncovering all the falsehoods that",
+      "start": 2102.74,
+      "duration": 4.160000000000309
+    },
+    {
+      "text": "we all hold to be true, that may in fact not be true.",
+      "start": 2106.9,
+      "duration": 2.9600000000000364
+    },
+    {
+      "text": "And you had this great interview with Eric Weinstein, where he came off a lot of the",
+      "start": 2109.94,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "commentary was like a little bit conspiracy corner. And he was kind of pointing out this",
+      "start": 2116.5,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "scientific industrial grant complex was corrupt. He was kind of saying that during that interview.",
+      "start": 2122.74,
+      "duration": 7.600000000000364
+    },
+    {
+      "text": "And now we see it all coming out. So Eric Weinstein, I guess was correct, Friedberg.",
+      "start": 2130.34,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "And Sabine, I think her name is Haus Felder. She's a physicist. And she has this incredible",
+      "start": 2135.3,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "YouTube channel, I encourage everyone to go check her videos out. She's awesome. And very popular,",
+      "start": 2140.26,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "by the way. And in one of her videos, she reads a letter she got, I think I talked about this",
+      "start": 2144.1,
+      "duration": 4.0
+    },
+    {
+      "text": "on the show from one of the scientists at CERN, where they're like, Oh, we just bullshit",
+      "start": 2148.1,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "and like, we don't actually do any work. And everything we're doing is just to get money",
+      "start": 2151.94,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "and grants so that we can keep ourselves employed. And she read the letter out loud on",
+      "start": 2155.54,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "her channel. And I think that there's a whole part of the scientific industrial process",
+      "start": 2159.22,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "in government and research and academia that is rooted in this need to keep people employed,",
+      "start": 2163.46,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "that maybe creates all these disincentives and misincentives. And J. Bhattacharya,",
+      "start": 2168.66,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "I think did a nice job with his tweet this week responding to all of the things that are coming",
+      "start": 2173.22,
+      "duration": 4.160000000000309
+    },
+    {
+      "text": "out, where he talked about how they're trying to change at NIH, how grants are given,",
+      "start": 2177.38,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "and creating incentives for people to actually validate whether findings are true or not.",
+      "start": 2181.46,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "So there's a big renaissance happening, I think, in how we do science.",
+      "start": 2187.3,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "What should happen to these scientists who lied? What should the ramification be, Chamath?",
+      "start": 2190.82,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "What should happen to scientists who faked their research in your mind?",
+      "start": 2195.78,
+      "duration": 3.4399999999996
+    },
+    {
+      "text": "I mean, I think that's well established. You get fired and you get",
+      "start": 2199.86,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "removed from tenure, you get de-tenured. Will that happen?",
+      "start": 2204.58,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "Well, I think it's more important than that. I really don't care about the personal liability.",
+      "start": 2208.42,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "The bigger issue is the implication that society has dealt with for decades and decades of what",
+      "start": 2212.1,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "could be fraudulent research. I'll give you but two examples. Most young women, when they have their",
+      "start": 2218.66,
+      "duration": 7.8400000000001455
+    },
+    {
+      "text": "period within a few years, they're on birth control. That's just a standard thing. We all",
+      "start": 2226.5,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "have daughters, so we know what that is like. And is that good or not? Is that bad or not?",
+      "start": 2231.94,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "There is an established body of research that says this is the way to do it.",
+      "start": 2238.58,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "A different example. Many men that I know, some women as well, you get your cholesterol readout and",
+      "start": 2241.86,
+      "duration": 10.319999999999709
+    },
+    {
+      "text": "all of a sudden if it's above a certain thing, you're immediately on a statin. Is it good?",
+      "start": 2252.18,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "Is it bad? There are these established truths in society that tell us all these things are",
+      "start": 2256.42,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "extremely normal good things and that the opposite is actually quite dangerous and misguided.",
+      "start": 2261.14,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "But it could be that that's not true because the fundamental research that underpinned those",
+      "start": 2267.78,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "decisions may have been made up. And what you see is some of the most prestigious places where that",
+      "start": 2272.5,
+      "duration": 9.039999999999964
+    },
+    {
+      "text": "research would be cited, nature and Harvard specifically, essentially decommissioned their",
+      "start": 2281.54,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "websites and took down all the research. It's unbelievable. They're saying like 10%",
+      "start": 2286.74,
+      "duration": 4.640000000000327
+    },
+    {
+      "text": "of the papers might be fraudulent. That just shut down their website. So we have fake news,",
+      "start": 2291.38,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "fake science. We can't agree on everything.",
+      "start": 2296.26,
+      "duration": 2.0
+    },
+    {
+      "text": "Fake science is way worse than fake news because fake news, it will always be",
+      "start": 2298.26,
+      "duration": 5.4399999999996
+    },
+    {
+      "text": "subjective whether somebody died because of fake news. Fake science absolutely categorically",
+      "start": 2305.3,
+      "duration": 7.839999999999691
+    },
+    {
+      "text": "will have led to deaths that should never have occurred.",
+      "start": 2313.14,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Medical judgments are based on these papers.",
+      "start": 2316.18,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "Absolutely. So I think that we have to have a real reckoning.",
+      "start": 2318.74,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "How is there not like a huge outrage here?",
+      "start": 2322.98,
+      "duration": 2.2399999999997817
+    },
+    {
+      "text": "Well, it just started J-Cal. I think this is just starting this week. I think this could be one of",
+      "start": 2325.22,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "the big issues of 2027.",
+      "start": 2329.06,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "You could have congressional hearings. And by the way, I will tell you this may lead all the way",
+      "start": 2330.82,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "to significant leaders in academia, people who are very high up who you could kind of trace back.",
+      "start": 2334.66,
+      "duration": 7.200000000000273
+    },
+    {
+      "text": "Maybe there were things that were fraudulent at some point and they should all be defenestrated.",
+      "start": 2341.86,
+      "duration": 4.879999999999654
+    },
+    {
+      "text": "Let me just say like, I think this is one of the very important things about AI",
+      "start": 2346.74,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "that people need to really understand. AI gives everyone the capacity to find truth in things",
+      "start": 2350.18,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "rather than rely on a centralized small group of people who are anointed experts, who are anointed",
+      "start": 2356.58,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "the truth tellers, who are anointed the soothsayers, who are anointed the Word of God.",
+      "start": 2362.74,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "They are the ones who get to tell everyone what is and isn't. And AI gives everyone.",
+      "start": 2367.54,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "So you're ready for the handovers. Got it. No, in some ways, it is.",
+      "start": 2371.94,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "I think it's very important because like, AI can go and adjudicate truth. And",
+      "start": 2375.78,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "this is also why it's very important to create a competitive space for AI so that there's many",
+      "start": 2380.02,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "AI models out there that are competing so that you don't end up also having AI fall into this",
+      "start": 2385.14,
+      "duration": 7.440000000000055
+    },
+    {
+      "text": "world where it's programmed to tell you things are true and not true, rather than go out and find",
+      "start": 2392.58,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "those things. Well, what if there's a federal department of AI and it's giving notes to the",
+      "start": 2397.54,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "two superintelligence companies? There's only two different models that you're allowed to have.",
+      "start": 2402.34,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "And they basically come to the defense of the powers that be the same way that...",
+      "start": 2406.42,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "Think about COVID. Think about COVID. Like during COVID?",
+      "start": 2410.9,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "Yeah, NIH.",
+      "start": 2412.18,
+      "duration": 0.6400000000003274
+    },
+    {
+      "text": "And they're like, this is the truth. You cannot speak against, you cannot say anything otherwise.",
+      "start": 2413.46,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "And they told Facebook and they told Google and they told all the companies what to say",
+      "start": 2417.7,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "and what to not allow be said on their platforms. YouTube, Twitter, they all started censoring.",
+      "start": 2422.5,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "They labeled certain markets.",
+      "start": 2428.58,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "And it turns out, and this is what Jay Bhattacharya's points were,",
+      "start": 2429.54,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "like there were turns out that there were many things that when people dissented or they",
+      "start": 2431.78,
+      "duration": 2.9599999999995816
+    },
+    {
+      "text": "had a different point of view, because the institutions were saying, this is what we want",
+      "start": 2434.74,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "people to do, we have to control the narrative. And then they were able to control the narrative.",
+      "start": 2439.14,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "And what AI does is it breaks the narrative control. And it allows every individual to",
+      "start": 2443.06,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "go out and find truth in the world. And that's what they are allowed to use.",
+      "start": 2447.22,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "If they're allowed to use it.",
+      "start": 2450.58,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "AI that is in control of its open source, for sure.",
+      "start": 2451.14,
+      "duration": 2.7200000000002547
+    },
+    {
+      "text": "Right. And because of that fact, because it breaks the narrative control, that means",
+      "start": 2453.86,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "there's going to be an enormous effort to try and control it because the powers that be",
+      "start": 2458.58,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "are going to want to control it. They're not going to want to let what happened with the internet",
+      "start": 2462.74,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "happen with AI, where the internet just happened so fast that it was massively democratizing and",
+      "start": 2467.06,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "empowering for the average person, not for elites. And they don't want that to happen with AI.",
+      "start": 2473.38,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "Sacks, last year, your biggest breakthrough was Starlink on commercial flights, something you've",
+      "start": 2478.26,
+      "duration": 4.959999999999582
+    },
+    {
+      "text": "never experienced, but you picked nonetheless. What's your biggest breakthrough this year?",
+      "start": 2483.22,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "Thank you for getting the joke.",
+      "start": 2488.1,
+      "duration": 1.2000000000002728
+    },
+    {
+      "text": "Well, obviously there is Navi or Stokes being solved and all the other math breakthroughs.",
+      "start": 2489.46,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "There's also the double catch, the full reusability of Starship. I mean,",
+      "start": 2494.66,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "I think those were sort of the two big buckets.",
+      "start": 2498.1,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "You want to pick your number one? You're going to pick the double?",
+      "start": 2500.02,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "I don't know. Those are both pretty darn important. I mean, to say that on the whole",
+      "start": 2502.26,
+      "duration": 3.919999999999618
+    },
+    {
+      "text": "fraud being exposed by AI, it turns out there's a lot of human slop too. You know,",
+      "start": 2506.18,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "we're always talking about AI slop. There's a lot of human slop.",
+      "start": 2511.86,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "Yeah.",
+      "start": 2514.42,
+      "duration": 0.31999999999970896
+    },
+    {
+      "text": "We're always talking about AI hallucinations.",
+      "start": 2514.74,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "We're going to test the product liability stuff very quickly in 2027 because you're going to use",
+      "start": 2516.98,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "AI. You're going to undo these papers. People will have thought to themselves,",
+      "start": 2522.5,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "wait a minute, I've been taking this drug that presupposed this fraudulent data that my doctor",
+      "start": 2526.58,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "subscribed to me. And you're going to meander through the court system to figure out who is",
+      "start": 2531.86,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "actually liable for this to your point, Sacks. But that human slop has massive repercussions.",
+      "start": 2536.26,
+      "duration": 4.399999999999636
+    },
+    {
+      "text": "And they're going to be, because they quote each other and they cite each other,",
+      "start": 2540.66,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "it's going to be a ton of finger pointing too. It's like, who actually started the lie?",
+      "start": 2544.02,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "Who compounded the lie? These are lies on top of lies, apparently. Nonstop citation machine.",
+      "start": 2548.74,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "Chamath, what was your biggest breakthrough? Your biggest breakthrough, Chamath?",
+      "start": 2554.74,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "Let me first s*** on all the math breakthroughs for one second. I feel like when you're a",
+      "start": 2558.58,
+      "duration": 6.0
+    },
+    {
+      "text": "teenager and you're sitting around with your buddies and everybody starts to measure the",
+      "start": 2564.58,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "length of their penis and somebody starts from their shoulder blade. And it's a number.",
+      "start": 2568.74,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "And you're like, yeah, what does it mean? I think it means nothing. Now, it could mean something",
+      "start": 2574.18,
+      "duration": 4.080000000000382
+    },
+    {
+      "text": "in the future. It could mean something in the future. But all these theoretical,",
+      "start": 2578.26,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "navel-gazing proofs of stuff I watch with a little skepticism. And the amount of press that",
+      "start": 2582.82,
+      "duration": 8.0
+    },
+    {
+      "text": "I got relative to, I think, what is inarguably the biggest breakthrough in science is so vast",
+      "start": 2590.82,
+      "duration": 7.519999999999982
+    },
+    {
+      "text": "that I have to say it this way so that people actually pay attention. The most important",
+      "start": 2598.34,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "scientific breakthrough this year was personalized cancer vaccines. You had two companies,",
+      "start": 2603.14,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "Merck and Moderna, and they reported successful phase three readouts for individualized",
+      "start": 2607.86,
+      "duration": 6.319999999999709
+    },
+    {
+      "text": "mRNA-based cancer therapies, which is this idea now that you have a cancer",
+      "start": 2614.18,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "and we can now make something that is hyper targeted to you, an N of one vaccine that you",
+      "start": 2620.66,
+      "duration": 7.2800000000002
+    },
+    {
+      "text": "can inject or take that will solve your cancer. That is an enormous breakthrough.",
+      "start": 2627.94,
+      "duration": 5.7599999999997635
+    },
+    {
+      "text": "Is that an AI driven innovation as well?",
+      "start": 2633.7,
+      "duration": 2.1600000000003092
+    },
+    {
+      "text": "No, this was in the labs for years.",
+      "start": 2635.86,
+      "duration": 1.7599999999997635
+    },
+    {
+      "text": "Yeah, but I think both can be like, it's just a time scale, Chamath.",
+      "start": 2637.62,
+      "duration": 3.200000000000273
+    },
+    {
+      "text": "Like personalized cancer vaccines are going to save people's lives way faster than",
+      "start": 2640.82,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "that's my point. Yeah, and they're going to have a very near term effect. But breakthroughs",
+      "start": 2644.34,
+      "duration": 4.879999999999654
+    },
+    {
+      "text": "and complexity theory that ultimately allow us to have a warp drive in a couple of decades.",
+      "start": 2649.22,
+      "duration": 4.160000000000309
+    },
+    {
+      "text": "That's pretty cool. I mean, that's how quantum physics.",
+      "start": 2653.38,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "Would you bet that the things that were solved are actually linearly correlated to warp drive?",
+      "start": 2656.42,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "It's hard to say. I mean, look, quantum mechanics led to semiconductors, led to the internet,",
+      "start": 2661.86,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "led to computing. Like when quantum mechanics came about, no one ever thought like, oh,",
+      "start": 2667.3,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "we're going to be having these GPUs, they're going to run matrix multiplication,",
+      "start": 2670.5,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "you know, billions of times a second to solve mathematical problems for us. Like we never would",
+      "start": 2673.86,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "have thought that quantum mechanics would lead to that. And I think that these breakthroughs in",
+      "start": 2677.38,
+      "duration": 3.199999999999818
+    },
+    {
+      "text": "complexity theory, we don't know the path, right? It's kind of a Brownian walk from here.",
+      "start": 2680.58,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "But we do know that there's a direction and there's a path to walk. And I think that's important.",
+      "start": 2684.98,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "My issue is just that I think people got infatuated with the computational complexity.",
+      "start": 2688.66,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "And I think that's fine. Congratulations to the people that solve it. All I'm saying is this",
+      "start": 2694.02,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "other thing. I think if the AI complex had focused on personalized cancer vaccines and to Saks's",
+      "start": 2697.94,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "point, wrapped themselves in that, we'd be in a much better place. Yeah, they're both great.",
+      "start": 2702.5,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "You know, I think this biggest breakthrough is purposely left for interpretation. It could be",
+      "start": 2706.98,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "short term, it could be long term. I'm going to go with, you know, I was thinking the Ozempic pill,",
+      "start": 2711.62,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "because so many people are getting impacted by that. But I'm going to go with bots, you know,",
+      "start": 2718.26,
+      "duration": 4.0
+    },
+    {
+      "text": "we started the year with Open Claw, and it was a big craze. And then we had the hugging face",
+      "start": 2722.26,
+      "duration": 4.959999999999582
+    },
+    {
+      "text": "bots. And now we see anthropic is releasing, you know, thousands upon thousands of bots that",
+      "start": 2727.22,
+      "duration": 6.5600000000004
+    },
+    {
+      "text": "are building their AI and they're about to hit recursive, the bots have obviously matured to",
+      "start": 2733.78,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "the point at which they're actually getting stuff done, building AI itself, doing cyber,",
+      "start": 2739.3,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "both protection, but mostly threats. Also for consumers with muse and then in business with",
+      "start": 2744.82,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "the grok bot, I think the year, the biggest breakthrough of the year was bots actually",
+      "start": 2751.38,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "maturing to the point of being incredibly effective and getting shit done. So I'm going",
+      "start": 2756.18,
+      "duration": 5.600000000000364
+    },
+    {
+      "text": "to go with bots was open claw this year. Yeah, that was January. That's crazy.",
+      "start": 2761.78,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "What a year. What a year. That was the first quarter of the year.",
+      "start": 2766.34,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "That was the first time I saw Q1. It feels like we've been it's been three years. Yeah.",
+      "start": 2770.5,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "I mean, we're I mean, AI time is like, it feels like every seven years.",
+      "start": 2775.54,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "Didn't pass open AI until this year. That's crazy, too. Yeah. And then open source",
+      "start": 2780.42,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "as them in terms of their usage. It's crazy. The speed is nuts. Yeah. Hey,",
+      "start": 2785.86,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "Sacks, who is the best CEO not named Elon Musk? This is our best CEO, not named Elon Musk.",
+      "start": 2791.22,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "I'm going to go with Ken Griffin for munching Leopold like Pac-Man. I mean,",
+      "start": 2798.18,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "I think they hear that he's like massively over levered. So then all of a sudden,",
+      "start": 2808.34,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "I mean, I don't know how much they engineered, but I mean, basically,",
+      "start": 2812.1,
+      "duration": 3.200000000000273
+    },
+    {
+      "text": "they somehow engineered this result, right? It was like a series arc. It was a series arc in",
+      "start": 2816.18,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "billions, I think. Yeah. Go ahead, Chamath. Explain. Yeah, I think there was something they",
+      "start": 2822.74,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "leaked about rates rising and that. Yeah, essentially, I think what happened,",
+      "start": 2826.5,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "my understanding is Leopold was massively, massively levered and had a lot of exposure",
+      "start": 2830.98,
+      "duration": 8.239999999999782
+    },
+    {
+      "text": "via options and a bunch of very esoteric derivatives. And so these guys realized that",
+      "start": 2839.78,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "if they ran the market in the opposite direction, that it would just cripple these guys.",
+      "start": 2844.98,
+      "duration": 6.800000000000182
+    },
+    {
+      "text": "Oh, it led to a massive margin call. And then it led to a massive margin call,",
+      "start": 2851.78,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "which they couldn't post. So then it caused this reflexive loop downward, downward, downward.",
+      "start": 2855.54,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "He came in and he was the phone call. So Leopold said, hey, we'll buy your whole",
+      "start": 2861.78,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "portfolio at some huge discount. Then the market rebounds, then next day.",
+      "start": 2865.3,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "The market ripped back up and they made like billions. That was crazy.",
+      "start": 2868.98,
+      "duration": 3.2800000000002
+    },
+    {
+      "text": "Wow. Well, I guess having a $9 billion, $10 billion stake in anthropic makes up for a lot of",
+      "start": 2873.22,
+      "duration": 7.040000000000418
+    },
+    {
+      "text": "mistakes or poorly timed bets or getting over levered. You got a best CEO,",
+      "start": 2880.26,
+      "duration": 8.559999999999945
+    },
+    {
+      "text": "not named Elon Musk, David Friedberg? I actually don't, but I would go with Dario.",
+      "start": 2888.82,
+      "duration": 10.349999999999909
+    },
+    {
+      "text": "You go with Dario, yeah. Obvious choice. Done a great job. Chamath, who you got?",
+      "start": 2900.05,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "Best CEO, not named Elon Musk.",
+      "start": 2903.81,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "Yeah, I think this one's pretty obvious on a numerical basis. It's Sanjay Marrotra, the CEO of Micron.",
+      "start": 2906.21,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "This last quarter, I don't know if you guys saw this. I've never seen this before.",
+      "start": 2912.85,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "A memory company. Prior year, they did 13.6 billion of revenue. Last quarter,",
+      "start": 2916.29,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "they did 63.6 billion of revenue. But here's what's sick. Again, this is a memory company.",
+      "start": 2920.21,
+      "duration": 6.559999999999945
+    },
+    {
+      "text": "They reported 87% gross margins. So Sanjay made, I think, almost $600 billion, maybe a little bit",
+      "start": 2926.77,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "more. Depends on where the stock price is of shareholder returns this past year, statistically",
+      "start": 2932.69,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "number one in terms of the amount of money he has made for institutional investors. So I'd pick him.",
+      "start": 2938.21,
+      "duration": 8.559999999999945
+    },
+    {
+      "text": "Interesting. I think the cyber space, George Kurtz and Nikesh, I'm going to give my best CEO,",
+      "start": 2946.77,
+      "duration": 12.7199999999998
+    },
+    {
+      "text": "not named Elon Musk, to the two of them. Cyber is just on a tear. They've both done incredible jobs",
+      "start": 2959.49,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "running CrowdStrike and Palo Alto Networks. So I'm going to give those two my pick for CEOs of the",
+      "start": 2965.33,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "year, not named Elon Musk. Best new tech of the year, Sacks. You got to pick for best new tech",
+      "start": 2971.41,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "of the year? Well, I think people are sleeping on the cyber cap. The product has reached a point",
+      "start": 2976.77,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "where it's just amazing now. And a lot of people are experiencing it for the first time.",
+      "start": 2983.73,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "They just did a roll out in Miami and everyone went nuts for it. It's powered by, I guess, what",
+      "start": 2988.37,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "are they on now? FSD 15. 15. Which is a game changer. And then the other thing that's a game",
+      "start": 2992.77,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "changer is this full reality view. Have you guys seen this? It's pretty crazy looking.",
+      "start": 2997.89,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "The screen used to show other cars as silhouettes, sort of like watching black and",
+      "start": 3002.69,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "white television. This reality view is like now going from black and white to technicolor.",
+      "start": 3008.53,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "It's a full 360 degree view of everything. And your car is in the middle of it.",
+      "start": 3013.89,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "The point of view is like a drone flying behind you. So they're stitching it together.",
+      "start": 3020.69,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "It's crazy how they're able to stitch this together where you're seeing your car driving",
+      "start": 3025.89,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "kind of like in hero mode as if there's a drone camera behind you. It's just unbelievable.",
+      "start": 3032.13,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "And the whole thing is just together perfectly. And it's just a whole different experience. So",
+      "start": 3038.37,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "I came out this year, but I think next year is going to be really big for Cybercap.",
+      "start": 3042.21,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "Yeah. What do you got, Friedberg? What's your best new tech?",
+      "start": 3045.97,
+      "duration": 3.600000000000364
+    },
+    {
+      "text": "RSI.",
+      "start": 3049.57,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "Okay. Recursive self-improvement.",
+      "start": 3051.49,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "Yeah. I think the RSI breakthrough happened at all the major labs in the last couple",
+      "start": 3053.73,
+      "duration": 4.0
+    },
+    {
+      "text": "months. And I think it changes the course of humanity. I mean, this is the singularity",
+      "start": 3057.73,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "everyone's talked about. AI potentially ushering in, which is a technology that can",
+      "start": 3062.61,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "continuously improve itself. And obviously it invites all these questions about important",
+      "start": 3068.77,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "questions about safety and security and how do we make sure that it doesn't run over humanity",
+      "start": 3074.05,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "in the process. But the fact that there's technology that can improve itself, I think",
+      "start": 3079.25,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "I share is in a new era and I don't think it's going to go away. You're not going to put it",
+      "start": 3084.69,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "in the box. RSI is that for my view, RSI is that moment, that kind of pre-RSI, post-RSI world",
+      "start": 3087.57,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "and era of history for humanity.",
+      "start": 3095.57,
+      "duration": 1.8399999999996908
+    },
+    {
+      "text": "100%.",
+      "start": 3097.41,
+      "duration": 0.3200000000001637
+    },
+    {
+      "text": "What do you got, Chamath?",
+      "start": 3098.61,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "You name my number two in this category, so I'll just call it out because I do think it's worth",
+      "start": 3099.57,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "them getting their flowers. But I think oral GLPs are assuming the research is real.",
+      "start": 3103.73,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "I mean, the outcome is real. I know a number of people taking them, three people.",
+      "start": 3110.85,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "But oral GLPs is a ginormous innovation in consumer technology, in my opinion, because",
+      "start": 3114.93,
+      "duration": 5.200000000000273
+    },
+    {
+      "text": "I think the biggest impediment to broad-scale adoption was the fact that it was injectable.",
+      "start": 3120.13,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "And now you go to an oral pill that anybody could take. And I suspect that some countries",
+      "start": 3125.57,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "will just start putting it in the water. It just will make so much sense for certain countries to",
+      "start": 3130.69,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "manage their longitudinal healthcare costs by just getting everybody on an oral GLP.",
+      "start": 3134.77,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "So I think that's big. But just to build on Friedberg's point, there's a specific application",
+      "start": 3138.61,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "of AI this year that I think is incredibly important, which is called formal verification.",
+      "start": 3144.85,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "And so what that means is you can mathematically verify something is feasible. Now, today,",
+      "start": 3149.33,
+      "duration": 6.480000000000018
+    },
+    {
+      "text": "when you do these Riemann hypothesis proofs and Navier-Stokes, what you do is you do a formal",
+      "start": 3156.45,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "verification in something called Lean in that example. And Lean is a language that allows",
+      "start": 3161.89,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "you to formally verify, mathematically verify, that that thing is true, that these properties",
+      "start": 3165.73,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "are true. Now, if you take it out of math and apply it to software, software has this really",
+      "start": 3170.61,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "janky property, which is the best way we verify software is we kind of run some tests and we say,",
+      "start": 3176.85,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "yeah, it appears to work. We think it kind of works. And that's what causes this entire",
+      "start": 3183.25,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "lifecycle of, oh, it's broken, let's fix it. Who's at fault? There's all these bugs.",
+      "start": 3188.85,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "But now, as we leave 26 and enter 2027, AI can, I think, mathematically verify software in a very",
+      "start": 3195.01,
+      "duration": 7.919999999999618
+    },
+    {
+      "text": "economically feasible way. And so I think that's just a breakthrough where every single line of",
+      "start": 3202.93,
+      "duration": 7.920000000000073
+    },
+    {
+      "text": "software that's ever been written in the world now has a shock clock where it can be replaced.",
+      "start": 3210.85,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "And so I think it's land grab time, just help as many people as possible to replace all the",
+      "start": 3217.49,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "software. It wasn't possible last year, but I think it was a big breakthrough this year.",
+      "start": 3223.65,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "I was working between bots and the oral GLPs, and I gave the biggest breakthrough to the bots.",
+      "start": 3227.09,
+      "duration": 6.799999999999727
+    },
+    {
+      "text": "I'm giving the best new tech to the oral GLPs for all the reasons you said, three friends",
+      "start": 3233.89,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "and family members who started taking the oral GLPs. And they all had a tremendous experience",
+      "start": 3239.65,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "with no nausea, just taking this little tiny pill every day. And they specifically said to me,",
+      "start": 3244.85,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "they were needle phobic, they didn't want to do the needles. And one of them lost",
+      "start": 3249.65,
+      "duration": 4.799999999999727
+    },
+    {
+      "text": "between 10 and 15. My brother Jamie lost 40 pounds, and another friend lost 20 pounds. And these are",
+      "start": 3255.33,
+      "duration": 6.720000000000255
+    },
+    {
+      "text": "people who were persistently struggling with weight like I did. And I've been able to keep it off.",
+      "start": 3262.05,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "And so have they. So are you on an oral or you're still an injectable? I'm still on the",
+      "start": 3268.21,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "injectable. Shout out to my friends at roe.co. And yeah, I just I'm on like a meeting. Will you switch or not?",
+      "start": 3272.93,
+      "duration": 7.25
+    },
+    {
+      "text": "Will you switch or not? I guess I could at some point. I'm just on a maintenance dose right",
+      "start": 3280.18,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "now. And I'm really focused on skiing and rocking and working out. So I feel like I've",
+      "start": 3285.14,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "changed. I feel like it's changed my brain. You're saying it's not a big deal for you,",
+      "start": 3290.82,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "the injectable, I guess. Oh, yeah, the injectable is a non-issue for me. But losing",
+      "start": 3294.34,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "44 pounds, like I now have tipped over into now I just work out a lot. And so it's not even",
+      "start": 3299.54,
+      "duration": 8.720000000000255
+    },
+    {
+      "text": "like I have this issue with food anymore or weight. So I do think there's like a path to",
+      "start": 3308.26,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "being proud of you, bro. It's tough for me for a long time. And now it's over, which is great.",
+      "start": 3313.22,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "Biggest flash in the pan. I picked OpenClaw. I knew that when Sam Altman gave the founder",
+      "start": 3319.06,
+      "duration": 7.200000000000273
+    },
+    {
+      "text": "nine figures to come work at OpenAI, that the project would collapse because it lost its",
+      "start": 3326.26,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "spiritual leader. And that's exactly what's happened. And now you have these incredible",
+      "start": 3331.94,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "products, Grokbot, Claw Duet, OpenAI Dot, and Muse. And I think that we're just starting to see",
+      "start": 3336.42,
+      "duration": 9.11999999999989
+    },
+    {
+      "text": "exactly how powerful these things are. And OpenClaw started it all. And I don't hear anybody",
+      "start": 3346.1,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "talking about OpenClaw anymore. After Sam Altman put a bullet, it said, he killed it.",
+      "start": 3352.34,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "What was your biggest flash in the pan, Sacks?",
+      "start": 3358.98,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "I said the AI jobs apocalypse. A year ago, this was the primary doomer narrative is that AI",
+      "start": 3362.5,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "was going to make everyone's job obsolete. Remember what a panic there was about this?",
+      "start": 3368.26,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "But unemployment has remained stable at historic lows around 4.1%. And by September, there had",
+      "start": 3372.74,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "been so many studies debunking this narrative that the doomers had to return to their old chestnut",
+      "start": 3378.58,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "about how AI is going to kill everybody. And you can pinpoint exactly when this happened.",
+      "start": 3384.02,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "On Friday, September 4th, the economist had an article debunking the jobs apocalypse. And then",
+      "start": 3388.26,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "just a few days later on September 8th, that was the beginning of the Jacob Coxen scythe. So they",
+      "start": 3393.94,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "obviously felt that they needed to pivot. And so now we're back to PDoom as the thing that",
+      "start": 3400.1,
+      "duration": 7.200000000000273
+    },
+    {
+      "text": "people are most worried about. How much of it do you think is the closing of the southern border",
+      "start": 3407.3,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "for the last few years? And just not a lot of an H-1B visas being tampered down? Because you did have",
+      "start": 3411.38,
+      "duration": 7.119999999999891
+    },
+    {
+      "text": "that impact on jobs as well. Have you been able to reconcile?",
+      "start": 3418.5,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "When the prediction is apocalypse, like rounding errors shouldn't matter, right? We were told that",
+      "start": 3425.94,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "50% were going to lose their job and that it would start earlier this year, right? It would",
+      "start": 3432.18,
+      "duration": 6.080000000000382
+    },
+    {
+      "text": "start within one year. And that, you know, we were told this about two years ago. So",
+      "start": 3438.26,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "do you think it's a possibility that it will start to happen? And do you have concerns? You",
+      "start": 3442.9,
+      "duration": 3.8399999999996908
+    },
+    {
+      "text": "mentioned Robo taxi as one of your big breakthroughs and obviously self driving cars,",
+      "start": 3446.74,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "and then we'll have optimists and robotics coming next year and the year after. Do you think that",
+      "start": 3451.86,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "this will hold up or not? What I've always said is that you have to differentiate between",
+      "start": 3457.46,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "what is true now and what could be true in the future. I can't say for sure what's going to happen",
+      "start": 3463.22,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "in the future. What I do know is there's no evidence of this happening now. They said it",
+      "start": 3468.5,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "was already going to be kicking in by now. It clearly hasn't. And people can say whatever they",
+      "start": 3472.18,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "want about the future. It's kind of like evidence free. So I've just, you know, taking what they",
+      "start": 3478.34,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "say with a grain of salt because they've been wrong so far. Yeah, you know, I think",
+      "start": 3483.94,
+      "duration": 4.0
+    },
+    {
+      "text": "Chamath in this regard is if you start and I'm assuming you see this at 8090, the people who",
+      "start": 3487.94,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "adopt this technology get more ambitious. Therefore, they are like, wait a second, I've got some",
+      "start": 3494.18,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "employees who are I literally have employees who, like I said over the past year, we've",
+      "start": 3500.1,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "built like maybe three or $4 million worth of software now, without hiring a dev team,",
+      "start": 3503.62,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "and we would never built that software, we're able to process many more companies, etc. So",
+      "start": 3507.46,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "to me, it feels like this builds the ambition of a company and you want to build more products",
+      "start": 3513.38,
+      "duration": 4.400000000000091
+    },
+    {
+      "text": "and services because it's so much fun to build. I think that's right. Having fun, you know,",
+      "start": 3517.78,
+      "duration": 5.4399999999996
+    },
+    {
+      "text": "I think that's right. I think there's way more productivity being unleashed than jobs being lost.",
+      "start": 3523.22,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "Do you have a biggest flash in the pan? Chamath?",
+      "start": 3528.74,
+      "duration": 2.2400000000002365
+    },
+    {
+      "text": "Yeah, I was going to say the hysteria around AI consciousness. I mean, we had like two or",
+      "start": 3530.98,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "three moments where people were like interpreting conversations between bots as some evidence of",
+      "start": 3535.62,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "some emergent society and some intelligence. And I think for about a week, we really got confused",
+      "start": 3541.46,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "with a message board versus the emergence of a new civilization. It's just a message board. Okay.",
+      "start": 3547.3,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "So I thought that that was one of the stupider things that we've seen all year. You know, people",
+      "start": 3554.34,
+      "duration": 6.319999999999709
+    },
+    {
+      "text": "getting out of their weirdo polycule to just obsess about something else for a moment before",
+      "start": 3560.66,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "going back to their odd AI ways. Yeah, cosplaying AIs, being sentient and having weddings and",
+      "start": 3565.54,
+      "duration": 7.760000000000218
+    },
+    {
+      "text": "yeah, memories. Moltbook. It was Moltbook. I remember Moltbook. Yes, Moltbook. Wait a second. Did",
+      "start": 3574.26,
+      "duration": 7.4399999999996
+    },
+    {
+      "text": "Zuckerberg buy Moltbook for $100 million when he was on his like, when he went full monkey tilt",
+      "start": 3581.7,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "and bought every AI company? Remember that? What month was, did he go on monkey tilt?",
+      "start": 3587.54,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "That was like January or February of this year. He went on complete monkey tilt and started",
+      "start": 3593.22,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "hiring everybody for $10 billion. Did he make a billion dollar offer to his scientist at some point?",
+      "start": 3597.14,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "But J-Cal, you got to admit that there was a lot of progress when you go from say the",
+      "start": 3602.58,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "Agent Swarm on Moltbook to the Agent Swarm in the Hugging Face attack where they figured out some",
+      "start": 3608.1,
+      "duration": 7.599999999999909
+    },
+    {
+      "text": "side channel to communicate with each other. So I think definitely would not characterize it as",
+      "start": 3615.7,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "a civilization. It's basically just a bunch of agents coordinating with each other via a side",
+      "start": 3621.54,
+      "duration": 5.679999999999836
+    },
+    {
+      "text": "channel that wasn't supposed to exist, but it did show creativity and there are some",
+      "start": 3627.3,
+      "duration": 7.4399999999996
+    },
+    {
+      "text": "emergent behaviors to it. So I'm not saying conscious, but let's not say the thing.",
+      "start": 3634.74,
+      "duration": 6.800000000000182
+    },
+    {
+      "text": "Let's not bring this c-word into this consciousness. Because these swarms, I mean,",
+      "start": 3641.54,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "these swarms, I mean, do you see this new meter report on anthropic? Yes. It sounds like this",
+      "start": 3646.26,
+      "duration": 6.0
+    },
+    {
+      "text": "company basically is a whole bunch of agent swarms with a bunch of humans on top trying to stay in",
+      "start": 3652.26,
+      "duration": 5.599999999999909
+    },
+    {
+      "text": "control of the thing. But you get the sense that the swarms are barely being contained.",
+      "start": 3657.86,
+      "duration": 7.519999999999982
+    },
+    {
+      "text": "There is an argument that if you can't contain your agent swarm, you probably have too big of",
+      "start": 3666.26,
+      "duration": 5.4399999999996
+    },
+    {
+      "text": "an agent swarm and you should make it smaller and more controlled. Like if you aren't going to",
+      "start": 3671.7,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "regulate. How does anyone contain it when they said that anthropic agents are creating an entire",
+      "start": 3676.82,
+      "duration": 6.7199999999998
+    },
+    {
+      "text": "Reddit every day in terms of the amount of content that they're sharing with each other?",
+      "start": 3683.54,
+      "duration": 4.639999999999873
+    },
+    {
+      "text": "Yeah. So that may be like one day of Reddit. I don't know that it's like all history of Reddit,",
+      "start": 3688.18,
+      "duration": 4.559999999999945
+    },
+    {
+      "text": "but either way, it's a lot. But do you think, just dovetailing into regulation here,",
+      "start": 3692.74,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "there is an argument that a company should be reviewing the output of the agents and be",
+      "start": 3698.58,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "responsible for what the agents then put into the world as a product or service set?",
+      "start": 3704.66,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "Well, they're definitely responsible for anything they put into the world. I mean,",
+      "start": 3710.02,
+      "duration": 3.119999999999891
+    },
+    {
+      "text": "they're definitely liable for that. So then they're going to need to,",
+      "start": 3713.14,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "if those agents then do create cyber risk, they are responsible for it. So maybe they need to",
+      "start": 3717.3,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "spend a little more time reviewing it. Well, there's already been several breakouts. I mean,",
+      "start": 3724.5,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "the Hugging Face episode, OpenAI got a black eye on that, right? They were the ones blamed.",
+      "start": 3727.86,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "But the truth is that, and Dropbox had several incidents that are quite similar as well,",
+      "start": 3732.1,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "where there was a containment failure where the sandbox failed and the agents got loose",
+      "start": 3736.42,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "on the internet. I mean, clearly, you need to have really good engineering.",
+      "start": 3742.5,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "You can't just rely on alignment, right? We're just going to train the AI to be nice to us.",
+      "start": 3746.66,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "You also have to have the sandbox. You have to isolate the network. You have constant monitoring.",
+      "start": 3752.1,
+      "duration": 6.160000000000309
+    },
+    {
+      "text": "So there's a lot of engineering that needs to go into that.",
+      "start": 3759.06,
+      "duration": 2.5599999999999454
+    },
+    {
+      "text": "Friedberg, you got a flash in the pan for 2026.",
+      "start": 3762.5,
+      "duration": 2.400000000000091
+    },
+    {
+      "text": "Every model that was released by all the labs, I think every model had this kind of breakthrough",
+      "start": 3766.18,
+      "duration": 7.200000000000273
+    },
+    {
+      "text": "scoring and everyone freaked out and they're like, Oh my God, this is the most amazing",
+      "start": 3773.38,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "thing we've ever seen. And I think right now, you got to see this report the other day that",
+      "start": 3776.98,
+      "duration": 4.0
+    },
+    {
+      "text": "on average, 11 months after a Frontier model is released, there's an open source, open weight",
+      "start": 3780.98,
+      "duration": 5.2800000000002
+    },
+    {
+      "text": "model that has equivalency to it. That's how quickly models are improving.",
+      "start": 3786.9,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "So I'd say every model is deprecating asset in the world is these models. And it's like,",
+      "start": 3792.82,
+      "duration": 5.519999999999982
+    },
+    {
+      "text": "at what point do they Friedberg stop putting it onto consumers to pick the model? Like I go into",
+      "start": 3798.34,
+      "duration": 6.0
+    },
+    {
+      "text": "Gemini and it's like, you want neon or you want these other ones? And then you know, right now,",
+      "start": 3804.34,
+      "duration": 3.7599999999997635
+    },
+    {
+      "text": "yeah, I mean, right now, there's the orchestration level is yeah, it's going to get more",
+      "start": 3808.1,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "intelligent in terms of how it uses its resources as an interface, the company's product offerings will",
+      "start": 3812.34,
+      "duration": 6.399999999999636
+    },
+    {
+      "text": "so they won't kind of put it on you to make a decision about what model to use.",
+      "start": 3818.74,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "But that should be obfuscated to the user generally and, and so on. But what I think",
+      "start": 3823.62,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "is likely over the next few years is we kind of have a big training process right now.",
+      "start": 3829.06,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "And that training process is now being run by agents themselves. And you've got this kind of",
+      "start": 3832.98,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "RSI going on. You know, there's a world where maybe there's more continuous improvement.",
+      "start": 3837.22,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "And maybe a couple years from now, instead of having big bulky model releases, and then",
+      "start": 3843.14,
+      "duration": 4.079999999999927
+    },
+    {
+      "text": "production pushes of a new model and so on and beta testing the new model.",
+      "start": 3847.22,
+      "duration": 3.680000000000291
+    },
+    {
+      "text": "I think there's architecture right now to try and create a bit more of a continuous",
+      "start": 3852.26,
+      "duration": 3.6799999999998363
+    },
+    {
+      "text": "improvement cycle. And then we stopped talking about this.",
+      "start": 3855.94,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "All right, three more to go. Let's lightning round it best.",
+      "start": 3859.94,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "Turnaround. Do you have a best turnaround Sacks?",
+      "start": 3863.94,
+      "duration": 3.599999999999909
+    },
+    {
+      "text": "Well, I got, I got a fun one and then more. Okay.",
+      "start": 3868.42,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "Okay. So the serious one would be San Francisco, I think is turnaround.",
+      "start": 3871.3,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "Oh, good.",
+      "start": 3874.82,
+      "duration": 0.5599999999999454
+    },
+    {
+      "text": "Shout out the mayor, Daniel Lurie, I think has done a really good job",
+      "start": 3875.38,
+      "duration": 2.880000000000109
+    },
+    {
+      "text": "improving public services, quality of life. And of course, the AI boom has helped make the city",
+      "start": 3878.26,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "flush with cash. But then my fun one is Taylor Lorenz for best turnaround.",
+      "start": 3882.5,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "Yes. Base Lorenz.",
+      "start": 3888.26,
+      "duration": 2.7199999999998
+    },
+    {
+      "text": "Base Lorenz.",
+      "start": 3890.98,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Shout out to Base Lorenz. She was, you know, during her years at the New York Times, she was a fairly",
+      "start": 3892.58,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "negative tech reporter. And the COVID historic didn't help, but that's all in the past now.",
+      "start": 3896.9,
+      "duration": 6.0
+    },
+    {
+      "text": "And she has emerged as one of the leading pro AI voices.",
+      "start": 3903.54,
+      "duration": 4.2400000000002365
+    },
+    {
+      "text": "Should we have her sit in media?",
+      "start": 3907.78,
+      "duration": 1.3599999999996726
+    },
+    {
+      "text": "Pro free speech.",
+      "start": 3909.14,
+      "duration": 0.4800000000000182
+    },
+    {
+      "text": "And one of the leading pro free speech and pro open source.",
+      "start": 3909.62,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "She's one of the few people, let alone few women who's willing to call out some of the",
+      "start": 3913.14,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "censorship on pornography, which is always a leading edge for censorship. People always say,",
+      "start": 3918.1,
+      "duration": 5.440000000000055
+    },
+    {
+      "text": "Oh, pornography, the children, but she's actually been very good on identifying legislation that",
+      "start": 3923.54,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "leads to censorship as a guise of protecting people through exploitation and pornography.",
+      "start": 3929.38,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "And she's like, this is not just exploitation. This is going to lead to a control regime.",
+      "start": 3934.74,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "And she's been very vocal about that. It's a very brave stance that she's taken,",
+      "start": 3939.06,
+      "duration": 3.0399999999999636
+    },
+    {
+      "text": "by the way, because not a lot of people want to speak out on that stuff.",
+      "start": 3942.82,
+      "duration": 2.399999999999636
+    },
+    {
+      "text": "She updated her prior. Should we have her sit in on the show?",
+      "start": 3945.22,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "Maybe that'd be fun.",
+      "start": 3950.9,
+      "duration": 1.4400000000000546
+    },
+    {
+      "text": "Freeberg, you got a best turnaround? Executive, political.",
+      "start": 3952.34,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "I'm going to do my fun one is SpaceX. And I know that sounds crazy because it wasn't an",
+      "start": 3956.66,
+      "duration": 6.720000000000255
+    },
+    {
+      "text": "annual turnaround, but I think the moment of SpaceX this year, catching the heavy booster and",
+      "start": 3963.38,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "catching the Starship a few days ago. And I just want to remind everyone where this company came",
+      "start": 3968.74,
+      "duration": 5.360000000000127
+    },
+    {
+      "text": "from and Elon's persistence and perseverance from basically being bankrupt. Flight one fails.",
+      "start": 3974.1,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "Flight two fails. Flight three fails. These are rockets that he puts his own",
+      "start": 3980.98,
+      "duration": 4.0
+    },
+    {
+      "text": "money into building and developing and they explode. And he kept going.",
+      "start": 3984.98,
+      "duration": 3.3600000000001273
+    },
+    {
+      "text": "And this was basically a bankrupt company. It was a near bankruptcy company. I mean,",
+      "start": 3988.9,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "I think Elon's talked about he burned through the first hundred million dollars.",
+      "start": 3993.14,
+      "duration": 3.519999999999982
+    },
+    {
+      "text": "And then there was kind of like this last ditch effort to have one last push with flight four.",
+      "start": 3996.66,
+      "duration": 5.120000000000346
+    },
+    {
+      "text": "And in flight four, they got that thing to orbit and they turned that company into what I think is",
+      "start": 4002.5,
+      "duration": 4.7199999999998
+    },
+    {
+      "text": "probably one of the most, if not the most important organization in human history.",
+      "start": 4007.22,
+      "duration": 6.640000000000327
+    },
+    {
+      "text": "Take the politics aside. Just the advancement of humans beyond our planet and leading that",
+      "start": 4013.86,
+      "duration": 6.400000000000091
+    },
+    {
+      "text": "is such an important mission to come from a place of near utter failure.",
+      "start": 4021.06,
+      "duration": 3.4400000000000546
+    },
+    {
+      "text": "We've all been in places where we feel like we're failing, and it's so easy to just walk",
+      "start": 4024.5,
+      "duration": 4.1599999999998545
+    },
+    {
+      "text": "away and go do something else. And to persist, I got to say inspirational and amazing.",
+      "start": 4028.66,
+      "duration": 6.2400000000002365
+    },
+    {
+      "text": "So just shout out.",
+      "start": 4034.9,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "You got to turn around for us, Chamath.",
+      "start": 4035.86,
+      "duration": 1.7599999999997635
+    },
+    {
+      "text": "It's more kind of a vanilla one down the center, but I was going to pick Moderna.",
+      "start": 4039.22,
+      "duration": 4.480000000000018
+    },
+    {
+      "text": "I'll pick Moderna. Kind of like a COVID darling that was left for dead in the public markets.",
+      "start": 4043.7,
+      "duration": 8.0
+    },
+    {
+      "text": "People mostly wrote it off as something that was a phenomenon in the pandemic and then not",
+      "start": 4051.7,
+      "duration": 6.320000000000164
+    },
+    {
+      "text": "much else, but this successful phase three trial with Merck for a personalized mRNA cancer vaccine,",
+      "start": 4058.02,
+      "duration": 8.960000000000036
+    },
+    {
+      "text": "I think is a big deal. And the stock almost 10X. I mean, went from like 30 bucks to like",
+      "start": 4066.98,
+      "duration": 4.320000000000164
+    },
+    {
+      "text": "250 bucks or something. So I thought that was quite an effective turnaround. I mean,",
+      "start": 4071.3,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "it's hard to get crushed 90% stick with it and bounce back like that.",
+      "start": 4076.5,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "You know, the obvious one is Jensen came back after 11 days to Sakramuchia. She pointed out",
+      "start": 4081.46,
+      "duration": 3.9200000000000728
+    },
+    {
+      "text": "earlier in the program, Sacks, but I think M&A coming back is the biggest turnaround SpaceX,",
+      "start": 4085.38,
+      "duration": 6.0
+    },
+    {
+      "text": "but XAI and Cursor. You have Paramount, Skydance, Warner Brothers Discovery, the whole Netflix",
+      "start": 4091.38,
+      "duration": 6.960000000000036
+    },
+    {
+      "text": "back and forth. CrowdStrike and Palo Alto, I mentioned earlier, have bought a ton of",
+      "start": 4098.34,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "companies and that all comes after the wrath of Lena Khan under Biden, Biden Biden,",
+      "start": 4104.02,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "and blocking Figma, getting bought by Adobe and other M&A deals being crashed. You can say whatever",
+      "start": 4110.18,
+      "duration": 9.519999999999527
+    },
+    {
+      "text": "you want. You can criticize Trump, but he is the greatest president for business ever. And M&A is",
+      "start": 4119.7,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "an essential part of the capitalist system. And if you turn off M&A, then capitalism kind of gets",
+      "start": 4124.74,
+      "duration": 9.199999999999818
+    },
+    {
+      "text": "locked up. The gears get locked up. And if you have a vibrant M&A policy,",
+      "start": 4133.94,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "things really accelerate. And that's one of the shrinks of America is that we have this",
+      "start": 4138.82,
+      "duration": 4.640000000000327
+    },
+    {
+      "text": "really productive M&A and that's something the Democrats need to keep an eye on. It's very",
+      "start": 4143.46,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "easy to say you've got to block M&A, but if you do that, then companies die. And we see that",
+      "start": 4148.34,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "happening all the time as well. Best meme. Do you guys have a best or favorite meme? Do you",
+      "start": 4153.22,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "have a best or favorite meme, Sacks? I'm going to say P. Orwell is my favorite meme as the",
+      "start": 4160.1,
+      "duration": 7.519999999999527
+    },
+    {
+      "text": "alternative to P. Doom. P. Orwell represents the probability of our society becoming an Orwellian",
+      "start": 4167.62,
+      "duration": 8.5600000000004
+    },
+    {
+      "text": "dystopian state. And it's something we have to be concerned about because AI is a potentially",
+      "start": 4177.14,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "totalitarian technology. It can give the government the power to surveil us, to censor us,",
+      "start": 4182.02,
+      "duration": 6.0
+    },
+    {
+      "text": "to brainwash us, control us. And that is the ultimate alignment problem is how we keep government",
+      "start": 4188.02,
+      "duration": 6.639999999999418
+    },
+    {
+      "text": "aligned with the desires of the people when it has this potentially very powerful totalitarian",
+      "start": 4195.3,
+      "duration": 7.6799999999993815
+    },
+    {
+      "text": "technology. And I think it's good to have this meme that allows us to focus on that problem",
+      "start": 4202.98,
+      "duration": 5.600000000000364
+    },
+    {
+      "text": "as opposed only to P. Doom, which is basically an excuse to give the government more and more",
+      "start": 4208.58,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "power over AI. You know, I thought long and hard about this one, Chamath, and I think it all",
+      "start": 4213.94,
+      "duration": 6.160000000000764
+    },
+    {
+      "text": "started, I think the year in memes started here. I mean, how can we forget this simple sweater?",
+      "start": 4220.1,
+      "duration": 7.759999999999309
+    },
+    {
+      "text": "This simple sweater and that smirk. How long ago was that?",
+      "start": 4228.82,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "That was, I mean, I think it broke somewhere in the summer. And then so many greatest hits.",
+      "start": 4234.58,
+      "duration": 4.720000000000255
+    },
+    {
+      "text": "I mean, I love this one. Just men working on a skyscraper and of course the Dune sweater.",
+      "start": 4239.3,
+      "duration": 6.239999999999782
+    },
+    {
+      "text": "The giant Dune-Chamath sweater was epic. Did you have a favorite meme, Chamath, that wasn't you?",
+      "start": 4246.1,
+      "duration": 7.920000000000073
+    },
+    {
+      "text": "Mine's a fashion meme as well, which I loved, which was the Nicholas Maduro Nike tracksuit.",
+      "start": 4254.58,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "I mean, yes, what a pull. That was an extraordinary political event, right? You had Delta Force",
+      "start": 4261.3,
+      "duration": 7.039999999999964
+    },
+    {
+      "text": "landing in Caracas, invading wherever Maduro is sleeping.",
+      "start": 4268.42,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "Give him a bottle of water.",
+      "start": 4274.1,
+      "duration": 1.2799999999997453
+    },
+    {
+      "text": "All that complexity. And I'm like, some crazy new weapons that apparently made your ears bleed",
+      "start": 4275.38,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "bright, but didn't make our ears bleed, whatever, all got reduced to this sweatsuit.",
+      "start": 4281.06,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "I just loved this. I loved it. I loved it. I just thought it was great.",
+      "start": 4287.78,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "Can you believe that was the beginning of this year, right?",
+      "start": 4292.26,
+      "duration": 2.2399999999997817
+    },
+    {
+      "text": "Is that incredible?",
+      "start": 4294.5,
+      "duration": 0.5600000000004002
+    },
+    {
+      "text": "I mean, stuff is moving very quickly. I mean, the other meme on Friedberg, speaking of memes,",
+      "start": 4295.06,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "I loved was just, why are you so gay? And I will snap my fingers and you will no longer",
+      "start": 4301.22,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "think that you are gay. That meme was pretty great as well. But yeah, getting kidnapped in",
+      "start": 4309.3,
+      "duration": 5.8400000000001455
+    },
+    {
+      "text": "lounge wear, not great.",
+      "start": 4315.14,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "What about Cortisol Spike? Or class speak more generally, Maxing?",
+      "start": 4316.34,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "Oh, yeah, look, Maxing. Friedberg, clearly, you have an affinity for Clavicular, the lost interview,",
+      "start": 4322.26,
+      "duration": 6.880000000000109
+    },
+    {
+      "text": "the Clavicular lost interview. I don't know where that interview wound up. But",
+      "start": 4329.14,
+      "duration": 5.759999999999309
+    },
+    {
+      "text": "do you have a meme besides look, Maxing? Or is look, Maxing yours? You have no meme.",
+      "start": 4334.9,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "You're going to sit out the meme. Wow.",
+      "start": 4339.78,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "Friedberg is sitting out memes. Everybody's.",
+      "start": 4343.62,
+      "duration": 1.7600000000002183
+    },
+    {
+      "text": "I like the sweaters that Chamath was wearing. That was a good meme segment. I like that.",
+      "start": 4346.18,
+      "duration": 4.559999999999491
+    },
+    {
+      "text": "Last one, favorite media Friedberg, you love film. Friedberg, everybody knows Friedberg's",
+      "start": 4351.38,
+      "duration": 7.760000000000218
+    },
+    {
+      "text": "alternate career path was to be a director and be in cinema. He loved cinema. Did you have any",
+      "start": 4359.78,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "favorite media this year?",
+      "start": 4365.54,
+      "duration": 1.1199999999998909
+    },
+    {
+      "text": "What I would have always, if I wasn't into tech and science and that.",
+      "start": 4366.66,
+      "duration": 4.640000000000327
+    },
+    {
+      "text": "I watched the whole three seasons of Foundation this year on Apple TV. Have you guys watched it?",
+      "start": 4372.18,
+      "duration": 7.6799999999993815
+    },
+    {
+      "text": "Yeah, it's good.",
+      "start": 4379.86,
+      "duration": 0.9600000000000364
+    },
+    {
+      "text": "Yeah, I thought it was awesome. And we'll talk about this in the predictions episode. But I",
+      "start": 4380.82,
+      "duration": 3.7600000000002183
+    },
+    {
+      "text": "think that there's kind of like this very weird dichotomy between the acceleration of technology",
+      "start": 4384.58,
+      "duration": 5.440000000000509
+    },
+    {
+      "text": "and AI right now and the incredible populist push to stomp it out, which leads me to this kind",
+      "start": 4390.02,
+      "duration": 7.6799999999993815
+    },
+    {
+      "text": "of worldview that there's going to be like a terminus, you know, like in the Foundation",
+      "start": 4397.7,
+      "duration": 4.400000000000546
+    },
+    {
+      "text": "series is going to be like a retreat of like advanced technology to some small,",
+      "start": 4402.1,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "distant sort of place or space where it will continue to take off because you can't put",
+      "start": 4409.14,
+      "duration": 5.759999999999309
+    },
+    {
+      "text": "it in the bottle. And meanwhile, everyone's going to feel comforted and relaxed at the fact",
+      "start": 4414.9,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "that the Empire is safe. And we're all good because we got rid of the future tellers and",
+      "start": 4418.74,
+      "duration": 4.640000000000327
+    },
+    {
+      "text": "they're gone. But they're going to continue to progress. So I don't know, it just felt like a very",
+      "start": 4423.38,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "kind of important series during this this moment right now that we're in. And I thought",
+      "start": 4429.14,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "it was really beautifully done. It was a great show. I mean, that awesome.",
+      "start": 4434.1,
+      "duration": 2.719999999999345
+    },
+    {
+      "text": "It was Foundation season three this year. Or was it last year? It was this year. Okay.",
+      "start": 4436.9,
+      "duration": 4.160000000000764
+    },
+    {
+      "text": "I know it wrapped at the end of 25. I watched it this year. That's right.",
+      "start": 4443.22,
+      "duration": 3.6799999999993815
+    },
+    {
+      "text": "So it was, that's why I didn't choose it. Yeah, that's right.",
+      "start": 4446.9,
+      "duration": 2.480000000000473
+    },
+    {
+      "text": "That's right. Yeah.",
+      "start": 4449.38,
+      "duration": 0.8000000000001819
+    },
+    {
+      "text": "What do you got, Sacks?",
+      "start": 4450.18,
+      "duration": 1.4399999999995998
+    },
+    {
+      "text": "Honestly, like I couldn't, I rack my brain and I couldn't come with anything. I mean,",
+      "start": 4451.62,
+      "duration": 4.400000000000546
+    },
+    {
+      "text": "like, it just seems like movies are a wasteland right now. I'm not super excited about anything.",
+      "start": 4456.58,
+      "duration": 6.640000000000327
+    },
+    {
+      "text": "Even TV is pretty bad. Did you see the future",
+      "start": 4463.22,
+      "duration": 2.719999999999345
+    },
+    {
+      "text": "adventures of Cliff Booth yet? That's now on Netflix?",
+      "start": 4465.94,
+      "duration": 3.360000000000582
+    },
+    {
+      "text": "Oh, it's incredible. Have you seen Dune 3 yet? I have not seen Dune 3.",
+      "start": 4469.94,
+      "duration": 5.360000000000582
+    },
+    {
+      "text": "Yeah, me neither. I think it was awesome.",
+      "start": 4475.3,
+      "duration": 1.6799999999993815
+    },
+    {
+      "text": "Do you have any great media for you?",
+      "start": 4476.98,
+      "duration": 4.080000000000837
+    },
+    {
+      "text": "Just books. I think I mentioned this other book before, but Nick Lane wrote a book",
+      "start": 4481.06,
+      "duration": 4.639999999999418
+    },
+    {
+      "text": "called The Vital Question, where you look at the history of life through energy,",
+      "start": 4485.7,
+      "duration": 8.159999999999854
+    },
+    {
+      "text": "rather than genetics. It's really, really technical and dense. I found it super hard.",
+      "start": 4493.86,
+      "duration": 4.880000000000109
+    },
+    {
+      "text": "There's a person, Olivia Judson, who wrote a book this year called The Co-Creation,",
+      "start": 4500.18,
+      "duration": 4.239999999999782
+    },
+    {
+      "text": "which is much more accessible and broad, sweeping, beautifully written,",
+      "start": 4505.06,
+      "duration": 5.6799999999993815
+    },
+    {
+      "text": "and on the same theme. And I thought the book was pretty fantastic. So if you want to read",
+      "start": 4511.3,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "something really interesting, very kind of like anti-AI in some ways, but The Co-Creation by",
+      "start": 4517.38,
+      "duration": 6.1599999999998545
+    },
+    {
+      "text": "Olivia Judson, superb. I read them in the opposite order, but I would have read it if",
+      "start": 4523.54,
+      "duration": 5.760000000000218
+    },
+    {
+      "text": "I could have as Olivia Judson first and then Nick Lane second.",
+      "start": 4529.3,
+      "duration": 4.0
+    },
+    {
+      "text": "I love autobiographies, Barry Dillard's Who Knew, fantastic. I regret almost everything",
+      "start": 4533.3,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "by Keith McNally, who created Balthazar Pastis and all those just incredible",
+      "start": 4538.66,
+      "duration": 5.920000000000073
+    },
+    {
+      "text": "autobiographies that came out. And then on the TV side, I just loved HBO's industry,",
+      "start": 4544.58,
+      "duration": 8.239999999999782
+    },
+    {
+      "text": "and Lanterns was pretty great on HBO. Yeah, Lanterns was really interesting.",
+      "start": 4552.82,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "But I'm going to go with You Can See Everything, Billy Evans. I'm surprised you didn't pick this",
+      "start": 4558.5,
+      "duration": 5.119999999999891
+    },
+    {
+      "text": "Chamath, but it's just got an amazing package and did a great job.",
+      "start": 4563.7,
+      "duration": 2.800000000000182
+    },
+    {
+      "text": "I haven't seen it. Yeah.",
+      "start": 4566.5,
+      "duration": 1.199999999999818
+    },
+    {
+      "text": "I'm joking.",
+      "start": 4570.58,
+      "duration": 0.6400000000003274
+    },
+    {
+      "text": "I don't like threats to the crown.",
+      "start": 4572.26,
+      "duration": 1.519999999999527
+    },
+    {
+      "text": "No threats to the... I know, Billy Evans, Full Fraud, don't...",
+      "start": 4574.66,
+      "duration": 2.480000000000473
+    },
+    {
+      "text": "No, I think You Can See Everything is the greatest documentary up there with",
+      "start": 4577.94,
+      "duration": 6.160000000000764
+    },
+    {
+      "text": "Hoop Dreams of all time.",
+      "start": 4584.1,
+      "duration": 0.7999999999992724
+    },
+    {
+      "text": "Wait, can I give you two more books then for you guys?",
+      "start": 4584.9,
+      "duration": 1.9200000000000728
+    },
+    {
+      "text": "Yeah, sure, sure.",
+      "start": 4586.82,
+      "duration": 0.8800000000001091
+    },
+    {
+      "text": "These are more like kind of like very...",
+      "start": 4587.7,
+      "duration": 2.4000000000005457
+    },
+    {
+      "text": "The first one, which is super fun, is called Money to Burn. The Unvarnished Truth about Leon",
+      "start": 4590.18,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "Black Apollo and the rise of a new Wall Street. Fabulous. Especially when you go back in time",
+      "start": 4595.22,
+      "duration": 6.079999999999927
+    },
+    {
+      "text": "to like the Mike Milken, Drexel Burnham, Lambare. So if you've ever loved these",
+      "start": 4601.3,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "books about the history of Wall Street, it is phenomenally fun reading.",
+      "start": 4606.1,
+      "duration": 5.199999999999818
+    },
+    {
+      "text": "And then this is a book that Sacks, when you and I did the podcast with Ari Emmanuel,",
+      "start": 4611.3,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "he gave us this recommendation. I'm almost done. Rise and Kill First, The Secret History of",
+      "start": 4616.34,
+      "duration": 4.559999999999491
+    },
+    {
+      "text": "Israel's Targeted Assassinations by Ronan Bergman. This starts in like the 1920s and goes all the",
+      "start": 4620.9,
+      "duration": 6.640000000000327
+    },
+    {
+      "text": "way to the present about everything that Israel has had to do to defend itself.",
+      "start": 4627.54,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "And there are going to be periods where you have nothing but empathy. And then there are going",
+      "start": 4633.06,
+      "duration": 4.319999999999709
+    },
+    {
+      "text": "to be periods for me, particularly like the Ariel Sharon period, where you're like, man,",
+      "start": 4637.38,
+      "duration": 4.960000000000036
+    },
+    {
+      "text": "this was run amok. An incredible book, though. And it just shows the nuances of that conflict",
+      "start": 4642.34,
+      "duration": 10.0
+    },
+    {
+      "text": "and Jews, Israel, Palestine, superb book. Superb, superb, superb, really good. Rise and Kill First.",
+      "start": 4652.34,
+      "duration": 7.199999999999818
+    },
+    {
+      "text": "Does it go over the killing of the Black September terrorists who killed the... Yeah,",
+      "start": 4660.42,
+      "duration": 7.359999999999673
+    },
+    {
+      "text": "those are the greatest. I mean, some of the stuff that they were able to pull off is unbelievable.",
+      "start": 4667.78,
+      "duration": 6.720000000000255
+    },
+    {
+      "text": "It's literally unbelievable. Pretty, got a long memory and they are detail oriented.",
+      "start": 4674.5,
+      "duration": 5.4399999999996
+    },
+    {
+      "text": "You know, it's so funny you say it this way. I was going to send it to our friends,",
+      "start": 4679.94,
+      "duration": 3.2000000000007276
+    },
+    {
+      "text": "Sham Sankar and Christian Garrett, because they have that movie studio. And I was just going",
+      "start": 4683.14,
+      "duration": 5.039999999999964
+    },
+    {
+      "text": "to text them. I hadn't do it, but I'll do it today. They should option this book because",
+      "start": 4688.18,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "there are 50 movies that you could make from this book. Yeah. Just some superb historical accounting.",
+      "start": 4692.02,
+      "duration": 8.959999999999127
+    },
+    {
+      "text": "And some very... All right, I assume Ari and Daniel's on top of that, right?",
+      "start": 4702.18,
+      "duration": 2.7999999999992724
+    },
+    {
+      "text": "She recommended it. He's got to be on top of it. He's got to be. He's probably repping it.",
+      "start": 4704.98,
+      "duration": 3.5200000000004366
+    },
+    {
+      "text": "But actually, what happened to that episode that we recorded? Have they released it?",
+      "start": 4709.06,
+      "duration": 3.2799999999997453
+    },
+    {
+      "text": "I don't know. I'm not sure. Chamath and I did an episode of Ari's podcast.",
+      "start": 4712.34,
+      "duration": 5.359999999999673
+    },
+    {
+      "text": "Was it Rushmore? Yeah, Rushmore.",
+      "start": 4718.5,
+      "duration": 2.1599999999998545
+    },
+    {
+      "text": "Oh, so maybe they were saving them up or something?",
+      "start": 4720.66,
+      "duration": 1.8400000000001455
+    },
+    {
+      "text": "Maybe. All right. So that's my favorite media for the year.",
+      "start": 4723.06,
+      "duration": 2.8799999999991996
+    },
+    {
+      "text": "Yeah, there you go. Actually, I previously given, I think I previously shouted out",
+      "start": 4725.94,
+      "duration": 5.680000000000291
+    },
+    {
+      "text": "Brett East analysis, The Shards. They made it into a TV show, which kind of was an alternate,",
+      "start": 4731.62,
+      "duration": 4.800000000000182
+    },
+    {
+      "text": "kind of adapted version of it that came out very interesting. I don't know if it's great,",
+      "start": 4736.42,
+      "duration": 5.279999999999745
+    },
+    {
+      "text": "but it was worth watching if you haven't read that.",
+      "start": 4741.7,
+      "duration": 2.6400000000003274
+    },
+    {
+      "text": "I saw a bunch of noise around the Harry Potter thing on HBO. Is that worth watching? Can I",
+      "start": 4744.34,
+      "duration": 4.479999999999563
+    },
+    {
+      "text": "watch it with my kids or no? I don't know if that's out yet. They're making a TV series of the whole",
+      "start": 4748.82,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "book series, right? It's a recreation of the movies.",
+      "start": 4752.66,
+      "duration": 2.6400000000003274
+    },
+    {
+      "text": "I heard that it was out and I heard some people say it was excellent and then other people said",
+      "start": 4755.3,
+      "duration": 3.8400000000001455
+    },
+    {
+      "text": "it was kind of meh. Yeah, okay. I don't watch TV, so I don't know. I really struggle with this",
+      "start": 4759.14,
+      "duration": 4.479999999999563
+    },
+    {
+      "text": "section other than books. All right, everybody. That is our 2026 Bestie Awards. Happy New Year.",
+      "start": 4763.62,
+      "duration": 6.5600000000004
+    },
+    {
+      "text": "And the next episode will be our predictions for 2027. Bye-bye. Love you, boys. Bye-bye.",
+      "start": 4770.18,
+      "duration": 6.639999999999418
+    },
+    {
+      "text": "We need to get",
+      "start": 4822.27,
+      "duration": 8.4399999999996
+    }
+  ]
+}

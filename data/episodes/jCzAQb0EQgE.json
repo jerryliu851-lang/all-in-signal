@@ -1,0 +1,1160 @@
+{
+  "schema_version": "1",
+  "episode": {
+    "video_id": "jCzAQb0EQgE",
+    "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+    "published_at": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
+    "duration_seconds": 4837,
+    "chapters": []
+  },
+  "hosts_present": [
+    "Jason Calacanis",
+    "David Sacks",
+    "David Friedberg",
+    "Chamath Palihapitiya"
+  ],
+  "guests": [],
+  "key_takes": [
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "But in all seriousness, Sacks is a necessary, are they a threat?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks declines to judge the US strike on Cuba, saying it is too early to know whether it is an opening salvo, a negotiating tactic or a one-off.",
+      "quote": "I don't think we know enough yet.",
+      "timestamp_seconds": 300,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "So, J-Cal, let me just understand.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Jason argues Trump should pursue diplomacy and a business deal with Cuba rather than military strikes.",
+      "quote": "Let's do a deal with the cachros.",
+      "timestamp_seconds": 487,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Sacks, who do you got?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks names Dario Amodei and Anthropic the biggest business winner, crediting strong execution and a record IPO while accusing the company of regulatory capture and saying the government should push back on its path to a frontier-intelligence monopoly.",
+      "quote": "His regulatory capture strategy has been executed to perfection.",
+      "timestamp_seconds": 507,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I'll give you a non-anthropic answer.",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "The memory-chip oligopoly of SK Hynix, Samsung and Micron was the biggest business winner, because any AI usage needs huge amounts of memory.",
+      "quote": "So I think the biggest winner was the memory chip oligopoly.",
+      "timestamp_seconds": 643,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Who do you got sex?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks calls OpenAI the relative loser of 2026 because it lost momentum and its IPO to Anthropic, though he hopes it competes well next year.",
+      "quote": "So my choice here is open AI",
+      "timestamp_seconds": 683,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chabath, who do you got for your biggest loser?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Private credit that lent to software companies against recurring revenue is the biggest loser, because AI has put the durability of SaaS revenue in doubt.",
+      "quote": "AI has now called a bunch of that durability into question.",
+      "timestamp_seconds": 757,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What was it, Chamath? What was our biggest surprise in 2026?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "The biggest business surprise was Anthropic overtaking OpenAI by monetizing enterprise budgets rather than consumer distribution.",
+      "quote": "open AI acquired users, anthropic acquired budgets, the curves crossed.",
+      "timestamp_seconds": 973,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "I do think since we're talking about the cars, Sacks,",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks treats Chinese connected vehicles as a national-security issue rather than a tariff issue, and says the US cannot cede autos and robotics to China.",
+      "quote": "you can't just concede that to China.",
+      "timestamp_seconds": 1178,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Friedberg, who's the biggest political loser of 2026?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "The climate change movement lost political ground in 2026 because AI safetyism replaced it as the leading existential-threat narrative.",
+      "quote": "climate change got supplanted by AI safetyism this year",
+      "timestamp_seconds": 1518,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, who is your biggest political loser?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Mega-donor money and gerrymandering failed in the 2026 midterms, which Chamath takes as evidence that structural advantages collapse when the underlying product is unpopular.",
+      "quote": "structural advantages that we think come with money or gerrymandering eventually fail",
+      "timestamp_seconds": 1631,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "All right, Friedberg, your turn to shine, biggest breakthrough",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Friedberg picks AI-driven progress in computational complexity theory and math proofs as the biggest breakthrough, saying it charts a path toward computers solving any problem.",
+      "quote": "starts to chart a path towards humans ability to use computers to solve any problem",
+      "timestamp_seconds": 1929,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, what was your biggest breakthrough?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Chamath plays down the AI math proofs and names the phase three results for personalized mRNA cancer vaccines from Merck and Moderna as the most important breakthrough of the year.",
+      "quote": "The most important scientific breakthrough this year was personalized cancer vaccines.",
+      "timestamp_seconds": 2574,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What was your biggest flash in the pan, Sacks?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks calls the AI jobs apocalypse narrative a flash in the pan because unemployment stayed low and studies debunked it.",
+      "quote": "unemployment has remained stable at historic lows around 4.1%",
+      "timestamp_seconds": 3352,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "She pointed out earlier in the program, Sacks,",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "summary": "Jason names the return of M&A under Trump, after Lina Khan's blocking era, as the best turnaround and calls M&A essential to capitalism.",
+      "quote": "he is the greatest president for business ever",
+      "timestamp_seconds": 4081,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "have a best or favorite meme, Sacks?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "summary": "Sacks promotes 'P(Orwell)', the risk of AI-enabled government totalitarianism, as the alignment problem that matters more than P(Doom).",
+      "quote": "AI is a potentially totalitarian technology.",
+      "timestamp_seconds": 4160,
+      "attribution_evidence_verified": "verified",
+      "quote_verified": "verified"
+    }
+  ],
+  "predictions": [
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "Jason, you're seeing something that I think is more nuanced",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Bitcoin will not reach a new all-time high again.",
+      "category": "crypto",
+      "direction": "no",
+      "timeframe": {
+        "text": "ever (checked through end of 2027)",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Bitcoin's price does not exceed its prior all-time high by the end of 2027.",
+      "stated_confidence": "I don't think it'll ever hit an all-time high again",
+      "confidence_bucket": "medium",
+      "quote": "I don't think it'll ever hit an all-time high again.",
+      "timestamp_seconds": 854,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p01",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "If Bitcoin can show its encryption (SHA-256 or an upgrade) is AI-proof, Bitcoin will come back and reach a new all-time high.",
+      "category": "crypto",
+      "direction": "up",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Bitcoin sets a new all-time high after its cryptography is shown to resist AI attacks.",
+      "stated_confidence": null,
+      "confidence_bucket": "low",
+      "quote": "then I think it will come back.",
+      "timestamp_seconds": 875,
+      "attribution_evidence_verified": "none",
+      "id": "jCzAQb0EQgE-p02",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Sacks, who do you got?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Anthropic is on track to become a frontier-intelligence monopoly, the most powerful monopoly of all time, unless the government pushes back.",
+      "category": "AI",
+      "direction": "up",
+      "timeframe": {
+        "text": "next year and beyond",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "Anthropic holds a dominant, monopoly-like share of the frontier AI model market (revenue or enterprise usage) by end of 2027.",
+      "stated_confidence": "they do seem to be on that track",
+      "confidence_bucket": "medium",
+      "quote": "they're on their way to creating the most powerful monopoly of all time",
+      "timestamp_seconds": 532,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p03",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Who do you got sex?",
+      "attribution_confidence": "high",
+      "stance_type": "reported_view",
+      "claim": "OpenAI's IPO, postponed from 2026, will happen in 2027.",
+      "category": "company-specific",
+      "direction": "yes",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "OpenAI completes an IPO and lists publicly by December 31, 2027.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "Open AI is IPO has been postponed until next year.",
+      "timestamp_seconds": 706,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p04",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": "1345235",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "Jason, you're seeing something that I think is more nuanced",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "OpenAI will make a comeback against Anthropic after a weak 2026.",
+      "category": "company-specific",
+      "direction": "up",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "OpenAI regains momentum versus Anthropic in 2027 (revenue growth, a completed IPO, or market share gains).",
+      "stated_confidence": "I think",
+      "confidence_bucket": "low",
+      "quote": "I think they'll have a comeback.",
+      "timestamp_seconds": 817,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p05",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "That may extend beyond cars, Chamath.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "China will export about 12 million cars in 2027 and about 15 million in 2028, up from roughly 10 million in 2026, while the US auto industry outside Tesla stays in serious difficulty.",
+      "category": "macro",
+      "direction": "up",
+      "timeframe": {
+        "text": "next year (12M) and the year after (15M)",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Official Chinese vehicle export figures show about 12 million in 2027 and about 15 million in 2028.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "Next year, they'll do another 12, then the next year, they'll do 15.",
+      "timestamp_seconds": 1078,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p06",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Let's do biggest winner in politics, Sacks.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Abdul El-Sayed, the new senator from Michigan, could run for president in 2028 as the leading progressive candidate.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "2028 election",
+        "date": "2028-11-07",
+        "inferred": false
+      },
+      "resolution_criteria": "Abdul El-Sayed declares a run for the 2028 Democratic presidential nomination.",
+      "stated_confidence": "could",
+      "confidence_bucket": "low",
+      "quote": "he could be running for president",
+      "timestamp_seconds": 1265,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p07",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, who do you got? I have county commissioners.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Local county commissioners and planning commissions will hold enormous power over data center buildouts in 2027 and should demand more concessions from hyperscalers.",
+      "category": "AI",
+      "direction": null,
+      "timeframe": {
+        "text": "going into 2027",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Local ballot measures and commission decisions continue to restrict or extract concessions from data center projects through 2027.",
+      "stated_confidence": "enormous power",
+      "confidence_bucket": "medium",
+      "quote": "But I think they have enormous power going into 2027.",
+      "timestamp_seconds": 1439,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p08",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Sacks, who's the biggest loser in politics this year?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Billionaires leaving California over the failed Prop 40 billionaire tax will cost the state significant tax revenue.",
+      "category": "politics",
+      "direction": "down",
+      "timeframe": {
+        "text": "next 12 months",
+        "date": "2027-12-31",
+        "inferred": true
+      },
+      "resolution_criteria": "California's reported tax revenue from high-net-worth taxpayers declines after the billionaire departures.",
+      "stated_confidence": null,
+      "confidence_bucket": "unstated",
+      "quote": "it's actually going to result in California losing a bunch of tax revenue",
+      "timestamp_seconds": 1495,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p09",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "Chamath, who is your biggest political loser?",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "After the 2026 midterm defeat, MAGA is over, and JD Vance and Marco Rubio will be tied to the Iran war and have no chance in 2028.",
+      "category": "politics",
+      "direction": "lose",
+      "timeframe": {
+        "text": "2028 election",
+        "date": "2028-11-07",
+        "inferred": false
+      },
+      "resolution_criteria": "Neither JD Vance nor Marco Rubio wins the 2028 Republican nomination or the presidency.",
+      "stated_confidence": "I don't think they're going to have a chance",
+      "confidence_bucket": "medium",
+      "quote": "JD and Rubio will be the ones who get tagged with the Around War.",
+      "timestamp_seconds": 1631,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p10",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": "561974",
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "What should the ramification be, Chamath?",
+      "attribution_confidence": "medium",
+      "stance_type": "own_view",
+      "claim": "Fraudulent scientific research could become one of the big issues of 2027, possibly with congressional hearings that reach senior academic leaders.",
+      "category": "politics",
+      "direction": "yes",
+      "timeframe": {
+        "text": "2027",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Congress holds hearings on scientific research fraud during 2027.",
+      "stated_confidence": "could",
+      "confidence_bucket": "low",
+      "quote": "I think this could be one of the big issues of 2027.",
+      "timestamp_seconds": 2325,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p11",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "stance_type": "own_view",
+      "claim": "Product liability over drugs and treatments based on fraudulent research, exposed with AI, will be tested in the courts in 2027.",
+      "category": "other",
+      "direction": null,
+      "timeframe": {
+        "text": "2027",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Lawsuits over treatments relying on fraudulent research findings are filed and litigated in 2027.",
+      "stated_confidence": "very quickly",
+      "confidence_bucket": "medium",
+      "quote": "We're going to test the product liability stuff very quickly in 2027",
+      "timestamp_seconds": 2514,
+      "attribution_evidence_verified": "none",
+      "id": "jCzAQb0EQgE-p12",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Best new tech of the year, Sacks.",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Tesla's Cybercab will have a big year in 2027.",
+      "category": "company-specific",
+      "direction": "up",
+      "timeframe": {
+        "text": "next year",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Tesla Cybercab expands to more markets and grows deployment and ridership significantly in 2027.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "I think next year is going to be really big for Cybercap.",
+      "timestamp_seconds": 3025,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p13",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What do you got, Friedberg?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Recursive self-improvement, now achieved at the major AI labs, is permanent and will not be reversed or contained.",
+      "category": "AI",
+      "direction": null,
+      "timeframe": {
+        "text": "multi-year",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "Major AI labs keep using AI systems to train and improve their own models.",
+      "stated_confidence": "I don't think it's going to go away",
+      "confidence_bucket": "medium",
+      "quote": "I share is in a new era and I don't think it's going to go away.",
+      "timestamp_seconds": 3084,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p14",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What do you got, Chamath?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Some countries will start mass-distributing oral GLP-1 drugs, even putting them in the water, to manage long-term healthcare costs.",
+      "category": "other",
+      "direction": "yes",
+      "timeframe": {
+        "text": "multi-year",
+        "date": null,
+        "inferred": true
+      },
+      "resolution_criteria": "A national government launches a population-wide oral GLP-1 distribution program.",
+      "stated_confidence": "I suspect",
+      "confidence_bucket": "low",
+      "quote": "I suspect that some countries will just start putting it in the water.",
+      "timestamp_seconds": 3110,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p15",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What do you got, Chamath?",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Starting in 2027, AI will be able to formally verify software economically, putting all existing software on a clock to be replaced.",
+      "category": "AI",
+      "direction": "yes",
+      "timeframe": {
+        "text": "as we enter 2027",
+        "date": "2027-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "AI-driven formal verification is widely used to rewrite or replace production software in 2027.",
+      "stated_confidence": "I think",
+      "confidence_bucket": "medium",
+      "quote": "AI can, I think, mathematically verify software in a very economically feasible way",
+      "timestamp_seconds": 3176,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p16",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    },
+    {
+      "speaker": "David Friedberg",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "at what point do they Friedberg stop putting it onto consumers",
+      "attribution_confidence": "high",
+      "stance_type": "own_view",
+      "claim": "Within a few years, AI labs will move from big discrete model releases to continuous model improvement, and products will stop asking users to pick a model.",
+      "category": "AI",
+      "direction": null,
+      "timeframe": {
+        "text": "over the next few years",
+        "date": "2029-12-31",
+        "inferred": false
+      },
+      "resolution_criteria": "Major AI labs stop shipping named model versions and instead update models continuously, with automatic model selection in products.",
+      "stated_confidence": "what I think is likely",
+      "confidence_bucket": "medium",
+      "quote": "But what I think is likely over the next few years",
+      "timestamp_seconds": 3823,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-p17",
+      "episode_id": "jCzAQb0EQgE",
+      "status": "pending",
+      "resolution_source": null,
+      "resolution_note": null,
+      "resolved_at": null,
+      "polymarket_market_id": null,
+      "quote_verified": "verified"
+    }
+  ],
+  "stock_implications": [
+    {
+      "claim": "The memory-chip oligopoly (SK Hynix, Samsung, Micron) wins whenever anyone uses AI.",
+      "tickers": [
+        "MU"
+      ],
+      "company": "Micron",
+      "is_private": false,
+      "sector": "semiconductors",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "AI workloads need huge amounts of memory, giving the memory oligopoly pricing power; Chamath also cites Micron's revenue jump and 87% gross margins.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "indirect",
+      "attribution_evidence": "I'll give you a non-anthropic answer.",
+      "attribution_confidence": "medium",
+      "timestamp_seconds": 643,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s01"
+    },
+    {
+      "claim": "Nvidia had a rough year but may be a good buy at its current multiple for long-term holders.",
+      "tickers": [
+        "NVDA"
+      ],
+      "company": "Nvidia",
+      "is_private": false,
+      "sector": "semiconductors",
+      "direction": "neutral",
+      "timeframe": "long term",
+      "rationale": "Friedberg calls Nvidia the year's biggest loser but suggests its valuation may now be attractive.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Who's your biggest loser, Friedberg?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 643,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s02"
+    },
+    {
+      "claim": "Private credit that lent to software companies is exposed as AI undermines the durability of recurring SaaS revenue.",
+      "tickers": [
+        "BIZD",
+        "IGV"
+      ],
+      "company": null,
+      "is_private": false,
+      "sector": "private credit / software",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "Loans were underwritten on durable recurring revenue that AI is now calling into question, and markdowns are already appearing.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chabath, who do you got for your biggest loser?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 757,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s03"
+    },
+    {
+      "claim": "Bitcoin was the year's biggest loser and will not reach a new all-time high.",
+      "tickers": [
+        "IBIT"
+      ],
+      "company": "Bitcoin",
+      "is_private": false,
+      "sector": "crypto",
+      "direction": "bearish",
+      "timeframe": "multi-year",
+      "rationale": "Jason argues speculators have moved to more interesting bets and that Bitcoin will not set a new high.",
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "Jason, you're seeing something that I think is more nuanced",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 854,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s04"
+    },
+    {
+      "claim": "Bitcoin treasury companies are the real loser because volatility broke their financial engineering.",
+      "tickers": [
+        "MSTR"
+      ],
+      "company": "Strategy (MicroStrategy)",
+      "is_private": false,
+      "sector": "crypto",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "The speaker says volatility 'ran that trade over' for leveraged Bitcoin treasury companies.",
+      "speaker": "Unknown",
+      "attribution_basis": "none",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "timestamp_seconds": 900,
+      "note": null,
+      "attribution_evidence_verified": "none",
+      "id": "jCzAQb0EQgE-s05"
+    },
+    {
+      "claim": "Anthropic executed brilliantly in 2026 and is on track to a frontier-intelligence monopoly.",
+      "tickers": [],
+      "company": "Anthropic",
+      "is_private": false,
+      "sector": "AI",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "Sacks describes record revenue growth, the biggest IPO ever and a path to monopoly power.",
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Sacks, who do you got?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 532,
+      "note": "Anthropic's ticker is not stated in the episode, so no ticker is listed even though the hosts say it IPO'd.",
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s06"
+    },
+    {
+      "claim": "OpenAI lost ground to Anthropic in 2026 and postponed its IPO to next year.",
+      "tickers": [],
+      "company": "OpenAI",
+      "is_private": true,
+      "sector": "AI",
+      "direction": "bearish",
+      "timeframe": "next 12 months",
+      "rationale": "Sacks describes OpenAI losing tempo and facing harder fundraising.",
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Who do you got sex?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 706,
+      "note": "OpenAI is private with no public ticker.",
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s07"
+    },
+    {
+      "claim": "The US auto industry outside Tesla is in serious difficulty while China's auto exports keep growing.",
+      "tickers": [
+        "GM",
+        "F"
+      ],
+      "company": "US legacy automakers",
+      "is_private": false,
+      "sector": "autos",
+      "direction": "bearish",
+      "timeframe": "next 2 years",
+      "rationale": "Chamath says US automakers other than Tesla have turned over as Chinese export volumes grow toward 15 million.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "addressed_by_name",
+      "attribution_evidence": "That may extend beyond cars, Chamath.",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 1078,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s08"
+    },
+    {
+      "claim": "Cybercab, powered by FSD 15, will have a big 2027.",
+      "tickers": [
+        "TSLA"
+      ],
+      "company": "Tesla",
+      "is_private": false,
+      "sector": "autos / autonomy",
+      "direction": "bullish",
+      "timeframe": "next 12 months",
+      "rationale": "Sacks expects the robotaxi product to take off after strong rollouts such as Miami.",
+      "speaker": "David Sacks",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Best new tech of the year, Sacks.",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 3025,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s09"
+    },
+    {
+      "claim": "Successful phase three readouts for personalized mRNA cancer vaccines from Merck and Moderna are the biggest breakthrough and drove Moderna's turnaround.",
+      "tickers": [
+        "MRNA",
+        "MRK"
+      ],
+      "company": "Moderna / Merck",
+      "is_private": false,
+      "sector": "biotech",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "Individualized cancer vaccines open a major new therapeutic market for both companies.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Chamath, what was your biggest breakthrough?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 2574,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s10"
+    },
+    {
+      "claim": "Oral GLP-1s are a huge consumer innovation that will drive broad adoption, possibly country-wide.",
+      "tickers": [
+        "LLY",
+        "NVO"
+      ],
+      "company": "Eli Lilly / Novo Nordisk",
+      "is_private": false,
+      "sector": "pharma",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "Removing the injection barrier expands the addressable market for GLP-1 makers.",
+      "speaker": "Chamath Palihapitiya",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "What do you got, Chamath?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 3110,
+      "note": null,
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s11"
+    },
+    {
+      "claim": "Cybersecurity is on a tear, and CrowdStrike's and Palo Alto's CEOs are the best CEOs of the year.",
+      "tickers": [
+        "CRWD",
+        "PANW"
+      ],
+      "company": "CrowdStrike / Palo Alto Networks",
+      "is_private": false,
+      "sector": "cybersecurity",
+      "direction": "bullish",
+      "timeframe": "next 12 months",
+      "rationale": "Jason credits strong execution and acquisitions amid rising AI-driven cyber threats.",
+      "speaker": "Jason Calacanis",
+      "attribution_basis": "topic_or_style",
+      "attribution_evidence": null,
+      "attribution_confidence": "low",
+      "timestamp_seconds": 2926,
+      "note": null,
+      "attribution_evidence_verified": "none",
+      "id": "jCzAQb0EQgE-s12"
+    },
+    {
+      "claim": "SpaceX's double catch and full reusability make it perhaps the most important organization in human history.",
+      "tickers": [],
+      "company": "SpaceX",
+      "is_private": true,
+      "sector": "aerospace",
+      "direction": "bullish",
+      "timeframe": "multi-year",
+      "rationale": "Friedberg points to full reusability of Starship as a major milestone.",
+      "speaker": "David Friedberg",
+      "attribution_basis": "named_handoff",
+      "attribution_evidence": "Freeberg, you got a best turnaround?",
+      "attribution_confidence": "high",
+      "timestamp_seconds": 3980,
+      "note": "SpaceX is private with no public ticker.",
+      "attribution_evidence_verified": "verified",
+      "id": "jCzAQb0EQgE-s13"
+    }
+  ],
+  "macro_themes": [
+    {
+      "theme": "geopolitics",
+      "stance_summary": "Sacks said it was too early to judge the US strike on Cuba; Jason favored diplomacy and a deal with Cuba and called Trump's Iran war his biggest political surprise.",
+      "speakers": [
+        "Jason Calacanis",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 150
+    },
+    {
+      "theme": "ai regulation",
+      "stance_summary": "Sacks accused Anthropic of regulatory capture and urged government pushback; Friedberg flagged the political about-face toward anointing a few AI winners and limiting open source.",
+      "speakers": [
+        "David Sacks",
+        "David Friedberg"
+      ],
+      "timestamp_seconds": 507
+    },
+    {
+      "theme": "private markets",
+      "stance_summary": "Chamath sees private credit lent against SaaS recurring revenue as the biggest loser of the 'SaaS-pocalypse'.",
+      "speakers": [
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 738
+    },
+    {
+      "theme": "crypto",
+      "stance_summary": "Jason called Bitcoin the biggest loser and said it will never set a new high; another speaker said it could recover if its encryption proves AI-proof and blamed Bitcoin treasury companies.",
+      "speakers": [
+        "Jason Calacanis",
+        "Unknown"
+      ],
+      "timestamp_seconds": 854
+    },
+    {
+      "theme": "china",
+      "stance_summary": "Chamath warned that China's growing auto exports seed global AI sensor networks; Sacks backed the ban on Chinese connected vehicles and criticized Europe's imports.",
+      "speakers": [
+        "Chamath Palihapitiya",
+        "David Sacks",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 1078
+    },
+    {
+      "theme": "elections",
+      "stance_summary": "The hosts read the 2026 midterm blue wave as a youth- and progressive-driven backlash: Sacks tipped El-Sayed for 2028 and Jason declared MAGA over.",
+      "speakers": [
+        "David Sacks",
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 1230
+    },
+    {
+      "theme": "ai capex",
+      "stance_summary": "Memory chip makers were the big winners of AI buildout, while local commissioners restricting data centers hold outsized power going into 2027.",
+      "speakers": [
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 1336
+    },
+    {
+      "theme": "fiscal",
+      "stance_summary": "Sacks said California's failed Prop 40 billionaire tax drove out about $540B of wealth and will cost the state tax revenue.",
+      "speakers": [
+        "David Sacks"
+      ],
+      "timestamp_seconds": 1470
+    },
+    {
+      "theme": "ai safety",
+      "stance_summary": "Friedberg said AI safetyism replaced climate as the existential-threat narrative; Sacks pushed P(Orwell) over P(Doom) and urged strong sandboxing of agent swarms.",
+      "speakers": [
+        "David Friedberg",
+        "David Sacks"
+      ],
+      "timestamp_seconds": 1518
+    },
+    {
+      "theme": "scientific fraud",
+      "stance_summary": "The hosts said AI is exposing fraudulent peer-reviewed research; Chamath expects it to be a major 2027 issue with possible hearings.",
+      "speakers": [
+        "David Friedberg",
+        "Chamath Palihapitiya",
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 2005
+    },
+    {
+      "theme": "labor market",
+      "stance_summary": "Sacks called the AI jobs apocalypse a flash in the pan given roughly 4.1% unemployment; Jason and Chamath see more productivity than job loss.",
+      "speakers": [
+        "David Sacks",
+        "Jason Calacanis",
+        "Chamath Palihapitiya"
+      ],
+      "timestamp_seconds": 3352
+    },
+    {
+      "theme": "regulation",
+      "stance_summary": "Jason praised the M&A revival under Trump after Lina Khan's blocking era as vital to capitalism.",
+      "speakers": [
+        "Jason Calacanis"
+      ],
+      "timestamp_seconds": 4081
+    }
+  ],
+  "polymarket_candidates": [
+    {
+      "prediction_id": "jCzAQb0EQgE-p01",
+      "question": "Will Bitcoin reach a new all-time high by December 31, 2027?",
+      "hosts_answer": "no",
+      "implied_probability": 0.3,
+      "search_keywords": [
+        "Bitcoin all time high 2027",
+        "Bitcoin ATH",
+        "Bitcoin price 2027"
+      ]
+    },
+    {
+      "prediction_id": "jCzAQb0EQgE-p04",
+      "question": "Will OpenAI IPO by December 31, 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": null,
+      "search_keywords": [
+        "OpenAI IPO",
+        "OpenAI IPO 2027"
+      ]
+    },
+    {
+      "prediction_id": "jCzAQb0EQgE-p07",
+      "question": "Will Abdul El-Sayed run for the 2028 Democratic presidential nomination?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.35,
+      "search_keywords": [
+        "Abdul El-Sayed 2028",
+        "Democratic nominee 2028",
+        "El-Sayed president"
+      ]
+    },
+    {
+      "prediction_id": "jCzAQb0EQgE-p10",
+      "question": "Will JD Vance win the 2028 Republican presidential nomination?",
+      "hosts_answer": "no",
+      "implied_probability": 0.25,
+      "search_keywords": [
+        "JD Vance 2028 nomination",
+        "Republican nominee 2028",
+        "Rubio 2028"
+      ]
+    },
+    {
+      "prediction_id": "jCzAQb0EQgE-p11",
+      "question": "Will Congress hold hearings on scientific research fraud in 2027?",
+      "hosts_answer": "yes",
+      "implied_probability": 0.35,
+      "search_keywords": [
+        "scientific fraud congressional hearing",
+        "research fraud Congress 2027"
+      ]
+    }
+  ],
+  "analyzed_at": "2026-12-31T06:38:35Z",
+  "model": "claude-opus-5-5",
+  "backend": "claude-code",
+  "chunked": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 22721,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 36199,
+    "thinking_tokens": 10118,
+    "cost_usd_equivalent": 0.74402,
+    "duration_ms": 171547,
+    "calls": 1
+  },
+  "quote_verification": {
+    "checked": 32,
+    "verified": 32,
+    "flagged": 0,
+    "dropped": 0
+  },
+  "attribution_check": {
+    "items": 45,
+    "cited": 41,
+    "verified": 41,
+    "out_of_window": 0,
+    "dropped": 0,
+    "downgraded": 0,
+    "claimed": {
+      "high": 34,
+      "low": 4,
+      "medium": 7
+    },
+    "final": {
+      "high": 34,
+      "low": 4,
+      "medium": 7
+    }
+  }
+}

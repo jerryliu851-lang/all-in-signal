@@ -1,0 +1,825 @@
+{
+  "video_id": "jCzAQb0EQgE",
+  "language": "en",
+  "source": "podcast-whisper:small.en",
+  "is_generated": true,
+  "source_detail": "libsyn ALLIN-E302_Ch.mp3; podcast 4837s vs youtube 4837s; small.en int8 rtf=0.16 hotwords",
+  "paragraphs": [
+    {
+      "start": 0.0,
+      "end": 28.56,
+      "text": "The awards thing is over. It was funny the first two years we did it. COVID, ha ha, look how cute we are. Now it's become f***ing ridiculous. And you can bleep that out. It's f***ing ridiculous. We should not be doing awards. We should not do this s*** anymore. There's nothing to award this year anyway. It was all a s*** show. And at the end of the day, everyone's going to give the same f***ing awards to the same people. You know, number one CEO, Dario Jensen, uh, yeah, yeah. It's the same s*** that every other podcast is spewing, except lower quality with less preparation and more hosts"
+    },
+    {
+      "start": 28.56,
+      "end": 52.48,
+      "text": "that actually don't give a f*** about being here. So go ahead, take this. This is your f***ing award. The award is to the three besties for putting on the worst episode of the year. Gentlemen, enjoy it. I'm f***ing out. How much money did you win last week? F*** up tomorrow. Oh, now we know what this is about. Sacks, remember how we used to call it Diego? How much was it Diego? It was like 230."
+    },
+    {
+      "start": 52.48,
+      "end": 88.72,
+      "text": "I think it was 230. We now have a Friedberg. Friedberg is a smooth 100k. Smooth. You don't want to lose a Friedberg and a half. There are wild coyotes where we were. He's like, f*** it. I don't care. He just marched out at 1230. He walked in a blizzard. He refused to take a ride. He was ready to wrestle a coyote. I'm not going in any of your cars. He rage quit into a blizzard with coyotes. Packs of wild coyotes. He walked out the door. He's like, no, Friedberg, it's dangerous out there. Fast fight and getting bit by a coyote would be better than hanging out"
+    },
+    {
+      "start": 88.72,
+      "end": 130.29,
+      "text": "with you. All right, everybody. Welcome back. It's the holiday. And everybody, everybody on the crew, especially Friedberg, was so excited for the seventh annual Bestie Awards. That's right. Today, we will do the seventh annual Bestie Awards. We'll also talk about the situation in Cuba with me again. Of course, Chamath Palihapitiya, David Sacks, and David Friedberg,"
+    },
+    {
+      "start": 130.29,
+      "end": 150.37,
+      "text": "your core four are with you. Sacks is really in the holiday spirit here. Right. Just flipping through backgrounds. There we go. I got to get the right one. Right now, I count four maple syrups. You know what? I didn't even do anything to create it. It's just a default in Zoom. Oh, this is a default AI slop in Zoom? Congrats to the AI team over at the end."
+    },
+    {
+      "start": 150.37,
+      "end": 188.37,
+      "text": "It's a lot of maple syrup. It's a lot of maple's Etch-a-scatch. What's going on in here? We're happy to be here. And we've been having a great time on our holiday break. We hope you're all having a great holiday break. And I guess we'll start with the little news. The US has done a strike on Cuba. As predicted, on Monday, the US hit four warehouses at a Havana shipyard using F-35s, according to CBS News. No deaths reported so far. One person injured. Trump said the site was building attack drones and was a, quote, direct threat to our homeland since Cuba"
+    },
+    {
+      "start": 188.37,
+      "end": 231.89,
+      "text": "is only 250 miles from Miami. He said this was phase one. We're not finished. He also threatened an overwhelming attack if Cuba retaliates. I don't know if they have any weapons in Cuba at this point. Anonymous government officials have called it a warning shot. Cuba's president denied every building or acquiring attack drones, cuba-cut diplomatic ties and ordered the US diplomats to leave. No word on how that affects Gitmo or base in Cuba. Trump mentioned the Monroe document by name in his address. People have started calling Trump's version the Don Roe doctrine. Main goal, shore up dominance over the Western Hemisphere, block out adversaries"
+    },
+    {
+      "start": 231.97,
+      "end": 261.65,
+      "text": "like China and Russia from having any influence in our hemisphere. Obviously, Venezuela was part of this Don Roe doctrine. He's pressuring Denmark for a Greenland deal. Obviously, we talked about that in previous episodes and the strikes on Cuba. I guess before we get to the awards, Sacks, any thoughts here on our military action in Cuba? I mean, you've just about covered it with your 15 minute intro. I mean, what's left to comment on?"
+    },
+    {
+      "start": 262.45,
+      "end": 300.13,
+      "text": "I mean, we don't have much information. You really picked over every detail there. I guess the carcass of the duck. Here's the carcass. Here's the bone from the bone in rib. If you all didn't go to Yahoo News today, keep bringing your job to new levels. It's unbelievable. Absolutely. Hey, that's how we became the number one podcast in the world. But in all seriousness, Sacks is a necessary, are they a threat? Or does this have something to do with the conspiracy corner, Rubio? I don't know. Tell me what you think."
+    },
+    {
+      "start": 300.13,
+      "end": 336.21,
+      "text": "I don't think we know enough yet. I mean, this just happened. So, I mean, we don't know if it's an opening salvo and something larger. We don't know if it's a negotiating tactic. We don't know if it's a one and done. We don't know yet. We'll see. We'll see. Okay. Friedberg, of course, I'm sure you were deep investigating this and using all your sources on the ground in Havana. What do you got for us? I know you have a deep knowledge of this from the Godfather. I also read Yahoo News and I got the news as well. So, I appreciate you recapping it for me. Absolutely. Here we go, folks. Chamath,"
+    },
+    {
+      "start": 336.21,
+      "end": 357.65,
+      "text": "your thoughts on Trump's, I don't know, Third or Fourth War? You've already said it. You've said it now two times. And there's no room for an opinion. So, let's go to the next topic. Hey, everybody. There you have it. Welcome to the True Holiday episode of the All In Podcast. We'll see you next time. Bye-bye. All right. Well, let's go on to the best of wars."
+    },
+    {
+      "start": 357.65,
+      "end": 381.65,
+      "text": "Jason, what motivates you to say Trump's Third or Fourth War? Because you don't know what was really going on here, right? What military action, I guess. Yeah, I agree. We're in pure speculation mode. It's a breaking news story, obviously, here at the time of our recording. Nobody has any opinion on it. So, I guess we will move on and go right to our bestie."
+    },
+    {
+      "start": 382.21,
+      "end": 403.97,
+      "text": "Here's a statistic for you, J-Cal. When Obama was president, he ordered strikes on seven different countries. Trump has ordered strikes on eight countries at this point. So, you can... Yeah. Not the UC being the world's police. Yeah. And the data book. Yeah. Okay. They have folks. All right. We're at the dock. Great film. Business winner. Let's get you."
+    },
+    {
+      "start": 405.73,
+      "end": 421.81,
+      "text": "If you have a comment, make your phone call. I don't have any comment. What am I saying? It's a great film. It's a great film. So, J-Cal, let me just understand. Your communist media is saying, let me just make sure I get it, that Trump is... My communist media? Yeah, Trump... Well, I mean, you're part of it. So, Trump is dodging."
+    },
+    {
+      "start": 421.81,
+      "end": 437.17,
+      "text": "Well, what part of the media? Let me just make sure I get it. Trump is dodging... I've been fighting with the New York Times the whole way. Trump is dodging Epstein file release information by starting a war. You said that. You said that. I've been... You implied it. That's why I'm trying to get clarification from you. I'm not implying anything. I imply anything. You."
+    },
+    {
+      "start": 437.17,
+      "end": 467.01,
+      "text": "Okay. You had their idea. I'm not defending anyone either. I just want to actually understand what your statement is. I don't really... No, I mean, the only inside I have on this is, I wonder why now and why are we not doing some crazy diplomacy? I think we could flip Cuba at this point. Trump's got a great relationship with Xi Jinping. We just had a big state dinner with him. He made a visit to China. So, he's got a great relationship there. He was the first person to go into the DMZ in North Korea. Great relationship with Kim Jong-un. He went to Alaska"
+    },
+    {
+      "start": 467.01,
+      "end": 487.81,
+      "text": "and went to Russia. Wait, he didn't go to Russia. He went to Alaska and just met with the trilateral with Putin. Like, why are we not hanging with the... He should have the cachros over. Do a state dinner for the cachros. Let's get some cigars. They got great coffee. We should be putting a Trump Hotel in Havana. There's a lot of opportunity here. That's a lot of coastline."
+    },
+    {
+      "start": 487.81,
+      "end": 507.81,
+      "text": "He loves coastline. I think we should do a deal. He's the art of the deal. Let's do a deal with the cachros. That's it. That's what I think. You asked me. I think we should do a deal. So, let's go around the horn here to give an award for the biggest winner in business in 2026. Who would it be? Sacks, who do you got? I'm curious who's your biggest winner."
+    },
+    {
+      "start": 507.81,
+      "end": 532.77,
+      "text": "I got a couple of ideas here, but I wonder who your biggest winner is in business. The biggest winner in business, I'm saying God Emperor Dario. God Emperor Dario. His regulatory capture strategy has been executed to perfection. He's run PsyOps to scare everyone. He's sown FUD through a compliant and often paid for media. And he's basically bought all the politicians in Washington to do his bidding."
+    },
+    {
+      "start": 532.77,
+      "end": 566.93,
+      "text": "He's played the whole AI safety movement for fools, as a lot of them have started to wake up. But beyond all of that, actually, the company has executed very well, had a massive IPO, the biggest ever. You can't take away anything from their business execution, which has been legitimately great. I predicted seven months ago that they're on their way to creating the most powerful monopoly of all time, Frontier Intelligence Monopoly. And they do seem to be on that track, which is why I think ultimately the government needs to push back on them, not be so compliant. But that's the story for next year. You got to say that for"
+    },
+    {
+      "start": 566.93,
+      "end": 601.09,
+      "text": "2026, Dario and anthropic had a huge year. Yeah, I also went Dario and anthropic David Friedberg and just incredible revenue run rate, $80 billion run rate as of October 31st, $200 billion in cash. Company's only five years old. This is one of the most amazing businesses ever built. And we'll see if it's durable and sustainable. Friedberg, who did you have as your best business? Oh, let me think. Oh, biggest winner in business. Yes, Friedberg."
+    },
+    {
+      "start": 601.09,
+      "end": 643.81,
+      "text": "Business ever in history, fastest growth ever, greatest revenue acceleration ever, biggest IP over. I wonder, I wonder who it would be. I also went with anthropic. All right. So pissed off, man. I'll give you a non-anthropic answer. Oh, good. Okay. Oh, here we go. Okay, I think the biggest winner in business was the emergent memory chip oligopoly. So SK Hyenix, Samsung, and Micron. That's pretty good. Okay, pretty good. When you look at absolute shareholder returns, they're outrageous. They exceed the total market cap creation of anthropic. So there's one. It turns out that they win when anybody uses AI because it just requires"
+    },
+    {
+      "start": 643.81,
+      "end": 682.13,
+      "text": "gobs and gobs of memory. So I think the biggest winner was the memory chip oligopoly. Well, and clearly, memory is something that people are increasing on their local desktops as well. Let's go to losers. Friedberg, speaking of losers, what do you got? Who's your biggest loser, Friedberg? The guy that got dragged before Congress and his sex life was put on display in front of the world. I'm going to go with Nvidia got absolutely put through the wringer this year. Look ups and downs. But if you're a shareholder and you believe long term, you know, maybe you could argue it's a good buy right now at the multiple it's trading at. But"
+    },
+    {
+      "start": 683.01,
+      "end": 706.53,
+      "text": "they got pretty beat up this year. I mean, losers, go gain CEO, etc. Who do you got sex? So my choice here is open AI, which maybe it feels a little bit like an exaggeration, because I don't think they're a loser. They're definitely sort of top two of the frontier labs. But if you compare their position now at the end of the year, compared to where they were at the beginning of the year, they really came into 2026."
+    },
+    {
+      "start": 706.53,
+      "end": 738.29,
+      "text": "As being the dominant AI company, it really seemed like they're running away with this, that they were going to IPO this year, they then seemed to lose a tempo to anthropic, which then got off the door first got his IPO done. Open AI is IPO has been postponed until next year. And it seems like their latest fundraising rounds been more difficult than anticipated. By the way, I don't want them to lose I think we want to have as many vibrant competitors as possible in the frontier model space. So I hope that they do better next year."
+    },
+    {
+      "start": 738.29,
+      "end": 757.89,
+      "text": "But I think you just have to say that relative to anthropic, it was not a great year for them. Chabath, who do you got for your biggest loser? I'm going to just try to find new ways of covering new ground this year. So I will pick the entire private credit complex that lent to software companies. So that's pretty good."
+    },
+    {
+      "start": 757.89,
+      "end": 786.45,
+      "text": "Private equity sponsors you borrow money against. And this is the key, the perceived durability of recurring software revenue that used to be a thing in our business. Sacks, myself, we all made gobs of money, focusing on building and investing in these businesses that levered. This idea that there's perceived revenue, it recurs ad infinitum, there's very low churn, yada, yada, yada. And I think AI has now called a bunch of that durability into question."
+    },
+    {
+      "start": 786.45,
+      "end": 817.17,
+      "text": "There's like a Morgan Stanley report where they did a sample of these private software loans and 14% of the loans had already been marked down by at least 20% as of Q2. This is like a multi-hundred billion dollar complex. And so the equity investors for a long time had just a field day with this. And people just thought it was safe. And so I think the worst place to be here is in private credit in many ways, because you're at the beginning of this massive technical revolution, and you have no idea what it's going to mean for the incumbent. They could survive."
+    },
+    {
+      "start": 817.17,
+      "end": 853.89,
+      "text": "So it's the guys who- They could also get run over. It's the guys who are the lender side of the SaaS-pocalypse. Correct. Yes. Because 2026 was definitely the year of the SaaS-pocalypse. I had on my list for the biggest loser, I was debating OpenAI, but then I started using Skydive and I realized they're really good at making product over at OpenAI. I think they'll have a comeback. Obviously they didn't get their IPO done. I considered SaaS companies as well, young white collar workers, I debated Apple, but they got their new CEO in place. So I don't think that they're the biggest losers. I think Bitcoin's the biggest loser this year. And the reason is,"
+    },
+    {
+      "start": 854.61,
+      "end": 874.37,
+      "text": "I think the game of Bitcoin, the speculators, the red laser eyes, the cult of it, the have fun staying poor, all that's gone because there's other more interesting things to bet on. If you are a speculator, so I'm going to go with Bitcoin being my biggest loser of the year. I don't think it'll ever hit an all-time high again."
+    },
+    {
+      "start": 875.17,
+      "end": 899.01,
+      "text": "I think there'll be no ATH. Well, you're not mentioning also that the fears that encryption will be cracked by AI, right? So I will disagree with you to one degree, which is if Bitcoin and the Bitcoin community can show that Shaw 256 or whatever they upgrade to is sort of AI proof, it can't be cracked, then I think it will come back."
+    },
+    {
+      "start": 900.85,
+      "end": 928.29,
+      "text": "Do you think it'll ever hit an ATH again? Yeah, I think assuming its encryption is beyond reproach, but we're still figuring that out, right? Yeah. I think also Michael Saller trying to quarter the market on it, kind of broke it a little bit. Jason, you're seeing something that I think is more nuanced and more accurate. The biggest loser may be not necessarily Bitcoin, but for sure Bitcoin Treasury companies, because that's the financial engineering that you were calling out for a while."
+    },
+    {
+      "start": 928.29,
+      "end": 948.21,
+      "text": "Yes. And I think the volatility there just ran that trade over. Yeah. All right, let's keep moving here. We didn't do this one last year, but we're bringing this one back by our producers, Lisa and Nick brought back the biggest surprise in business, the biggest surprise in business. What was it, Chamath? What was our biggest surprise in 2026?"
+    },
+    {
+      "start": 948.85,
+      "end": 973.73,
+      "text": "We forget this because so much is happening on such a condensed timescale, but I think the biggest surprise was anthropic overtaking open AI. That did not happen until 2026. Yes, great one. I would say great one. The conventional wisdom was that open AI had this enormously overwhelming consumer distribution advantage and that they would be able to launch all kinds of products through that channel."
+    },
+    {
+      "start": 973.89,
+      "end": 1011.81,
+      "text": "Mm-hmm. And that distribution advantage was going to be essentially impossible to overcome. And instead, anthropic demonstrated how enterprises value this form of very narrow monetization, which is enabling their developer and be more technologically productive. So open AI acquired users, anthropic acquired budgets, the curves crossed. That all happened in 2026. Yeah, I mean, it's a great pick because they did say it was the verb. You Google something, chat, GPT, something, Uber, something, and they didn't maintain that position. Sacks, your thoughts on the biggest surprise in business?"
+    },
+    {
+      "start": 1012.85,
+      "end": 1041.33,
+      "text": "Yeah, I thought the biggest surprise in business was Jensen's ouster, CEO of NVIDIA, and then coming back after 11 days, getting the CEO job back, I guess you call it the reverse Scaramucci. He did pull a reverse Scaramucci. He got his job back after 11 days. He got his job back as opposed to losing his job, right? Absolutely. And what do you got, Friedberg as your biggest surprise? I know you love this format. Go ahead, biggest surprise."
+    },
+    {
+      "start": 1041.33,
+      "end": 1078.29,
+      "text": "My biggest surprise was Jensen getting ousted as CEO of NVIDIA. Jack. It writes itself this year. I really do think the AI has just one-shouted all of us, and we're all just programmed to say and do the same s*** right now. Yes, I think that was the biggest surprise. NVIDIA going into the year was like a blue chip of blue chip companies. It was one of the most spectacularly successful company. I think we all gave Jensen CEO of the year last year and to roll into this turbulence this year with intrigue and the politics about it, it was just really unexpected at the start of the year."
+    },
+    {
+      "start": 1078.93,
+      "end": 1116.29,
+      "text": "I'll give you another one. Can I give you my number too? Okay, yeah, sure. The other biggest surprise I think is the entire auto industry in the US, ex-Tesla has turned over and I think is in tremendous, tremendous difficulty. And on the other side, China's automotive industry is cranking. Despite all the issues, you know how many cars China exported in 2016? 10 million cars. That's 10 million robotic sensors out in the world. Next year, they'll do another 12, then the next year, they'll do 15. China will have hundreds of millions of sensors to absorb their AI when it's ready in every single part of the"
+    },
+    {
+      "start": 1116.29,
+      "end": 1155.17,
+      "text": "world except the United States. And I think that was a really big surprise. That may extend beyond cars, Chamath. I mean, that might be the way this goes if things continue to go out the way they are politically. Yeah. I picked NVIDIA because that's obvious and you have no choice but to pick it as the biggest surprise. I do think since we're talking about the cars, Sacks, there's obviously price dumping going on with these EVs. And there is a national security risk if they have full self-driving on them, they become 4,000 pound autonomous tanks or bombs in your country controlled by the CCP. So your thoughts on should countries,"
+    },
+    {
+      "start": 1155.17,
+      "end": 1178.45,
+      "text": "and the United States has put a moratorium on importing these EVs, there's 100%, 125% tariff on them. I believe that Waymo is paying for some of theirs coming in that were built there. What do you think? Should America and other countries put these tariffs on it because of the price dumping, which is very illegal, obviously, in the United States, price dumping is one of the top antitrust issues."
+    },
+    {
+      "start": 1178.45,
+      "end": 1199.33,
+      "text": "Yeah. My understanding is that we have a ban on Chinese connected vehicles. And that goes back for this administration. I don't think that's a tariff issue. I just think it's a strategic issue, a national security issue. I just think the automotive industry is so important now, it's becoming robotics and sensors like Chamath is saying, you can't just concede that to China."
+    },
+    {
+      "start": 1199.33,
+      "end": 1230.93,
+      "text": "I don't understand what Europe is doing. Europe and specifically Germany, they're importing tons of these Chinese EVs, millions, they're putting their own automotive sector out of business. That just seems nuts to me. Well, and they are admittedly supporting that industry, which means they're price dumping them. And if they price dump them, kill the German car companies or hobble them, ankle them, then they can raise the prices later. It feels incredibly anti-competitive. I think you should tariff them. And obviously, you shouldn't have connected cars."
+    },
+    {
+      "start": 1230.93,
+      "end": 1264.61,
+      "text": "Let's do biggest winner in politics, Sacks. Who's your biggest winner in politics for 2026? This might surprise you, but I went with Abdul El-Sai, the new senator from Michigan. He's sort of now, I think the leading progressive voice in the Democrat party, especially with AOC saying she's going to pursue a Senate seat instead of running for president. The progressive lane has really opened for him for the 2028 election. I think there's a lot of people in the Democrat party, certainly everyone on the left in that party is very excited about him."
+    },
+    {
+      "start": 1265.25,
+      "end": 1303.81,
+      "text": "And the establishment Democrats may not be excited about him, but I think the energy is with the progressives right now. And it's pretty much him and Bernie, I guess, when you compare those two, him to Bernie, I think it's pretty clear who is more energetic and who's more charismatic. So I think that Abdul could pull an Obama here. And within two years of being in the Senate, he could be running for president. Okay, Friedberg, who's your biggest political winner for 2026? Dario and anthropic. Okay. Great. Okay. There's five words, I think."
+    },
+    {
+      "start": 1303.81,
+      "end": 1333.01,
+      "text": "Chamath, what do you got? Well, you know, it's the politics category, right? Let me just say they did a pretty good job with politics. So two of the big winning categories for you and profit. Shout out to our guy Dario and his horse. Caulipso. They work for Cauligula. Dario's horse is my big Is that your pick? Dario's horse, biggest winner in politics?"
+    },
+    {
+      "start": 1336.37,
+      "end": 1377.73,
+      "text": "Have you ever had horse carpaccio? I've asked you this before, but horse tartare is delicious. Unbelievable. Dario's horse. What is that? Who's in my doorway? Oh my god, somebody just came into my hotel. That is terrifying. Sacks, you got El Said, Friedberg, you got Ant, Chamath, who do you got? I have county commissioners. Okay, explain. I think we're in the midst of the most consequential infrastructure investment cycle since World War II. I think there was like 56 local"
+    },
+    {
+      "start": 1377.73,
+      "end": 1409.25,
+      "text": "data center ballot measures that were on the ballot and 53 of them imposed restrictions. And so you have this weird asymmetry where on one side you have trillion dollar companies, you have 200 to 300 basis points of GDP, you have the entire fate of economics and national security, and on the other side you have five commissioners, five county commissioners. And so I think you have this really crazy setup where it's just so asymmetric that these five people, this planning commission, they're in charge of everything."
+    },
+    {
+      "start": 1409.25,
+      "end": 1439.01,
+      "text": "And so I think what they should be doing is they should be demanding more things. I think that's completely reasonable when you look at the payoff periods for AI. It's just an incredibly lucrative business. And I think that the more sophisticated these planning commissioners get, the more the trade can stay as it is, even if you lose 5, 10, 15, 20% for the folks that are running the foundational models or running the hyperscalers."
+    },
+    {
+      "start": 1439.65,
+      "end": 1470.53,
+      "text": "But I think they have enormous power going into 2027. Absolutely enormous. Yeah, I'm going to go with the Democrats, the DSA, Fuentes and the Hassan Piker Horshu. This is the America First movement for the non-equity holders and the working class. They feel like they got forgotten over the last two years. They were promised they would be front and center as part of the MAGA movement, and they are upset. And they showed it at the voting booth."
+    },
+    {
+      "start": 1470.53,
+      "end": 1495.41,
+      "text": "So I'm going to go with the Fuentes-Hassan-Piker DSA Horshu. Okay, biggest loser in politics, Sacks, who's the biggest loser in politics this year? 2026, as we wrap up the year. Well, the Republican Congress didn't exactly cover itself in glory with the midterms, but I'm going to say that Prop 40, the billionaire tax in California was the biggest loser."
+    },
+    {
+      "start": 1495.41,
+      "end": 1518.13,
+      "text": "There's two facets to it. One is obviously a loss, so it did lose, but also it drove out roughly $540 billion in combined wealth out of the state, nearly 30% of the state's billionaire wealth tax base. So it's a double loss because it's actually going to result in California losing a bunch of tax revenue. Friedberg, who's the biggest political loser of 2026?"
+    },
+    {
+      "start": 1518.69,
+      "end": 1550.37,
+      "text": "I went with the climate change movement. I think that climate change got supplanted by AI safetyism this year. And a lot of the people that were pounding the climate change drums kind of changed their melody to talk about AI as the thing that's now going to destroy humanity, and we need to stop it. And so I think all of the capital, the interests, the non-profits, the legislative efforts, all of that stuff's kind of being ground down a bit because climate change is no longer front and center as the major threat to humanity AI has supplanted it."
+    },
+    {
+      "start": 1550.37,
+      "end": 1565.57,
+      "text": "That's a really good one. Just a data point on this that we forget because it seems like so long ago, but remember at the beginning of the year, Bill Gates came out and said that climate change was manageable. Remember that? And everyone's like, oh, so it's not a big deal after all. I mean, he was basically one of these climate- Starting the growth pivot. Yeah."
+    },
+    {
+      "start": 1565.57,
+      "end": 1586.21,
+      "text": "Yeah. And so there was this giant pivot and Jacob Coxon is the new Greta Thunberg. Well, they tried to make it, but it doesn't seem to have stuck. He doesn't seem to have stuck. Oh, Greta Thunberg. Oh, come on the pot. I didn't tell her new causes is PDoom. It is. Yeah, absolutely. Is it already? Have you seen her? Yeah."
+    },
+    {
+      "start": 1586.21,
+      "end": 1631.15,
+      "text": "Yeah. Yeah. How dare you stop the data centers and blah, blah, blah. Chamath, who is your biggest political loser? I have two. I couldn't decide. So I'm going to pick them both political mega donors and gerrymandering. Okay. People used to get so up in arms about money and politics and mega donors and the influence of money. That was one. And then the second is people also used to get up in arms about state houses, whether they were Republican or Democrat, constantly redrawing the maps, going into midterms and going into presidential elections. And neither of them worked. In fact, it was almost the opposite where if all you did was fade everything that was gerrymandered and"
+    },
+    {
+      "start": 1631.15,
+      "end": 1673.55,
+      "text": "faded every dollar that was put into politics, you would have won every single bet you made going into the midterms. And so I think that these structural advantages that we think come with money or gerrymandering eventually fail if the underlying product becomes sufficiently unpopular. Yeah, it's obviously MAGA is the biggest loser this time around in 2026. They got obviously shellacked. It wasn't a spritz. It was a tsunami for the Democrats. They just crushed Republicans. And so I think by extension, it's the end of MAGA. And I think JD and Rubio will be the ones who get tagged with the Around War. And I don't think they're going to"
+    },
+    {
+      "start": 1673.55,
+      "end": 1701.95,
+      "text": "have a chance in 2028. I think they will be taken off the table. So I'll put them as my biggest political losers of 2026. Biggest surprise in politics. We didn't do this last year. You got a big surprise for us, Sacks. Was there a big surprise for you? Was it the tsunami? Well, the size of the Blue Wave definitely was a surprise. But my biggest surprise in politics was that Gotti Eizenkot was able to form a government in Israel."
+    },
+    {
+      "start": 1701.95,
+      "end": 1742.91,
+      "text": "Most people thought that Netanyahu was forever as Israel's prime minister. And so the fact that someone else was able to form a government, I think certainly if it had gone back to the beginning of the year, that would have been a huge surprise. You got a surprise for us, Friedberg? What was our big surprise here? Well, mine was the about face on the tech oligarchy suddenly becoming the anointed partners to those who were denouncing the tech oligarchy, the effort to destroy open source AI and aggregate or solidify power in the hands of a few by basically limiting AI's reach and anointing a few winners, I think was a very strange about face politically."
+    },
+    {
+      "start": 1742.91,
+      "end": 1762.51,
+      "text": "You can obviously chart how we got here. But at the start of the year, everything was all about get rid of the concentration of technology power. And by the end of the year, it's like we got to get the technology in the hands of just a few and give them all the power. So it was a very strange year in that sense. You got a surprise for us, Chamath? In 2026."
+    },
+    {
+      "start": 1762.51,
+      "end": 1800.43,
+      "text": "I think it's the ascendance of Gen Z and Gen Alpha. I think the consensus view on how politics breaks is that older people show up to vote and they care. And younger people bring up the back of the train and you need something very polarizing to get young people out to vote. And I think that that's changing. I think that that wave is what brought Mamdani to power in New York. What brought Abdul El-Sayed to power in Michigan. It's happened in Colorado."
+    },
+    {
+      "start": 1801.63,
+      "end": 1844.27,
+      "text": "It's also happened outside of the United States. I don't know if you guys know this, but there was a rapper in Nepal who was a structural engineer who then became mayor of Kathmandu, who then became prime minister, a young dude. Peter Magyar in Hungary kicked out Viktor Orban after 16 years. So there's something happening here where I think, again, the conditions are sufficiently not good enough that young people all around the world now have a bone to pick at every election cycle. And I think that that's an important thing to notice, especially if you're getting ready to run in 28."
+    },
+    {
+      "start": 1844.27,
+      "end": 1872.1,
+      "text": "My biggest surprise was Trump starting the Iran war. Didn't see that coming. He told us he would stop the two existing wars and he would never start a war and that was the reason to vote for him. And he started a war in the Middle East, which absolutely nobody in America wanted. So that would be my biggest political surprise. And I think probably most of the listeners, listeners, biggest breakthrough."
+    },
+    {
+      "start": 1872.1,
+      "end": 1892.58,
+      "text": "Hey, J-Cal, what were the two existing wars? There's Ukraine, but what's the other one? The war in Gaza that he was going to stop. Venezuela? Were you talking about Venezuela? No, I was talking about Venezuela, that he was going to stop those. But Venezuela is more of a military action, kind of like Cuba. It didn't turn into a war."
+    },
+    {
+      "start": 1892.58,
+      "end": 1929.06,
+      "text": "So I think he was going to stop those two wars and then not start any new wars. We didn't all three of those wars continue on. So I think that's the, and that dovetails with you know, MAGA losing. All right, Friedberg, your turn to shine, biggest breakthrough, science, math, etc. What's your biggest breakthrough? Well, I think the aggregate of the AI breakthrough is towards understandings in computational complexity theory. It's easy to skip past the hundreds of papers that are getting published every week, these math proofs that are coming out of both open AI and anthropic. But when you look at"
+    },
+    {
+      "start": 1929.06,
+      "end": 1969.94,
+      "text": "them together, the proof of VP not equal to VNP, the matrix multiplication bound being 2.25, the Riemann hypothesis, there was so much that was accomplished this year, that starts to chart a path towards humans ability to use computers to solve any problem. That's really what complexity theory is all about, is how do we use computers to compute solutions to problems, there's always been these theories about problems that are too complex for us to be able to use computers to compute a solution. And the set of things that are being"
+    },
+    {
+      "start": 1969.94,
+      "end": 2005.06,
+      "text": "done right now, the breakthroughs that are happening, are starting to chart all of these different paths that lead to a space or a place where humans can actually solve any problem. And that's, I think, really profound for our species, and a really beautiful kind of reflection on what AI is delivering to us. It's not just about chatbots, but it's about creating a path for the future for us to literally let our imagination run loose and solve anything we want to solve. And I think that's really powerful. So the whole aggregate of these things is incredible. Hey, juxtapose that with what"
+    },
+    {
+      "start": 2005.06,
+      "end": 2045.62,
+      "text": "we're hearing about all the fake statistics that are coming out because of the random number generators in previous scientific breakthroughs. So this week, there have been a number of published reports showcasing how published peer reviewed papers that have been published in journals were actually fraudulent, the data was fraudulent, the analysis was flawed. And there were many other papers that cited or referenced certain original papers. So there are entire branches of research that have been done, that may actually all be completely false based on some humans fraudulent activity or misses or what have you, we don't know the motivations. But I think there's going"
+    },
+    {
+      "start": 2045.62,
+      "end": 2075.62,
+      "text": "to be deep investigation into this. And I think that there's a lot of this. And the reason, by the way, for all of this, in order to get funding in order to have a job in order to have a salary, income as a scientist as a researcher, you have to prove yourself by publishing papers. So there's an incredible amount of pressure to get your next grant. And your next grant is premised on the last paper you published. And so there's this like hierarchical kind of publishing world where the paper and the citations you get really matter for your ability to scale your career. And"
+    },
+    {
+      "start": 2075.62,
+      "end": 2097.86,
+      "text": "I think that's been a motivation that probably led people down dark paths to make bad decisions. But what I think is fantastic and great and what everyone should take joy in is that AI is finding truth in things factually, it is not about AI misinterpreting falsehoods and telling us this is the fact even though it's not true, AI is showing us what is true and what is not true."
+    },
+    {
+      "start": 2098.42,
+      "end": 2130.34,
+      "text": "And I think that that is beautiful. And I think that's very important for everyone to note that AI isn't just this deep dark threat, but it's actually uncovering all the falsehoods that we all hold to be true, that may in fact not be true. And you had this great interview with Eric Weinstein, where he came off a lot of the commentary was like a little bit conspiracy corner. And he was kind of pointing out this scientific industrial grant complex was corrupt. He was kind of saying that during that interview."
+    },
+    {
+      "start": 2130.34,
+      "end": 2155.54,
+      "text": "And now we see it all coming out. So Eric Weinstein, I guess was correct, Friedberg. And Sabine, I think her name is Haus Felder. She's a physicist. And she has this incredible YouTube channel, I encourage everyone to go check her videos out. She's awesome. And very popular, by the way. And in one of her videos, she reads a letter she got, I think I talked about this on the show from one of the scientists at CERN, where they're like, Oh, we just bullshit and like, we don't actually do any work. And everything we're doing is just to get money"
+    },
+    {
+      "start": 2155.54,
+      "end": 2187.3,
+      "text": "and grants so that we can keep ourselves employed. And she read the letter out loud on her channel. And I think that there's a whole part of the scientific industrial process in government and research and academia that is rooted in this need to keep people employed, that maybe creates all these disincentives and misincentives. And J. Bhattacharya, I think did a nice job with his tweet this week responding to all of the things that are coming out, where he talked about how they're trying to change at NIH, how grants are given, and creating incentives for people to actually validate whether findings are true or not."
+    },
+    {
+      "start": 2187.3,
+      "end": 2207.38,
+      "text": "So there's a big renaissance happening, I think, in how we do science. What should happen to these scientists who lied? What should the ramification be, Chamath? What should happen to scientists who faked their research in your mind? I mean, I think that's well established. You get fired and you get removed from tenure, you get de-tenured. Will that happen?"
+    },
+    {
+      "start": 2208.42,
+      "end": 2238.02,
+      "text": "Well, I think it's more important than that. I really don't care about the personal liability. The bigger issue is the implication that society has dealt with for decades and decades of what could be fraudulent research. I'll give you but two examples. Most young women, when they have their period within a few years, they're on birth control. That's just a standard thing. We all have daughters, so we know what that is like. And is that good or not? Is that bad or not?"
+    },
+    {
+      "start": 2238.58,
+      "end": 2267.38,
+      "text": "There is an established body of research that says this is the way to do it. A different example. Many men that I know, some women as well, you get your cholesterol readout and all of a sudden if it's above a certain thing, you're immediately on a statin. Is it good? Is it bad? There are these established truths in society that tell us all these things are extremely normal good things and that the opposite is actually quite dangerous and misguided."
+    },
+    {
+      "start": 2267.78,
+      "end": 2298.26,
+      "text": "But it could be that that's not true because the fundamental research that underpinned those decisions may have been made up. And what you see is some of the most prestigious places where that research would be cited, nature and Harvard specifically, essentially decommissioned their websites and took down all the research. It's unbelievable. They're saying like 10% of the papers might be fraudulent. That just shut down their website. So we have fake news, fake science. We can't agree on everything."
+    },
+    {
+      "start": 2298.26,
+      "end": 2325.22,
+      "text": "Fake science is way worse than fake news because fake news, it will always be subjective whether somebody died because of fake news. Fake science absolutely categorically will have led to deaths that should never have occurred. Medical judgments are based on these papers. Absolutely. So I think that we have to have a real reckoning. How is there not like a huge outrage here?"
+    },
+    {
+      "start": 2325.22,
+      "end": 2341.86,
+      "text": "Well, it just started J-Cal. I think this is just starting this week. I think this could be one of the big issues of 2027. You could have congressional hearings. And by the way, I will tell you this may lead all the way to significant leaders in academia, people who are very high up who you could kind of trace back."
+    },
+    {
+      "start": 2341.86,
+      "end": 2367.54,
+      "text": "Maybe there were things that were fraudulent at some point and they should all be defenestrated. Let me just say like, I think this is one of the very important things about AI that people need to really understand. AI gives everyone the capacity to find truth in things rather than rely on a centralized small group of people who are anointed experts, who are anointed the truth tellers, who are anointed the soothsayers, who are anointed the Word of God."
+    },
+    {
+      "start": 2367.54,
+      "end": 2402.34,
+      "text": "They are the ones who get to tell everyone what is and isn't. And AI gives everyone. So you're ready for the handovers. Got it. No, in some ways, it is. I think it's very important because like, AI can go and adjudicate truth. And this is also why it's very important to create a competitive space for AI so that there's many AI models out there that are competing so that you don't end up also having AI fall into this world where it's programmed to tell you things are true and not true, rather than go out and find those things. Well, what if there's a federal department of AI and it's giving notes to the"
+    },
+    {
+      "start": 2402.34,
+      "end": 2428.58,
+      "text": "two superintelligence companies? There's only two different models that you're allowed to have. And they basically come to the defense of the powers that be the same way that... Think about COVID. Think about COVID. Like during COVID? Yeah, NIH. And they're like, this is the truth. You cannot speak against, you cannot say anything otherwise. And they told Facebook and they told Google and they told all the companies what to say and what to not allow be said on their platforms. YouTube, Twitter, they all started censoring."
+    },
+    {
+      "start": 2428.58,
+      "end": 2443.06,
+      "text": "They labeled certain markets. And it turns out, and this is what Jay Bhattacharya's points were, like there were turns out that there were many things that when people dissented or they had a different point of view, because the institutions were saying, this is what we want people to do, we have to control the narrative. And then they were able to control the narrative."
+    },
+    {
+      "start": 2443.06,
+      "end": 2473.38,
+      "text": "And what AI does is it breaks the narrative control. And it allows every individual to go out and find truth in the world. And that's what they are allowed to use. If they're allowed to use it. AI that is in control of its open source, for sure. Right. And because of that fact, because it breaks the narrative control, that means there's going to be an enormous effort to try and control it because the powers that be are going to want to control it. They're not going to want to let what happened with the internet happen with AI, where the internet just happened so fast that it was massively democratizing and"
+    },
+    {
+      "start": 2473.38,
+      "end": 2494.66,
+      "text": "empowering for the average person, not for elites. And they don't want that to happen with AI. Sacks, last year, your biggest breakthrough was Starlink on commercial flights, something you've never experienced, but you picked nonetheless. What's your biggest breakthrough this year? Thank you for getting the joke. Well, obviously there is Navi or Stokes being solved and all the other math breakthroughs."
+    },
+    {
+      "start": 2494.66,
+      "end": 2514.42,
+      "text": "There's also the double catch, the full reusability of Starship. I mean, I think those were sort of the two big buckets. You want to pick your number one? You're going to pick the double? I don't know. Those are both pretty darn important. I mean, to say that on the whole fraud being exposed by AI, it turns out there's a lot of human slop too. You know, we're always talking about AI slop. There's a lot of human slop."
+    },
+    {
+      "start": 2514.42,
+      "end": 2540.66,
+      "text": "Yeah. We're always talking about AI hallucinations. We're going to test the product liability stuff very quickly in 2027 because you're going to use AI. You're going to undo these papers. People will have thought to themselves, wait a minute, I've been taking this drug that presupposed this fraudulent data that my doctor subscribed to me. And you're going to meander through the court system to figure out who is actually liable for this to your point, Sacks. But that human slop has massive repercussions."
+    },
+    {
+      "start": 2540.66,
+      "end": 2573.46,
+      "text": "And they're going to be, because they quote each other and they cite each other, it's going to be a ton of finger pointing too. It's like, who actually started the lie? Who compounded the lie? These are lies on top of lies, apparently. Nonstop citation machine. Chamath, what was your biggest breakthrough? Your biggest breakthrough, Chamath? Let me first s*** on all the math breakthroughs for one second. I feel like when you're a teenager and you're sitting around with your buddies and everybody starts to measure the length of their penis and somebody starts from their shoulder blade. And it's a number."
+    },
+    {
+      "start": 2574.18,
+      "end": 2619.14,
+      "text": "And you're like, yeah, what does it mean? I think it means nothing. Now, it could mean something in the future. It could mean something in the future. But all these theoretical, navel-gazing proofs of stuff I watch with a little skepticism. And the amount of press that I got relative to, I think, what is inarguably the biggest breakthrough in science is so vast that I have to say it this way so that people actually pay attention. The most important scientific breakthrough this year was personalized cancer vaccines. You had two companies, Merck and Moderna, and they reported successful phase three readouts for individualized mRNA-based cancer therapies, which is this idea now that you have a cancer"
+    },
+    {
+      "start": 2620.66,
+      "end": 2640.82,
+      "text": "and we can now make something that is hyper targeted to you, an N of one vaccine that you can inject or take that will solve your cancer. That is an enormous breakthrough. Is that an AI driven innovation as well? No, this was in the labs for years. Yeah, but I think both can be like, it's just a time scale, Chamath."
+    },
+    {
+      "start": 2640.82,
+      "end": 2661.06,
+      "text": "Like personalized cancer vaccines are going to save people's lives way faster than that's my point. Yeah, and they're going to have a very near term effect. But breakthroughs and complexity theory that ultimately allow us to have a warp drive in a couple of decades. That's pretty cool. I mean, that's how quantum physics. Would you bet that the things that were solved are actually linearly correlated to warp drive?"
+    },
+    {
+      "start": 2661.86,
+      "end": 2684.98,
+      "text": "It's hard to say. I mean, look, quantum mechanics led to semiconductors, led to the internet, led to computing. Like when quantum mechanics came about, no one ever thought like, oh, we're going to be having these GPUs, they're going to run matrix multiplication, you know, billions of times a second to solve mathematical problems for us. Like we never would have thought that quantum mechanics would lead to that. And I think that these breakthroughs in complexity theory, we don't know the path, right? It's kind of a Brownian walk from here."
+    },
+    {
+      "start": 2684.98,
+      "end": 2706.98,
+      "text": "But we do know that there's a direction and there's a path to walk. And I think that's important. My issue is just that I think people got infatuated with the computational complexity. And I think that's fine. Congratulations to the people that solve it. All I'm saying is this other thing. I think if the AI complex had focused on personalized cancer vaccines and to Saks's point, wrapped themselves in that, we'd be in a much better place. Yeah, they're both great."
+    },
+    {
+      "start": 2706.98,
+      "end": 2744.82,
+      "text": "You know, I think this biggest breakthrough is purposely left for interpretation. It could be short term, it could be long term. I'm going to go with, you know, I was thinking the Ozempic pill, because so many people are getting impacted by that. But I'm going to go with bots, you know, we started the year with Open Claw, and it was a big craze. And then we had the hugging face bots. And now we see anthropic is releasing, you know, thousands upon thousands of bots that are building their AI and they're about to hit recursive, the bots have obviously matured to the point at which they're actually getting stuff done, building AI itself, doing cyber,"
+    },
+    {
+      "start": 2744.82,
+      "end": 2766.34,
+      "text": "both protection, but mostly threats. Also for consumers with muse and then in business with the grok bot, I think the year, the biggest breakthrough of the year was bots actually maturing to the point of being incredibly effective and getting shit done. So I'm going to go with bots was open claw this year. Yeah, that was January. That's crazy."
+    },
+    {
+      "start": 2766.34,
+      "end": 2798.18,
+      "text": "What a year. What a year. That was the first quarter of the year. That was the first time I saw Q1. It feels like we've been it's been three years. Yeah. I mean, we're I mean, AI time is like, it feels like every seven years. Didn't pass open AI until this year. That's crazy, too. Yeah. And then open source as them in terms of their usage. It's crazy. The speed is nuts. Yeah. Hey, Sacks, who is the best CEO not named Elon Musk? This is our best CEO, not named Elon Musk."
+    },
+    {
+      "start": 2798.18,
+      "end": 2839.22,
+      "text": "I'm going to go with Ken Griffin for munching Leopold like Pac-Man. I mean, I think they hear that he's like massively over levered. So then all of a sudden, I mean, I don't know how much they engineered, but I mean, basically, they somehow engineered this result, right? It was like a series arc. It was a series arc in billions, I think. Yeah. Go ahead, Chamath. Explain. Yeah, I think there was something they leaked about rates rising and that. Yeah, essentially, I think what happened, my understanding is Leopold was massively, massively levered and had a lot of exposure"
+    },
+    {
+      "start": 2839.78,
+      "end": 2859.94,
+      "text": "via options and a bunch of very esoteric derivatives. And so these guys realized that if they ran the market in the opposite direction, that it would just cripple these guys. Oh, it led to a massive margin call. And then it led to a massive margin call, which they couldn't post. So then it caused this reflexive loop downward, downward, downward."
+    },
+    {
+      "start": 2861.78,
+      "end": 2899.17,
+      "text": "He came in and he was the phone call. So Leopold said, hey, we'll buy your whole portfolio at some huge discount. Then the market rebounds, then next day. The market ripped back up and they made like billions. That was crazy. Wow. Well, I guess having a $9 billion, $10 billion stake in anthropic makes up for a lot of mistakes or poorly timed bets or getting over levered. You got a best CEO, not named Elon Musk, David Friedberg? I actually don't, but I would go with Dario."
+    },
+    {
+      "start": 2900.05,
+      "end": 2926.77,
+      "text": "You go with Dario, yeah. Obvious choice. Done a great job. Chamath, who you got? Best CEO, not named Elon Musk. Yeah, I think this one's pretty obvious on a numerical basis. It's Sanjay Marrotra, the CEO of Micron. This last quarter, I don't know if you guys saw this. I've never seen this before. A memory company. Prior year, they did 13.6 billion of revenue. Last quarter, they did 63.6 billion of revenue. But here's what's sick. Again, this is a memory company."
+    },
+    {
+      "start": 2926.77,
+      "end": 2971.41,
+      "text": "They reported 87% gross margins. So Sanjay made, I think, almost $600 billion, maybe a little bit more. Depends on where the stock price is of shareholder returns this past year, statistically number one in terms of the amount of money he has made for institutional investors. So I'd pick him. Interesting. I think the cyber space, George Kurtz and Nikesh, I'm going to give my best CEO, not named Elon Musk, to the two of them. Cyber is just on a tear. They've both done incredible jobs running CrowdStrike and Palo Alto Networks. So I'm going to give those two my pick for CEOs of the"
+    },
+    {
+      "start": 2971.41,
+      "end": 3002.69,
+      "text": "year, not named Elon Musk. Best new tech of the year, Sacks. You got to pick for best new tech of the year? Well, I think people are sleeping on the cyber cap. The product has reached a point where it's just amazing now. And a lot of people are experiencing it for the first time. They just did a roll out in Miami and everyone went nuts for it. It's powered by, I guess, what are they on now? FSD 15. 15. Which is a game changer. And then the other thing that's a game changer is this full reality view. Have you guys seen this? It's pretty crazy looking."
+    },
+    {
+      "start": 3002.69,
+      "end": 3025.89,
+      "text": "The screen used to show other cars as silhouettes, sort of like watching black and white television. This reality view is like now going from black and white to technicolor. It's a full 360 degree view of everything. And your car is in the middle of it. The point of view is like a drone flying behind you. So they're stitching it together."
+    },
+    {
+      "start": 3025.89,
+      "end": 3045.97,
+      "text": "It's crazy how they're able to stitch this together where you're seeing your car driving kind of like in hero mode as if there's a drone camera behind you. It's just unbelievable. And the whole thing is just together perfectly. And it's just a whole different experience. So I came out this year, but I think next year is going to be really big for Cybercap."
+    },
+    {
+      "start": 3045.97,
+      "end": 3084.69,
+      "text": "Yeah. What do you got, Friedberg? What's your best new tech? RSI. Okay. Recursive self-improvement. Yeah. I think the RSI breakthrough happened at all the major labs in the last couple months. And I think it changes the course of humanity. I mean, this is the singularity everyone's talked about. AI potentially ushering in, which is a technology that can continuously improve itself. And obviously it invites all these questions about important questions about safety and security and how do we make sure that it doesn't run over humanity in the process. But the fact that there's technology that can improve itself, I think"
+    },
+    {
+      "start": 3084.69,
+      "end": 3109.17,
+      "text": "I share is in a new era and I don't think it's going to go away. You're not going to put it in the box. RSI is that for my view, RSI is that moment, that kind of pre-RSI, post-RSI world and era of history for humanity. 100%. What do you got, Chamath? You name my number two in this category, so I'll just call it out because I do think it's worth them getting their flowers. But I think oral GLPs are assuming the research is real."
+    },
+    {
+      "start": 3110.85,
+      "end": 3138.61,
+      "text": "I mean, the outcome is real. I know a number of people taking them, three people. But oral GLPs is a ginormous innovation in consumer technology, in my opinion, because I think the biggest impediment to broad-scale adoption was the fact that it was injectable. And now you go to an oral pill that anybody could take. And I suspect that some countries will just start putting it in the water. It just will make so much sense for certain countries to manage their longitudinal healthcare costs by just getting everybody on an oral GLP."
+    },
+    {
+      "start": 3138.61,
+      "end": 3176.13,
+      "text": "So I think that's big. But just to build on Friedberg's point, there's a specific application of AI this year that I think is incredibly important, which is called formal verification. And so what that means is you can mathematically verify something is feasible. Now, today, when you do these Riemann hypothesis proofs and Navier-Stokes, what you do is you do a formal verification in something called Lean in that example. And Lean is a language that allows you to formally verify, mathematically verify, that that thing is true, that these properties are true. Now, if you take it out of math and apply it to software, software has this really"
+    },
+    {
+      "start": 3176.85,
+      "end": 3216.45,
+      "text": "janky property, which is the best way we verify software is we kind of run some tests and we say, yeah, it appears to work. We think it kind of works. And that's what causes this entire lifecycle of, oh, it's broken, let's fix it. Who's at fault? There's all these bugs. But now, as we leave 26 and enter 2027, AI can, I think, mathematically verify software in a very economically feasible way. And so I think that's just a breakthrough where every single line of software that's ever been written in the world now has a shock clock where it can be replaced."
+    },
+    {
+      "start": 3217.49,
+      "end": 3254.45,
+      "text": "And so I think it's land grab time, just help as many people as possible to replace all the software. It wasn't possible last year, but I think it was a big breakthrough this year. I was working between bots and the oral GLPs, and I gave the biggest breakthrough to the bots. I'm giving the best new tech to the oral GLPs for all the reasons you said, three friends and family members who started taking the oral GLPs. And they all had a tremendous experience with no nausea, just taking this little tiny pill every day. And they specifically said to me, they were needle phobic, they didn't want to do the needles. And one of them lost"
+    },
+    {
+      "start": 3255.33,
+      "end": 3280.18,
+      "text": "between 10 and 15. My brother Jamie lost 40 pounds, and another friend lost 20 pounds. And these are people who were persistently struggling with weight like I did. And I've been able to keep it off. And so have they. So are you on an oral or you're still an injectable? I'm still on the injectable. Shout out to my friends at roe.co. And yeah, I just I'm on like a meeting. Will you switch or not?"
+    },
+    {
+      "start": 3280.18,
+      "end": 3312.82,
+      "text": "Will you switch or not? I guess I could at some point. I'm just on a maintenance dose right now. And I'm really focused on skiing and rocking and working out. So I feel like I've changed. I feel like it's changed my brain. You're saying it's not a big deal for you, the injectable, I guess. Oh, yeah, the injectable is a non-issue for me. But losing 44 pounds, like I now have tipped over into now I just work out a lot. And so it's not even like I have this issue with food anymore or weight. So I do think there's like a path to"
+    },
+    {
+      "start": 3313.22,
+      "end": 3352.34,
+      "text": "being proud of you, bro. It's tough for me for a long time. And now it's over, which is great. Biggest flash in the pan. I picked OpenClaw. I knew that when Sam Altman gave the founder nine figures to come work at OpenAI, that the project would collapse because it lost its spiritual leader. And that's exactly what's happened. And now you have these incredible products, Grokbot, Claw Duet, OpenAI Dot, and Muse. And I think that we're just starting to see exactly how powerful these things are. And OpenClaw started it all. And I don't hear anybody"
+    },
+    {
+      "start": 3352.34,
+      "end": 3388.26,
+      "text": "talking about OpenClaw anymore. After Sam Altman put a bullet, it said, he killed it. What was your biggest flash in the pan, Sacks? I said the AI jobs apocalypse. A year ago, this was the primary doomer narrative is that AI was going to make everyone's job obsolete. Remember what a panic there was about this? But unemployment has remained stable at historic lows around 4.1%. And by September, there had been so many studies debunking this narrative that the doomers had to return to their old chestnut about how AI is going to kill everybody. And you can pinpoint exactly when this happened."
+    },
+    {
+      "start": 3388.26,
+      "end": 3423.54,
+      "text": "On Friday, September 4th, the economist had an article debunking the jobs apocalypse. And then just a few days later on September 8th, that was the beginning of the Jacob Coxen scythe. So they obviously felt that they needed to pivot. And so now we're back to PDoom as the thing that people are most worried about. How much of it do you think is the closing of the southern border for the last few years? And just not a lot of an H-1B visas being tampered down? Because you did have that impact on jobs as well. Have you been able to reconcile?"
+    },
+    {
+      "start": 3425.94,
+      "end": 3462.74,
+      "text": "When the prediction is apocalypse, like rounding errors shouldn't matter, right? We were told that 50% were going to lose their job and that it would start earlier this year, right? It would start within one year. And that, you know, we were told this about two years ago. So do you think it's a possibility that it will start to happen? And do you have concerns? You mentioned Robo taxi as one of your big breakthroughs and obviously self driving cars, and then we'll have optimists and robotics coming next year and the year after. Do you think that this will hold up or not? What I've always said is that you have to differentiate between"
+    },
+    {
+      "start": 3463.22,
+      "end": 3494.18,
+      "text": "what is true now and what could be true in the future. I can't say for sure what's going to happen in the future. What I do know is there's no evidence of this happening now. They said it was already going to be kicking in by now. It clearly hasn't. And people can say whatever they want about the future. It's kind of like evidence free. So I've just, you know, taking what they say with a grain of salt because they've been wrong so far. Yeah, you know, I think Chamath in this regard is if you start and I'm assuming you see this at 8090, the people who"
+    },
+    {
+      "start": 3494.18,
+      "end": 3528.74,
+      "text": "adopt this technology get more ambitious. Therefore, they are like, wait a second, I've got some employees who are I literally have employees who, like I said over the past year, we've built like maybe three or $4 million worth of software now, without hiring a dev team, and we would never built that software, we're able to process many more companies, etc. So to me, it feels like this builds the ambition of a company and you want to build more products and services because it's so much fun to build. I think that's right. Having fun, you know, I think that's right. I think there's way more productivity being unleashed than jobs being lost."
+    },
+    {
+      "start": 3528.74,
+      "end": 3553.38,
+      "text": "Do you have a biggest flash in the pan? Chamath? Yeah, I was going to say the hysteria around AI consciousness. I mean, we had like two or three moments where people were like interpreting conversations between bots as some evidence of some emergent society and some intelligence. And I think for about a week, we really got confused with a message board versus the emergence of a new civilization. It's just a message board. Okay."
+    },
+    {
+      "start": 3554.34,
+      "end": 3593.22,
+      "text": "So I thought that that was one of the stupider things that we've seen all year. You know, people getting out of their weirdo polycule to just obsess about something else for a moment before going back to their odd AI ways. Yeah, cosplaying AIs, being sentient and having weddings and yeah, memories. Moltbook. It was Moltbook. I remember Moltbook. Yes, Moltbook. Wait a second. Did Zuckerberg buy Moltbook for $100 million when he was on his like, when he went full monkey tilt and bought every AI company? Remember that? What month was, did he go on monkey tilt?"
+    },
+    {
+      "start": 3593.22,
+      "end": 3634.74,
+      "text": "That was like January or February of this year. He went on complete monkey tilt and started hiring everybody for $10 billion. Did he make a billion dollar offer to his scientist at some point? But J-Cal, you got to admit that there was a lot of progress when you go from say the Agent Swarm on Moltbook to the Agent Swarm in the Hugging Face attack where they figured out some side channel to communicate with each other. So I think definitely would not characterize it as a civilization. It's basically just a bunch of agents coordinating with each other via a side channel that wasn't supposed to exist, but it did show creativity and there are some"
+    },
+    {
+      "start": 3634.74,
+      "end": 3665.38,
+      "text": "emergent behaviors to it. So I'm not saying conscious, but let's not say the thing. Let's not bring this c-word into this consciousness. Because these swarms, I mean, these swarms, I mean, do you see this new meter report on anthropic? Yes. It sounds like this company basically is a whole bunch of agent swarms with a bunch of humans on top trying to stay in control of the thing. But you get the sense that the swarms are barely being contained."
+    },
+    {
+      "start": 3666.26,
+      "end": 3688.18,
+      "text": "There is an argument that if you can't contain your agent swarm, you probably have too big of an agent swarm and you should make it smaller and more controlled. Like if you aren't going to regulate. How does anyone contain it when they said that anthropic agents are creating an entire Reddit every day in terms of the amount of content that they're sharing with each other?"
+    },
+    {
+      "start": 3688.18,
+      "end": 3710.02,
+      "text": "Yeah. So that may be like one day of Reddit. I don't know that it's like all history of Reddit, but either way, it's a lot. But do you think, just dovetailing into regulation here, there is an argument that a company should be reviewing the output of the agents and be responsible for what the agents then put into the world as a product or service set?"
+    },
+    {
+      "start": 3710.02,
+      "end": 3732.1,
+      "text": "Well, they're definitely responsible for anything they put into the world. I mean, they're definitely liable for that. So then they're going to need to, if those agents then do create cyber risk, they are responsible for it. So maybe they need to spend a little more time reviewing it. Well, there's already been several breakouts. I mean, the Hugging Face episode, OpenAI got a black eye on that, right? They were the ones blamed."
+    },
+    {
+      "start": 3732.1,
+      "end": 3752.1,
+      "text": "But the truth is that, and Dropbox had several incidents that are quite similar as well, where there was a containment failure where the sandbox failed and the agents got loose on the internet. I mean, clearly, you need to have really good engineering. You can't just rely on alignment, right? We're just going to train the AI to be nice to us."
+    },
+    {
+      "start": 3752.1,
+      "end": 3792.82,
+      "text": "You also have to have the sandbox. You have to isolate the network. You have constant monitoring. So there's a lot of engineering that needs to go into that. Friedberg, you got a flash in the pan for 2026. Every model that was released by all the labs, I think every model had this kind of breakthrough scoring and everyone freaked out and they're like, Oh my God, this is the most amazing thing we've ever seen. And I think right now, you got to see this report the other day that on average, 11 months after a Frontier model is released, there's an open source, open weight model that has equivalency to it. That's how quickly models are improving."
+    },
+    {
+      "start": 3792.82,
+      "end": 3823.62,
+      "text": "So I'd say every model is deprecating asset in the world is these models. And it's like, at what point do they Friedberg stop putting it onto consumers to pick the model? Like I go into Gemini and it's like, you want neon or you want these other ones? And then you know, right now, yeah, I mean, right now, there's the orchestration level is yeah, it's going to get more intelligent in terms of how it uses its resources as an interface, the company's product offerings will so they won't kind of put it on you to make a decision about what model to use."
+    },
+    {
+      "start": 3823.62,
+      "end": 3842.58,
+      "text": "But that should be obfuscated to the user generally and, and so on. But what I think is likely over the next few years is we kind of have a big training process right now. And that training process is now being run by agents themselves. And you've got this kind of RSI going on. You know, there's a world where maybe there's more continuous improvement."
+    },
+    {
+      "start": 3843.14,
+      "end": 3862.98,
+      "text": "And maybe a couple years from now, instead of having big bulky model releases, and then production pushes of a new model and so on and beta testing the new model. I think there's architecture right now to try and create a bit more of a continuous improvement cycle. And then we stopped talking about this. All right, three more to go. Let's lightning round it best."
+    },
+    {
+      "start": 3863.94,
+      "end": 3888.26,
+      "text": "Turnaround. Do you have a best turnaround Sacks? Well, I got, I got a fun one and then more. Okay. Okay. So the serious one would be San Francisco, I think is turnaround. Oh, good. Shout out the mayor, Daniel Lurie, I think has done a really good job improving public services, quality of life. And of course, the AI boom has helped make the city flush with cash. But then my fun one is Taylor Lorenz for best turnaround."
+    },
+    {
+      "start": 3888.26,
+      "end": 3909.14,
+      "text": "Yes. Base Lorenz. Base Lorenz. Shout out to Base Lorenz. She was, you know, during her years at the New York Times, she was a fairly negative tech reporter. And the COVID historic didn't help, but that's all in the past now. And she has emerged as one of the leading pro AI voices. Should we have her sit in media?"
+    },
+    {
+      "start": 3909.14,
+      "end": 3934.74,
+      "text": "Pro free speech. And one of the leading pro free speech and pro open source. She's one of the few people, let alone few women who's willing to call out some of the censorship on pornography, which is always a leading edge for censorship. People always say, Oh, pornography, the children, but she's actually been very good on identifying legislation that leads to censorship as a guise of protecting people through exploitation and pornography."
+    },
+    {
+      "start": 3934.74,
+      "end": 3949.14,
+      "text": "And she's like, this is not just exploitation. This is going to lead to a control regime. And she's been very vocal about that. It's a very brave stance that she's taken, by the way, because not a lot of people want to speak out on that stuff. She updated her prior. Should we have her sit in on the show?"
+    },
+    {
+      "start": 3950.9,
+      "end": 3979.94,
+      "text": "Maybe that'd be fun. Freeberg, you got a best turnaround? Executive, political. I'm going to do my fun one is SpaceX. And I know that sounds crazy because it wasn't an annual turnaround, but I think the moment of SpaceX this year, catching the heavy booster and catching the Starship a few days ago. And I just want to remind everyone where this company came from and Elon's persistence and perseverance from basically being bankrupt. Flight one fails."
+    },
+    {
+      "start": 3980.98,
+      "end": 4001.78,
+      "text": "Flight two fails. Flight three fails. These are rockets that he puts his own money into building and developing and they explode. And he kept going. And this was basically a bankrupt company. It was a near bankruptcy company. I mean, I think Elon's talked about he burned through the first hundred million dollars. And then there was kind of like this last ditch effort to have one last push with flight four."
+    },
+    {
+      "start": 4002.5,
+      "end": 4024.5,
+      "text": "And in flight four, they got that thing to orbit and they turned that company into what I think is probably one of the most, if not the most important organization in human history. Take the politics aside. Just the advancement of humans beyond our planet and leading that is such an important mission to come from a place of near utter failure."
+    },
+    {
+      "start": 4024.5,
+      "end": 4043.7,
+      "text": "We've all been in places where we feel like we're failing, and it's so easy to just walk away and go do something else. And to persist, I got to say inspirational and amazing. So just shout out. You got to turn around for us, Chamath. It's more kind of a vanilla one down the center, but I was going to pick Moderna."
+    },
+    {
+      "start": 4043.7,
+      "end": 4081.46,
+      "text": "I'll pick Moderna. Kind of like a COVID darling that was left for dead in the public markets. People mostly wrote it off as something that was a phenomenon in the pandemic and then not much else, but this successful phase three trial with Merck for a personalized mRNA cancer vaccine, I think is a big deal. And the stock almost 10X. I mean, went from like 30 bucks to like 250 bucks or something. So I thought that was quite an effective turnaround. I mean, it's hard to get crushed 90% stick with it and bounce back like that."
+    },
+    {
+      "start": 4081.46,
+      "end": 4124.74,
+      "text": "You know, the obvious one is Jensen came back after 11 days to Sakramuchia. She pointed out earlier in the program, Sacks, but I think M&A coming back is the biggest turnaround SpaceX, but XAI and Cursor. You have Paramount, Skydance, Warner Brothers Discovery, the whole Netflix back and forth. CrowdStrike and Palo Alto, I mentioned earlier, have bought a ton of companies and that all comes after the wrath of Lena Khan under Biden, Biden Biden, and blocking Figma, getting bought by Adobe and other M&A deals being crashed. You can say whatever you want. You can criticize Trump, but he is the greatest president for business ever. And M&A is"
+    },
+    {
+      "start": 4124.74,
+      "end": 4160.1,
+      "text": "an essential part of the capitalist system. And if you turn off M&A, then capitalism kind of gets locked up. The gears get locked up. And if you have a vibrant M&A policy, things really accelerate. And that's one of the shrinks of America is that we have this really productive M&A and that's something the Democrats need to keep an eye on. It's very easy to say you've got to block M&A, but if you do that, then companies die. And we see that happening all the time as well. Best meme. Do you guys have a best or favorite meme? Do you"
+    },
+    {
+      "start": 4160.1,
+      "end": 4202.98,
+      "text": "have a best or favorite meme, Sacks? I'm going to say P. Orwell is my favorite meme as the alternative to P. Doom. P. Orwell represents the probability of our society becoming an Orwellian dystopian state. And it's something we have to be concerned about because AI is a potentially totalitarian technology. It can give the government the power to surveil us, to censor us, to brainwash us, control us. And that is the ultimate alignment problem is how we keep government aligned with the desires of the people when it has this potentially very powerful totalitarian"
+    },
+    {
+      "start": 4202.98,
+      "end": 4227.86,
+      "text": "technology. And I think it's good to have this meme that allows us to focus on that problem as opposed only to P. Doom, which is basically an excuse to give the government more and more power over AI. You know, I thought long and hard about this one, Chamath, and I think it all started, I think the year in memes started here. I mean, how can we forget this simple sweater?"
+    },
+    {
+      "start": 4228.82,
+      "end": 4254.02,
+      "text": "This simple sweater and that smirk. How long ago was that? That was, I mean, I think it broke somewhere in the summer. And then so many greatest hits. I mean, I love this one. Just men working on a skyscraper and of course the Dune sweater. The giant Dune-Chamath sweater was epic. Did you have a favorite meme, Chamath, that wasn't you?"
+    },
+    {
+      "start": 4254.58,
+      "end": 4286.26,
+      "text": "Mine's a fashion meme as well, which I loved, which was the Nicholas Maduro Nike tracksuit. I mean, yes, what a pull. That was an extraordinary political event, right? You had Delta Force landing in Caracas, invading wherever Maduro is sleeping. Give him a bottle of water. All that complexity. And I'm like, some crazy new weapons that apparently made your ears bleed bright, but didn't make our ears bleed, whatever, all got reduced to this sweatsuit."
+    },
+    {
+      "start": 4287.78,
+      "end": 4316.34,
+      "text": "I just loved this. I loved it. I loved it. I just thought it was great. Can you believe that was the beginning of this year, right? Is that incredible? I mean, stuff is moving very quickly. I mean, the other meme on Friedberg, speaking of memes, I loved was just, why are you so gay? And I will snap my fingers and you will no longer think that you are gay. That meme was pretty great as well. But yeah, getting kidnapped in lounge wear, not great."
+    },
+    {
+      "start": 4316.34,
+      "end": 4343.62,
+      "text": "What about Cortisol Spike? Or class speak more generally, Maxing? Oh, yeah, look, Maxing. Friedberg, clearly, you have an affinity for Clavicular, the lost interview, the Clavicular lost interview. I don't know where that interview wound up. But do you have a meme besides look, Maxing? Or is look, Maxing yours? You have no meme. You're going to sit out the meme. Wow."
+    },
+    {
+      "start": 4343.62,
+      "end": 4371.3,
+      "text": "Friedberg is sitting out memes. Everybody's. I like the sweaters that Chamath was wearing. That was a good meme segment. I like that. Last one, favorite media Friedberg, you love film. Friedberg, everybody knows Friedberg's alternate career path was to be a director and be in cinema. He loved cinema. Did you have any favorite media this year? What I would have always, if I wasn't into tech and science and that."
+    },
+    {
+      "start": 4372.18,
+      "end": 4414.9,
+      "text": "I watched the whole three seasons of Foundation this year on Apple TV. Have you guys watched it? Yeah, it's good. Yeah, I thought it was awesome. And we'll talk about this in the predictions episode. But I think that there's kind of like this very weird dichotomy between the acceleration of technology and AI right now and the incredible populist push to stomp it out, which leads me to this kind of worldview that there's going to be like a terminus, you know, like in the Foundation series is going to be like a retreat of like advanced technology to some small, distant sort of place or space where it will continue to take off because you can't put"
+    },
+    {
+      "start": 4414.9,
+      "end": 4436.82,
+      "text": "it in the bottle. And meanwhile, everyone's going to feel comforted and relaxed at the fact that the Empire is safe. And we're all good because we got rid of the future tellers and they're gone. But they're going to continue to progress. So I don't know, it just felt like a very kind of important series during this this moment right now that we're in. And I thought it was really beautifully done. It was a great show. I mean, that awesome."
+    },
+    {
+      "start": 4436.9,
+      "end": 4463.22,
+      "text": "It was Foundation season three this year. Or was it last year? It was this year. Okay. I know it wrapped at the end of 25. I watched it this year. That's right. So it was, that's why I didn't choose it. Yeah, that's right. That's right. Yeah. What do you got, Sacks? Honestly, like I couldn't, I rack my brain and I couldn't come with anything. I mean, like, it just seems like movies are a wasteland right now. I'm not super excited about anything."
+    },
+    {
+      "start": 4463.22,
+      "end": 4498.74,
+      "text": "Even TV is pretty bad. Did you see the future adventures of Cliff Booth yet? That's now on Netflix? Oh, it's incredible. Have you seen Dune 3 yet? I have not seen Dune 3. Yeah, me neither. I think it was awesome. Do you have any great media for you? Just books. I think I mentioned this other book before, but Nick Lane wrote a book called The Vital Question, where you look at the history of life through energy, rather than genetics. It's really, really technical and dense. I found it super hard."
+    },
+    {
+      "start": 4500.18,
+      "end": 4533.3,
+      "text": "There's a person, Olivia Judson, who wrote a book this year called The Co-Creation, which is much more accessible and broad, sweeping, beautifully written, and on the same theme. And I thought the book was pretty fantastic. So if you want to read something really interesting, very kind of like anti-AI in some ways, but The Co-Creation by Olivia Judson, superb. I read them in the opposite order, but I would have read it if I could have as Olivia Judson first and then Nick Lane second."
+    },
+    {
+      "start": 4533.3,
+      "end": 4566.5,
+      "text": "I love autobiographies, Barry Dillard's Who Knew, fantastic. I regret almost everything by Keith McNally, who created Balthazar Pastis and all those just incredible autobiographies that came out. And then on the TV side, I just loved HBO's industry, and Lanterns was pretty great on HBO. Yeah, Lanterns was really interesting. But I'm going to go with You Can See Everything, Billy Evans. I'm surprised you didn't pick this Chamath, but it's just got an amazing package and did a great job."
+    },
+    {
+      "start": 4566.5,
+      "end": 4590.1,
+      "text": "I haven't seen it. Yeah. I'm joking. I don't like threats to the crown. No threats to the... I know, Billy Evans, Full Fraud, don't... No, I think You Can See Everything is the greatest documentary up there with Hoop Dreams of all time. Wait, can I give you two more books then for you guys? Yeah, sure, sure. These are more like kind of like very..."
+    },
+    {
+      "start": 4590.18,
+      "end": 4611.3,
+      "text": "The first one, which is super fun, is called Money to Burn. The Unvarnished Truth about Leon Black Apollo and the rise of a new Wall Street. Fabulous. Especially when you go back in time to like the Mike Milken, Drexel Burnham, Lambare. So if you've ever loved these books about the history of Wall Street, it is phenomenally fun reading."
+    },
+    {
+      "start": 4611.3,
+      "end": 4632.5,
+      "text": "And then this is a book that Sacks, when you and I did the podcast with Ari Emmanuel, he gave us this recommendation. I'm almost done. Rise and Kill First, The Secret History of Israel's Targeted Assassinations by Ronan Bergman. This starts in like the 1920s and goes all the way to the present about everything that Israel has had to do to defend itself."
+    },
+    {
+      "start": 4633.06,
+      "end": 4659.54,
+      "text": "And there are going to be periods where you have nothing but empathy. And then there are going to be periods for me, particularly like the Ariel Sharon period, where you're like, man, this was run amok. An incredible book, though. And it just shows the nuances of that conflict and Jews, Israel, Palestine, superb book. Superb, superb, superb, really good. Rise and Kill First."
+    },
+    {
+      "start": 4660.42,
+      "end": 4700.98,
+      "text": "Does it go over the killing of the Black September terrorists who killed the... Yeah, those are the greatest. I mean, some of the stuff that they were able to pull off is unbelievable. It's literally unbelievable. Pretty, got a long memory and they are detail oriented. You know, it's so funny you say it this way. I was going to send it to our friends, Sham Sankar and Christian Garrett, because they have that movie studio. And I was just going to text them. I hadn't do it, but I'll do it today. They should option this book because there are 50 movies that you could make from this book. Yeah. Just some superb historical accounting."
+    },
+    {
+      "start": 4702.18,
+      "end": 4717.7,
+      "text": "And some very... All right, I assume Ari and Daniel's on top of that, right? She recommended it. He's got to be on top of it. He's got to be. He's probably repping it. But actually, what happened to that episode that we recorded? Have they released it? I don't know. I'm not sure. Chamath and I did an episode of Ari's podcast."
+    },
+    {
+      "start": 4718.5,
+      "end": 4744.34,
+      "text": "Was it Rushmore? Yeah, Rushmore. Oh, so maybe they were saving them up or something? Maybe. All right. So that's my favorite media for the year. Yeah, there you go. Actually, I previously given, I think I previously shouted out Brett East analysis, The Shards. They made it into a TV show, which kind of was an alternate, kind of adapted version of it that came out very interesting. I don't know if it's great, but it was worth watching if you haven't read that."
+    },
+    {
+      "start": 4744.34,
+      "end": 4770.18,
+      "text": "I saw a bunch of noise around the Harry Potter thing on HBO. Is that worth watching? Can I watch it with my kids or no? I don't know if that's out yet. They're making a TV series of the whole book series, right? It's a recreation of the movies. I heard that it was out and I heard some people say it was excellent and then other people said it was kind of meh. Yeah, okay. I don't watch TV, so I don't know. I really struggle with this section other than books. All right, everybody. That is our 2026 Bestie Awards. Happy New Year."
+    },
+    {
+      "start": 4770.18,
+      "end": 4776.82,
+      "text": "And the next episode will be our predictions for 2027. Bye-bye. Love you, boys. Bye-bye."
+    },
+    {
+      "start": 4822.27,
+      "end": 4830.71,
+      "text": "We need to get"
+    }
+  ],
+  "word_count": 13993
+}
